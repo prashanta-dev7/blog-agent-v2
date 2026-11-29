@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T09:47:09.467460+00:00",
+  "generated_at": "2026-11-29T13:58:19.935579+00:00",
   "owned_count": 0,
   "competitor_count": 24,
-  "industry_count": 175,
+  "industry_count": 174,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
@@ -19,7 +19,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Victoria Beckham Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-11-29T09:43:07+00:00",
+      "published": "2026-11-29T13:57:54+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +33,189 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: McQueen Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-11-29T09:43:07+00:00",
+      "published": "2026-11-29T13:57:54+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e00475694aa9",
+      "title": "I'm Technically on a Spending Ban, But I Have to Make Exceptions for These 7 Beauty Products",
+      "link": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-november-2026",
+      "summary": "Welcome back to The Empties Edit.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm Technically on a Spending Ban, But I Have to Make Exceptions for T...",
+      "score": 1,
+      "published": "2026-11-29T13:29:30+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "18302fe9f857",
+      "title": "With His New LA Hotel, Ian Schrager Still Knows How to Throw a Party",
+      "link": "https://www.vogue.com/article/public-west-hollywood-hotel-ian-schrager-interview",
+      "summary": "At the newly opened Public West Hollywood, the founder of Studio 54 and king of the boutique hotel brings his “luxury for all” ethos to a mid-century Sunset Strip landmark.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: With His New LA Hotel, Ian Schrager Still Knows How to Throw a Party...",
+      "score": 1,
+      "published": "2026-11-29T13:06:35+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "743e35e6171c",
+      "title": "From the Archives: Jeffrey Steingarten’s Three-Bird Culinary Odyssey",
+      "link": "https://www.vogue.com/article/1999/12/from-the-archives-birds-of-a-feather",
+      "summary": "In December 1999, Steingarten investigated the turducken—a chicken stuffed inside a duck stuffed inside a turkey—and the considerable lengths to which one might go to prepare it.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: From the Archives: Jeffrey Steingarten’s Three-Bird Culinary Odyssey...",
+      "score": 0,
+      "published": "2026-11-29T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "469c32c5e235",
+      "title": "All the Red Carpet Looks From the 2026 Fashion Trust Arabia Awards",
+      "link": "https://www.vogue.com/slideshow/red-carpet-looks-2026-fashion-trust-arabia-awards-2026-11-29",
+      "summary": "From Salma Hayek and Lily James to Amina Khalil and Razane Jammal, see what the stars wore to celebrate the next generation of fashion talent in Doha.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-11-29T12:26:09+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b21495a9ef9a",
+      "title": "36 Cyber Week Deals from Nordstrom, Levi's, and Aritzia I'd Buy Even at Full Price",
+      "link": "https://www.whowhatwear.com/nordstrom-levis-aritzia-cyber-week-sale-2026",
+      "summary": "From vintage-looking jeans to the It sweater trend of 2026.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: 36 Cyber Week Deals from Nordstrom, Levi's, and Aritzia I'd Buy Even a...",
+      "score": 1,
+      "published": "2026-11-29T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f71c766ad0a6",
+      "title": "The Story Behind Keira Knightley’s Emerald-Green Slip Dress From ‘Atonement’",
+      "link": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+      "summary": "Nearly two decades after its big-screen debut, the Jacqueline Durran-designed dress is heading to auction at Christie’s—with a six-figure estimate.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: The Story Behind Keira Knightley’s Emerald-Green Slip Dress From ‘Aton...",
+      "score": 1,
+      "published": "2026-11-29T11:54:10+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "50c663d79e4b",
+      "title": "Petite Fashion People Are Using This Top Trend To Elevate Blazers and Trousers",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/petite-winter-outfit-formula-nicola-coughlan-2026",
+      "summary": "Immediately chic.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-11-29T11:18:49+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "821ecc1a50df",
+      "title": "Selena Gomez Has a Manicure for Every Kind of Holiday Mood",
+      "link": "https://www.vogue.com/article/selena-gomez-has-a-manicure-for-every-kind-of-holiday-mood-2026-11-29",
+      "summary": "From molten silver to a smoky take on the classic Christmas red, Selena Gomez is working her way through winter’s biggest nail trends.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 1,
+      "published": "2026-11-29T11:11:23+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b20dcde7051c",
+      "title": "Eagle Eye on… Opulence",
+      "link": "https://www.vogue.com/article/eagle-eye-opulence",
+      "summary": "Designer and creative director Alex Eagle on why opulence feels so relevant for the season—and how to bring a little piece of it home.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: Eagle Eye on… Opulence...",
+      "score": 2,
+      "published": "2026-11-29T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d9b702cad59e",
+      "title": "I'm a Senior Fashion Editor—These Are My Top Beauty Gift Picks of 2026",
+      "link": "https://www.whowhatwear.com/beauty/fashion-editor-approved-beauty-gifts",
+      "summary": "Aesthetically pleasing and effective.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm a Senior Fashion Editor—These Are My Top Beauty Gift Picks of 2026...",
+      "score": 2,
+      "published": "2026-11-29T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9cdede54ab24",
+      "title": "Rihanna’s Take on Power Dressing Is Very Much Her Own",
+      "link": "https://www.vogue.com/article/rihanna-barbados-power-dressing-outfit-2026-11-29",
+      "summary": "Back home in Barbados for a historic occasion, national hero Rihanna put her own spin on power dressing in custom Ferragamo, with an unexpected styling trick.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Rihanna’s Take on Power Dressing Is Very Much Her Own...",
+      "score": 2,
+      "published": "2026-11-29T10:35:02+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "75c2cc953011",
+      "title": "The Best Straw Hats to Wear All Summer",
+      "link": "https://www.fashiongonerogue.com/shop/best-straw-hats/",
+      "summary": "A low raffia brim gives denim a softer line, and a sweep of woven palm can dress up a white shirt all on its own. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Best Straw Hats to Wear All Summer...",
+      "score": 2,
+      "published": "2026-11-29T10:34:59+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "a8f0d7267abf",
+      "title": "The Best Crochet Bags from Checkerboard to Metallic Gold",
+      "link": "https://www.fashiongonerogue.com/shop/best-crochet-bags/",
+      "summary": "A checkerboard tote can dress up jeans, while a little gold crochet bag can take the place of jewelry at dinner. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Best Crochet Bags from Checkerboard to Metallic Gold...",
+      "score": 1,
+      "published": "2026-11-29T10:18:46+00:00",
       "discovered_via": "feed"
     },
     {
@@ -93,20 +275,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "273d88997ce6",
-      "title": "I’m Perfecting My Winter Capsule Wardrobe This Black Friday—21 Chic Staples That Could Pass for Designer",
-      "link": "https://www.whowhatwear.com/fashion/shopping/winter-capsule-wardrobe-black-friday-2026",
-      "summary": "Just the essentials.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: I’m Perfecting My Winter Capsule Wardrobe This Black Friday—21 Chic St...",
-      "score": 1,
-      "published": "2026-11-29T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "09fbd434c739",
       "title": "I’m a Manicure Snob, But the At-Home Nail Brand Fashion People Swear By Is Now 20% Off",
       "link": "https://www.whowhatwear.com/beauty/nails/manucurist-black-friday-sales-2026",
@@ -117,6 +285,20 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: I’m a Manicure Snob, But the At-Home Nail Brand Fashion People Swear B...",
       "score": 3,
+      "published": "2026-11-29T07:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "273d88997ce6",
+      "title": "I’m Perfecting My Winter Capsule Wardrobe This Black Friday—21 Chic Staples That Could Pass for Designer",
+      "link": "https://www.whowhatwear.com/fashion/shopping/winter-capsule-wardrobe-black-friday-2026",
+      "summary": "Just the essentials.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: I’m Perfecting My Winter Capsule Wardrobe This Black Friday—21 Chic St...",
+      "score": 1,
       "published": "2026-11-29T07:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -541,6 +723,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "987969ed2c51",
+      "title": "How To Wear Brown: Men’s Style And Outfits Guide 2026",
+      "link": "https://www.fashionbeans.com/article/how-to-wear-brown/",
+      "summary": "When it comes to clothing, brown’s name is mud. Brown shoes, fine. A belt, sure. But pretty much anything else in the colour has traditionally been shunned as unwelcome and unflattering. Brown is ugly, they say. It conjures up images of everything regrettable about 1970s style. That hasn’t stopped the world’s best desi",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: How To Wear Brown: Men’s Style And Outfits Guide 2026...",
+      "score": 4,
+      "published": "2026-11-28T09:00:59+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "8fc43de01249",
       "title": "Revolve's Black Friday Sale Is Here—These Are the Fashion and Beauty Deals Worth Seeing",
       "link": "https://www.whowhatwear.com/fashion/shopping/revolve-black-friday-2026",
@@ -664,6 +860,20 @@
       "angle": "Fashion Intelligence: The Polo Dress Finds a New Life Beyond Its Sporting Roots...",
       "score": 1,
       "published": "2026-11-28T03:35:55+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9b3df882d9cc",
+      "title": "18 Best Dress Shoes for Men 2026",
+      "link": "https://www.fashionbeans.com/article/best-dress-shoes-for-men/",
+      "summary": "In days of yore, the best dress shoes for men might’ve matched the bronze rim of your monocle, the wood of your walking cane, or the hem of your bowler hat. In these, less formal days of dressing up, the modern dress shoe still retains a surprising amount of versatility as casual and formal dress &#8230; Continue readi",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 18 Best Dress Shoes for Men 2026...",
+      "score": 1,
+      "published": "2026-11-28T01:14:11+00:00",
       "discovered_via": "feed"
     },
     {
@@ -877,20 +1087,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "974c531c3cf3",
-      "title": "The Chicest Designer Bags on My Wish List Are Suddenly on Sale—11 I’d Happily Invest In This Black Friday",
-      "link": "https://www.whowhatwear.com/fashion/luxury/black-friday-designer-bags-2026",
-      "summary": "They won't stick around for long.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The Chicest Designer Bags on My Wish List Are Suddenly on Sale—11 I’d ...",
-      "score": 1,
-      "published": "2026-11-27T18:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "10bd0d0dc085",
       "title": "How to Shop Amazon’s Black Friday Sale Like an Editor",
       "link": "https://www.harpersbazaar.com/fashion/trends/a74453372/amazon-black-friday-sale-2026/",
@@ -989,34 +1185,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "0e0d7b6f171b",
-      "title": "I Just Looked Through Shopbop's Cyber Week Sale—These Are the Best Fashion and Beauty Items in My Cart",
-      "link": "https://www.whowhatwear.com/fashion/shopping/shopbop-black-friday-2026",
-      "summary": "Shop 25% off.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I Just Looked Through Shopbop's Cyber Week Sale—These Are the Best Fas...",
-      "score": 2,
-      "published": "2026-11-27T16:20:55+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "445669e004d0",
-      "title": "How to Wear Ankle Boots in 2027: Just Add These Jeans and This Coat Trend",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/ankle-boots-bootcut-jeans-outfit-elsa-hosk-sarah-pidgeon-2026",
-      "summary": "The It girl–approved way to style the classic boot style.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-11-27T16:00:37+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "6bde3db945ba",
       "title": "The 18 Best Black Friday 2026 Skincare Deals for Women Over 50",
       "link": "https://www.harpersbazaar.com/beauty/skin-care/a74512950/best-black-friday-mature-skin-beauty-sales-deals-2026/",
@@ -1028,34 +1196,6 @@
       "angle": "Fashion Intelligence: The 18 Best Black Friday 2026 Skincare Deals for Women Over 50...",
       "score": 1,
       "published": "2026-11-27T15:50:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3d5974ba71a4",
-      "title": "Rich-Looking Outfits Are the Goal—30 Chic Pieces From the Amazon Black Friday Sale",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-amazon-fashion-black-friday-deals-2026",
-      "summary": "Discounted gems from Ugg, Madewell, Adidas, Levi's, and more.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Rich-Looking Outfits Are the Goal—30 Chic Pieces From the Amazon Black...",
-      "score": 1,
-      "published": "2026-11-27T15:38:21+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "823bb1cd2c7c",
-      "title": "Elegant, Cool and Chicer Than Jeans—It Girls Know This Trouser Trend Works So Well With Winter Tops",
-      "link": "https://www.whowhatwear.com/fashion/pants-trousers/velvet-trouser-trend-2026",
-      "summary": "Confirmed.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-11-27T15:28:09+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1241,20 +1381,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "43b21698a1fd",
-      "title": "How I Learned to Stop Worrying and Love Wrapping Gifts",
-      "link": "https://www.vogue.com/article/how-i-learned-to-stop-worrying-and-love-wrapping-gifts",
-      "summary": "Since going through a major breakup last year, I’ve tackled all kinds of things that I didn’t previously know I could do. Was it possible that I could also become the kind of person who looked forward to—or at least didn’t totally dread—my very least favorite Christmas chore, wrapping presents?",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: How I Learned to Stop Worrying and Love Wrapping Gifts...",
-      "score": 0,
-      "published": "2026-11-27T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "3de73d5d466c",
       "title": "Football Casuals: How To Wear Terrace Fashion",
       "link": "https://www.fashionbeans.com/article/terrace-fashion-guide/",
@@ -1266,34 +1392,6 @@
       "angle": "Fashion Intelligence: Football Casuals: How To Wear Terrace Fashion...",
       "score": 3,
       "published": "2026-11-27T10:32:39+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "62ab595df935",
-      "title": "The Rise, Fall, and Future of Makeup Artist-Led Brands",
-      "link": "https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands",
-      "summary": "Rather than chasing $1 billion valuations or flooding shelves with limited-edition drops, modern makeup artist-led brands such as Violette and Katie Jane Hughes are focused on tight, high-performing SKUs to outlast trend cycles.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: The Rise, Fall, and Future of Makeup Artist-Led Brands...",
-      "score": 2,
-      "published": "2026-11-27T10:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "904f20a31d4f",
-      "title": "The Vogue Business Beauty Trend Tracker",
-      "link": "https://www.vogue.com/article/the-vogue-business-beauty-tracker",
-      "summary": "Vogue Business brings you weekly exclusive data from Spate tracking historic growth across brands, trends and ingredients. Stay tuned as we spotlight a different beauty category each week.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-11-27T10:30:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1353,20 +1451,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ab2d5c16ba57",
-      "title": "Queen Letizia Makes the Case for a Two-Shoe Kind of Day",
-      "link": "https://www.vogue.com/article/queen-letizia-makes-the-case-for-a-two-shoe-kind-of-day-2026-11-27",
-      "summary": "Spanish royal Queen Letizia offered two lessons in fall dressing: an inspired approach to color and a clever change of footwear.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Queen Letizia Makes the Case for a Two-Shoe Kind of Day...",
-      "score": 2,
-      "published": "2026-11-27T09:57:43+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "842b3e1b65d8",
       "title": "The Best Autumn/Winter Footwear Trends For Men 2026",
       "link": "https://www.fashionbeans.com/article/mens-autumn-winter-footwear-trends/",
@@ -1395,20 +1479,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ad9befaf33d7",
-      "title": "Sarah Pidgeon Ticks Off Two of Winter’s Biggest Outerwear Trends in One Viral Coat",
-      "link": "https://www.vogue.com/article/sarah-pidgeon-winter-outerwear-trends-one-viral-coat-2026-11-27",
-      "summary": "Fresh off her debut on Vogue’s Best Dressed list, Sarah Pidgeon has gotten her hands on a particularly coveted piece of faux fur.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-11-27T09:28:54+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "5585436ec8a5",
       "title": "The Dad Look: How To Dress Like A DILF",
       "link": "https://www.fashionbeans.com/article/how-to-dress-like-a-dilf/",
@@ -1420,20 +1490,6 @@
       "angle": "Fashion Intelligence: The Dad Look: How To Dress Like A DILF...",
       "score": 3,
       "published": "2026-11-27T09:15:30+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "4698fb22fec2",
-      "title": "The Best Black Friday Jewelry Deals 2026, Handpicked by Vogue Editors",
-      "link": "https://www.vogue.com/article/best-black-friday-jewelry-deals-11-27-2026",
-      "summary": "The best Black Friday jewelry deals of 2026 have landed—shop Vogue’s curated edit of the best forever pieces up to 50% off, from Mejuri to Agmes and Blue Nile.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: The Best Black Friday Jewelry Deals 2026, Handpicked by Vogue Editors...",
-      "score": 0,
-      "published": "2026-11-27T09:09:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1462,20 +1518,6 @@
       "angle": "Fashion Intelligence: 10 Hipster Watch Brands You Need to Know...",
       "score": 2,
       "published": "2026-11-27T09:00:33+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "279d88739913",
-      "title": "The Best Japanese Restaurants in London, From Omakase Counters to Neighborhood Gems",
-      "link": "https://www.vogue.com/article/best-japanese-restaurants-in-london",
-      "summary": "From exclusive six-seat sushi counters to beloved West End izakayas, here’s Vogue’s definitive guide to the best Japanese restaurants in London that are truly worth the hype.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: The Best Japanese Restaurants in London, From Omakase Counters to Neig...",
-      "score": 0,
-      "published": "2026-11-27T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1549,34 +1591,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "70cc8648ba7e",
-      "title": "Delta Roam’s Beaumont Robe Is the Ultimate Cold-Weather Coat",
-      "link": "https://www.fashionbeans.com/article/delta-roam-outdoor-robe/",
-      "summary": "If it was socially acceptable to spend my life in a dressing gown, I would. So you can imagine how happy I was to discover Delta Roam’s Beaumont robe. Designed for the realities of cold, wet days outdoors, it’s a below-the-knee length coat that’s perfect for school runs, windswept walks, and weekends spent on muddy &#8",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Delta Roam’s Beaumont Robe Is the Ultimate Cold-Weather Coat...",
-      "score": 2,
-      "published": "2026-11-26T14:24:55+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f9446733aa33",
-      "title": "8 Best Black Men’s Hairstyles – Top Haircuts 2026",
-      "link": "https://www.fashionbeans.com/article/black-mens-haircuts-hairstyles/",
-      "summary": "Afro hair has a reputation for being unwilling to cooperate: more often than not it seems determined to do the exact opposite of what its owner wants. But, while obedience isn&#8217;t this hair type&#8217;s forte, there are plenty of excellent haircuts for black men to experiment with. That&#8217;s because, when treate",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 8 Best Black Men’s Hairstyles – Top Haircuts 2026...",
-      "score": 1,
-      "published": "2026-11-26T14:23:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "00eef6a25a78",
       "title": "Jennifer Lopez’s “Spiced Apple Cider” Manicure Is the Coziest Winter Nail Trend",
       "link": "https://www.harpersbazaar.com/beauty/nails/a74521735/jennifer-lopez-apple-cider-manicure/",
@@ -1630,34 +1644,6 @@
       "angle": "Fashion Intelligence: Fur Trim Becomes the Defining Detail of the A/W 26 Winter Coat...",
       "score": 3,
       "published": "2026-11-26T07:23:46+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "919e39c24463",
-      "title": "Mango’s Party Edit Finds Its Boho Side",
-      "link": "https://www.fashiongonerogue.com/story/mango-party-edit-2026/",
-      "summary": "Mango loosens up the evening dress code with sweeping velvet trousers and fringe that deserves a dance floor. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Mango’s Party Edit Finds Its Boho Side...",
-      "score": 1,
-      "published": "2026-11-26T04:01:54+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "6e1f1849c3d7",
-      "title": "Roberto Cavalli Offers Slinky Glamour for the Holidays",
-      "link": "https://www.fashiongonerogue.com/story/roberto-cavalli-holiday-2026/",
-      "summary": "Roberto Cavalli’s holiday 2026 collection makes an entrance with slinky silhouettes and gold tiger accessories. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-11-26T02:58:57+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2797,52 +2783,52 @@
   ],
   "trends": [
     {
-      "term": "pakistan a vs sri lanka a",
+      "term": "fulham vs bournemouth",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "adkr vs sw",
+      "term": "ப. சிதம்பரம்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "టెంపర్ వంశీ",
+      "term": "tamannaah bhatia",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "kerala blasters",
+      "term": "brighton vs newcastle",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "riley meredith",
-      "summary": "",
-      "aza_category": "Trend Alert"
-    },
-    {
-      "term": "liam dawson",
+      "term": "abu dhabi knight riders vs sharjah warriors timeline",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sam curran",
+      "term": "ടൊയോട്ട ഇന്നോവ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "rayapati sambasiva rao",
+      "term": "bhupen hazarika",
+      "summary": "",
+      "aza_category": "Art & Craft"
+    },
+    {
+      "term": "delimitation bill 2026",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "সংবাদ",
+      "term": "sunderland vs spurs",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "england vs australia",
+      "term": "sassuolo vs napoli",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
