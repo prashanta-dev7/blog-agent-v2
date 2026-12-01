@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:31:59.168035+00:00",
+  "generated_at": "2026-12-01T23:28:08.637336+00:00",
   "owned_count": 0,
   "competitor_count": 24,
   "industry_count": 177,
@@ -8,6 +8,230 @@
     "US": 1791
   },
   "articles": [
+    {
+      "id": "a35ac3074abe",
+      "title": "Diesel Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/diesel",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Diesel Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-01T23:27:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "64f8a8ec8570",
+      "title": "Brett Johnson Fall 2027 Menswear",
+      "link": "https://www.vogue.com/fashion-shows/fall-2027-menswear/brett-johnson",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Brett Johnson Fall 2027 Menswear...",
+      "score": 2,
+      "published": "2026-12-01T23:27:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "560ba0b7560c",
+      "title": "Something Borrowed, Something Blue: The Meaning Behind Kate Middleton’s Latest Tiara Look",
+      "link": "https://www.vogue.com/article/kate-middleton-tiara-blue-gown-12-01-2026",
+      "summary": "The Princess of Wales wore her go-to tiara and a sparkling blue gown for the annual Diplomatic Corps reception.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Something Borrowed, Something Blue: The Meaning Behind Kate Middleton’...",
+      "score": 1,
+      "published": "2026-12-01T22:51:57+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "faa8f06d710c",
+      "title": "People Are Turning To Flintstone Vitamins To Increase Their Ferritin Levels",
+      "link": "https://www.vogue.com/article/flintstones-multivitamins-iron-ferritin",
+      "summary": "Many are turning to the Flintstone Vitamins + Extra Iron to raise their ferritin levels. Do they actually work? Here, experts break down what they actually do and the safe ways to address an iron deficiency.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: People Are Turning To Flintstone Vitamins To Increase Their Ferritin L...",
+      "score": 1,
+      "published": "2026-12-01T22:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "51843e79374c",
+      "title": "Princess Kate Takes Her Favorite Tiara Out for a Spin Ahead of the Holidays",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74580552/kate-middleton-lovers-knot-tiara-blue-beaded-jenny-packham-gown-diplomatic-reception-2026-photos/",
+      "summary": "Paired with a beaded, royal-blue Jenny Packham gown",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 1,
+      "published": "2026-12-01T21:29:45+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1800daf07817",
+      "title": "It Girls With Good Taste Know That These Classic Shoes Will Elevate Any Outfit, No Matter the Season",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/open-toe-slingback-heels-sarah-pidgeon-2026",
+      "summary": "They're fail-proof.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-12-01T21:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e750c1590da1",
+      "title": "What to Wear in Paris This Fall",
+      "link": "https://www.harpersbazaar.com/fashion/trends/a74498080/paris-fall-outfit-ideas/",
+      "summary": "Seven looks to carry you from the museum to the café",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: What to Wear in Paris This Fall...",
+      "score": 1,
+      "published": "2026-12-01T20:54:41+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "bbe24f9abb3a",
+      "title": "What Vogue Editors Bought and Loved This Month",
+      "link": "https://www.vogue.com/article/what-vogue-editors-purchased",
+      "summary": "Curious what Vogue editors actually spend their money on? These are the items that you’ll actually find in our closets this fall.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: What Vogue Editors Bought and Loved This Month...",
+      "score": 0,
+      "published": "2026-12-01T20:52:54+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "66c90b39bba0",
+      "title": "Divorce, Dioramas, Mothers, and Magical Orgasm Pills—The Best Books of 2026 Have Everything",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74567564/2026-best-books/",
+      "summary": "A literacy crisis? Not in our house!",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Divorce, Dioramas, Mothers, and Magical Orgasm Pills—The Best Books of...",
+      "score": 0,
+      "published": "2026-12-01T20:44:50+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "55714f2b93ab",
+      "title": "11 Best PDRN Skincare Products for Your Glowiest Skin Yet",
+      "link": "https://www.vogue.com/article/best-pdrn-serum",
+      "summary": "The ingredient behind salmon-sperm facials isn’t just hype—it’s science. Experts weigh in on the best PDRN serum to try for those intrigued by its results.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 11 Best PDRN Skincare Products for Your Glowiest Skin Yet...",
+      "score": 0,
+      "published": "2026-12-01T20:38:44+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "949508c87a0b",
+      "title": "Sir Michael Caine, Beloved British Screen Actor, Has Died at 93",
+      "link": "https://www.vogue.com/slideshow/michael-caine-remembrance",
+      "summary": "Revisit some lovely, old snapshots of the great English actor from his Swinging Sixties prime.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Sir Michael Caine, Beloved British Screen Actor, Has Died at 93...",
+      "score": 0,
+      "published": "2026-12-01T20:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "11959602355a",
+      "title": "The Hero: H&amp;M’s Holiday 2026 Tailored Jacket",
+      "link": "https://www.harpersbazaar.com/fashion/a74455861/the-hero-hm-holiday-2026-tailored-jacket/",
+      "summary": "A must-have from the editors of BAZAAR.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 0,
+      "published": "2026-12-01T20:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "da6863690b99",
+      "title": "Kink Has Officially Entered the Interior Design Chat",
+      "link": "https://www.vogue.com/article/kink-bdsm-trend-interior-design",
+      "summary": "From black latex sheets to studded rubber stools, designers are bringing BDSM’s visual vocabulary into the living room—no safe word required.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Kink Has Officially Entered the Interior Design Chat...",
+      "score": 1,
+      "published": "2026-12-01T19:12:08+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6cf380c30b2f",
+      "title": "12 Luxury Gifts Worth Wrapping",
+      "link": "https://www.harpersbazaar.com/promotions-all-access/a74480438/luxury-gifts-worth-wrapping/",
+      "summary": "Browse curated picks from Google Holiday 100, including the season’s most-wanted wardrobe staples and skincare.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: 12 Luxury Gifts Worth Wrapping...",
+      "score": 2,
+      "published": "2026-12-01T19:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "66c0d96db07f",
+      "title": "What Does Art Look Like for a Generation Raised on Uncertainty?",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74401739/21st-century-artists/",
+      "summary": "Five artists who have come of age amid the technological revolutions, radical vibe shifts, and global crises of the 21st century are finding something unexpected in it all: possibility.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: What Does Art Look Like for a Generation Raised on Uncertainty?...",
+      "score": 0,
+      "published": "2026-12-01T18:47:12+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cd63b32eae35",
+      "title": "Martine Gutierrez Was Making Art Before She Knew What Art Was",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74403029/martine-gutierrez-interview-2026/",
+      "summary": "From the characters she invented as a child to the entire worlds she constructs now, her work explores the ever-evolving—and ever-tenuous— relationship between self-invention and self-discovery",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Martine Gutierrez Was Making Art Before She Knew What Art Was...",
+      "score": 0,
+      "published": "2026-12-01T18:46:37+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "9cbf7df65d23",
       "title": "Everything You Need to Know About Art Basel Miami Beach 2026",
@@ -79,48 +303,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "a35ac3074abe",
-      "title": "Diesel Pre-Fall 2027",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/diesel",
-      "summary": "",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Diesel Pre-Fall 2027...",
-      "score": 0,
-      "published": "2026-12-01T18:29:23+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "64f8a8ec8570",
-      "title": "Brett Johnson Fall 2027 Menswear",
-      "link": "https://www.vogue.com/fashion-shows/fall-2027-menswear/brett-johnson",
-      "summary": "",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Brett Johnson Fall 2027 Menswear...",
-      "score": 2,
-      "published": "2026-12-01T18:29:23+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cac7851447cd",
-      "title": "Stella McCartney Pre-Fall 2027",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/stella-mccartney",
-      "summary": "",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Stella McCartney Pre-Fall 2027...",
-      "score": 0,
-      "published": "2026-12-01T18:29:23+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "442618be7935",
       "title": "Michelle Yeoh Looks Majestic in Her Leopard-Print Givenchy Coat",
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74577677/michelle-yeoh-leopard-print-givenchy-coat-blade-runner-2099-press-tour/",
@@ -150,14 +332,14 @@
     },
     {
       "id": "4a3fab7e6d4e",
-      "title": "Daniella Kallmeyer Designed 4 Custom Looks—Including a Hand-Beaded Gown—for Her Hamptons Wedding to Allison Ross",
+      "title": "Daniella Kallmeyer Designed 4 Custom Looks—Including a Hand-Beaded Gown—For Her Hamptons Wedding to Allison Ross",
       "link": "https://www.vogue.com/slideshow/daniella-kallmeyer-and-allison-ross-wedding",
-      "summary": "Inspired by vintage Balenciaga and Givenchy silhouettes, the Kallmeyer founder dressed both herself and her bride for an intimate, art-filled celebration at The Watermill Center.",
+      "summary": "Inspired by vintage Balenciaga and Givenchy silhouettes, the Kallmeyer founder dressed both herself and her bride for an intimate, art-filled celebration at the Watermill Center.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: Daniella Kallmeyer Designed 4 Custom Looks—Including a Hand-Beaded Gown—for Her Hamptons Wedding to Allison Ross — A Complete Style Guide",
+      "angle": "Bridal Edit: Daniella Kallmeyer Designed 4 Custom Looks—Including a Hand-Beaded Gown—For Her Hamptons Wedding to Allison Ross — A Complete Style Guide",
       "score": 3,
       "published": "2026-12-01T18:01:56+00:00",
       "discovered_via": "feed"
@@ -219,20 +401,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "3b1e86ce9bcd",
-      "title": "The Luxury Issue is Here!",
-      "link": "https://www.whowhatwear.com/fashion/luxury-issue-2026",
-      "summary": "Featuring Vanessa Kirby.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Luxury Issue is Here!...",
-      "score": 1,
-      "published": "2026-12-01T17:50:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b4b665e97cc3",
       "title": "How to Luxe Your Shelfie",
       "link": "https://www.whowhatwear.com/beauty/fragrance/worlds-oldest-beauty-brands",
@@ -243,6 +411,20 @@
       "aza_category": "Trend Alert",
       "angle": "Fashion Intelligence: How to Luxe Your Shelfie...",
       "score": 1,
+      "published": "2026-12-01T17:50:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3b1e86ce9bcd",
+      "title": "Welcome to the Who What Wear UK Luxury Issue",
+      "link": "https://www.whowhatwear.com/fashion/luxury-issue-2026",
+      "summary": "Featuring Vanessa Kirby.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Welcome to the Who What Wear UK Luxury Issue...",
+      "score": 2,
       "published": "2026-12-01T17:50:00+00:00",
       "discovered_via": "feed"
     },
@@ -416,14 +598,14 @@
     },
     {
       "id": "061b0a283727",
-      "title": "Why This Professor Went Down a Rabbit Hole in Search of the Chronovisor",
+      "title": "In Chronovisor , a Professor Searches for a 1972 Device That Can Project Every Moment in History",
       "link": "https://www.harpersbazaar.com/culture/film-tv/a74570776/chronovisor-film-grasshopper-films-interview/",
-      "summary": "Filmmakers Jack Auen and Kevin Walker cast real-life professor Anne Laure Sellier to helm their “academic noir” Chronovisor",
+      "summary": "Filmmakers Jack Auen and Kevin Walker cast real-life professor Anne Laure Sellier to helm their “academic noir,” Chronovisor",
       "source": "Harper's Bazaar",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Why This Professor Went Down a Rabbit Hole in Search of the Chronoviso...",
+      "angle": "Fashion Intelligence: In Chronovisor , a Professor Searches for a 1972 Device That Can Proje...",
       "score": 0,
       "published": "2026-12-01T16:31:08+00:00",
       "discovered_via": "feed"
@@ -863,20 +1045,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "1d5f3ca214b7",
-      "title": "When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Editorial",
-      "link": "https://www.vogue.com/article/when-in-rome-dress-like-claudia-schiffer-did-in-this-1994-vogue-editorial",
-      "summary": "In advance of Chanel’s Métiers d’art show in Rome, a flashback to a 1994 editorial photographed by Arthur Elgort and starring Claudia Schiffer in the Eternal City.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Edito...",
-      "score": 2,
-      "published": "2026-12-01T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b96bc37d631b",
       "title": "The 2027 Pantone Color of the Year Is a Watery, Hopeful Hue",
       "link": "https://www.vogue.com/article/pantone-color-of-the-year-2027-aqua-splash",
@@ -887,6 +1055,20 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: The 2027 Pantone Color of the Year Is a Watery, Hopeful Hue...",
       "score": 0,
+      "published": "2026-12-01T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1d5f3ca214b7",
+      "title": "When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Editorial",
+      "link": "https://www.vogue.com/article/when-in-rome-dress-like-claudia-schiffer-did-in-this-1994-vogue-editorial",
+      "summary": "In advance of Chanel’s Métiers d’Art show in Rome, a flashback to a 1994 editorial photographed by Arthur Elgort and starring Claudia Schiffer in the Eternal City.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Edito...",
+      "score": 2,
       "published": "2026-12-01T11:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -905,48 +1087,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "f3d0fecc3fe9",
-      "title": "Prada Group Is Changing Its Name to 1913 Group",
-      "link": "https://www.vogue.com/article/prada-group-is-changing-its-name-to-1913-group",
-      "summary": "Prada Group will now be known as 1913 Group, scion Lorenzo Bertelli announced, to better reflect its growing portfolio.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Prada Group Is Changing Its Name to 1913 Group...",
-      "score": 0,
-      "published": "2026-12-01T10:42:40+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cb9ba102220d",
-      "title": "The Vogue Business AI Tracker",
-      "link": "https://www.vogue.com/story/technology/the-vogue-business-ai-tracker",
-      "summary": "Vogue Business brings you a weekly update of the most interesting stories in the world of AI that you need on your radar.Stay tuned as we spotlight AI initiatives in the fashion and beauty industry each week.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Vogue Business AI Tracker...",
-      "score": 2,
-      "published": "2026-12-01T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ee7b83497c9e",
-      "title": "Has AI Pushed Fashion to its ‘Humanwashing’ Era?",
-      "link": "https://www.vogue.com/article/has-ai-pushed-fashion-to-its-humanwashing-era",
-      "summary": "As luxury brands weigh the creative and commercial opportunities of generative AI against the reputational risks, a new marketing dilemma is emerging: how to sell human creativity in an age of “humanwashing”.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Has AI Pushed Fashion to its ‘Humanwashing’ Era?...",
-      "score": 3,
-      "published": "2026-12-01T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b8f6c4feb53d",
       "title": "No Dress, No Problem: Pant-Loving Fashion People Will Wear *This* Outfit Combo to Holiday Parties",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/holiday-party-outfit-ideas-with-pants-for-women",
@@ -958,20 +1098,6 @@
       "angle": "Festive Dressing: How to Own This Occasion",
       "score": 4,
       "published": "2026-12-01T09:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "170bbc7e4a11",
-      "title": "31 Opulent Pieces Fashion Girls Are Pining Over This Winter",
-      "link": "https://www.whowhatwear.com/fashion/shopping/opulent-winter-fashion-2026",
-      "summary": "Jacquard! Satin! Embellishments!",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 31 Opulent Pieces Fashion Girls Are Pining Over This Winter...",
-      "score": 1,
-      "published": "2026-12-01T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -990,15 +1116,29 @@
     },
     {
       "id": "2be13769964b",
-      "title": "Bad News: Cyber Monday’s Over. Good News: These Fashion Girl-Approved Beauty Deals Are Still Available",
+      "title": "Bad News: Cyber Monday's Over, Good News: These Fashion Girl–Approved Beauty Deals Are Still Available",
       "link": "https://www.whowhatwear.com/beauty/extended-cyber-week-beauty-deals-2026",
       "summary": "The sale magic continues.",
       "source": "Who What Wear",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Bad News: Cyber Monday’s Over. Good News: These Fashion Girl-Approved ...",
+      "angle": "Fashion Intelligence: Bad News: Cyber Monday's Over, Good News: These Fashion Girl–Approved ...",
       "score": 2,
+      "published": "2026-12-01T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "170bbc7e4a11",
+      "title": "31 Opulent Pieces Fashion People Are Pining Over This Winter",
+      "link": "https://www.whowhatwear.com/fashion/shopping/opulent-winter-fashion-2026",
+      "summary": "Jacquard! Satin! Embellishments!",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 31 Opulent Pieces Fashion People Are Pining Over This Winter...",
+      "score": 1,
       "published": "2026-12-01T09:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1031,20 +1171,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "e41543b546ed",
-      "title": "Forget Opera Gloves—Chic Dressers Are Wearing These 5 Accessories Instead This Party Season",
-      "link": "https://www.whowhatwear.com/fashion/party/party-accessory-trends-2026",
-      "summary": "Perfect plus ones.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-01T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "1ea54bd2ccce",
       "title": "Let Your Boots Do the Talking: 4 Non-Black Colours That Say \"I’m Chic and Trend-Forward\"",
       "link": "https://www.whowhatwear.com/boot-colour-trends-2026",
@@ -1055,6 +1181,20 @@
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
+      "published": "2026-12-01T07:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e41543b546ed",
+      "title": "Forget Opera Gloves—Chic Dressers Are Wearing These 5 Accessories Instead This Party Season",
+      "link": "https://www.whowhatwear.com/fashion/party/party-accessory-trends-2026",
+      "summary": "Perfect plus ones.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
       "published": "2026-12-01T07:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1084,34 +1224,6 @@
       "angle": "Fashion Intelligence: Parveen Kumar Sharma Joins Beverly Hills Polo Club as Business Head – ...",
       "score": 2,
       "published": "2026-12-01T06:20:59+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7e42eef26501",
-      "title": "‘Behemoth!’ Stars Pedro Pascal and Eva Victor Can’t Stop Making Each Other Laugh (or Cry)",
-      "link": "https://www.vogue.com/article/pedro-pascal-eva-victor-behemoth-interview",
-      "summary": "The two stars talk to Vogue about trading their onscreen romance in Tony Gilroy’s new drama for a real-life friendship.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: ‘Behemoth!’ Stars Pedro Pascal and Eva Victor Can’t Stop Making Each O...",
-      "score": 0,
-      "published": "2026-12-01T05:39:10+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "1b366f2ba918",
-      "title": "From Bans to Banishment, Is This the End of the Influencer as We Know It?",
-      "link": "https://www.vogue.com/article/from-bans-to-banishment-is-this-the-end-of-the-influencer-as-we-know-it",
-      "summary": "The backlash against influencer culture is exposing the limits of the old creator playbook. As audiences fragment across an ever-expanding media landscape, brands are looking for new ways to identify and activate the people who matter.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: From Bans to Banishment, Is This the End of the Influencer as We Know ...",
-      "score": 1,
-      "published": "2026-12-01T05:30:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1326,7 +1438,7 @@
     },
     {
       "id": "123ee7cf582f",
-      "title": "These Festive H&M and J.Crew Finds Will Definitely Sell Out By December 15",
+      "title": "These Festive H&M and J.Crew Finds Will Definitely Sell Out by December 15",
       "link": "https://www.whowhatwear.com/fashion/winter/hm-jcrew-holiday-shopping-2026",
       "summary": "Holiday picks ahead.",
       "source": "Who What Wear",
@@ -1591,20 +1703,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "3f3495559a6a",
-      "title": "Give a Gift They’ll Enjoy All Year",
-      "link": "https://www.harpersbazaar.com/promotions-all-access/a74566809/holiday-gift-subscriptions/",
-      "summary": "Give them a year of expert advice, fresh ideas, and inspiration across the topics they love. With a range of trusted titles to choose from, you can find a subscription that feels personal and keeps them looking forward to more.",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Give a Gift They’ll Enjoy All Year...",
-      "score": 0,
-      "published": "2026-11-30T17:16:45+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "84ad6b0f6689",
       "title": "Must Read: David Koma Steps Down From Blumarine, Dior Names Sabrina Carpenter Its Newest Brand Ambassador",
       "link": "https://fashionista.com/2026/11/david-koma-blumarine-creative-director-exit",
@@ -1619,62 +1717,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b85eb744fe27",
-      "title": "5 Brands That Are Guaranteed to Elevate Your Winter Outfits",
-      "link": "https://www.whowhatwear.com/fashion/shopping/winter-fashion-boucheron-rogervivier-standstudio-liffner-sanctuaryclothing",
-      "summary": "The best arrivals to keep your wardrobe happy this December.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 5 Brands That Are Guaranteed to Elevate Your Winter Outfits...",
-      "score": 2,
-      "published": "2026-11-30T16:57:38+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f7fde7927746",
-      "title": "DeMellier’s Cyber Week Sale Isn’t Over Yet",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74564840/demellier-black-friday-cyber-monday-sale-2026/",
-      "summary": "There are still a few hours left to save on the bags both editors and royals carry",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: DeMellier’s Cyber Week Sale Isn’t Over Yet...",
-      "score": 0,
-      "published": "2026-11-30T16:46:07+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d403754c8743",
-      "title": "Lewis Hamilton Embraces Giallo Ferrari in Qatar",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74565170/lewis-hamilton-yellow-ferrari-outfit-qatar-grand-prix-paddock-style-photos/",
-      "summary": "His fashion will always make a statement",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Lewis Hamilton Embraces Giallo Ferrari in Qatar...",
-      "score": 1,
-      "published": "2026-11-30T16:29:10+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "e4e9af8a0d19",
-      "title": "Zoë Kravitz Looks Like a Millennial Penny Lane in Her Thanksgiving Weekend Look",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74564509/zoe-kravitz-penny-lane-coat-ugg-boots-micro-shorts-thanksgiving-weekend-look/",
-      "summary": "Accessorized with a couple of Y2K-inspired touches",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Zoë Kravitz Looks Like a Millennial Penny Lane in Her Thanksgiving Wee...",
-      "score": 0,
-      "published": "2026-11-30T16:12:35+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "8f652cc4104e",
       "title": "How Kyiv's Changing Nightlife Inspired Cili Nochi's Approach to Occasionwear",
       "link": "https://fashionista.com/2026/11/cili-nochi-anastasia-bobrovska-interview",
@@ -1686,20 +1728,6 @@
       "angle": "Festive Dressing: How to Own This Occasion",
       "score": 5,
       "published": "2026-11-30T16:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "28e9255c4eef",
-      "title": "Monaco’s Royals Kick Off the Christmas Season With a Sparkly, Music-Filled Celebration",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74564492/monaco-royal-family-princess-charlene-kids-christmas-tree-casino-lighting-photos/",
-      "summary": "Princess Charlène was a vision in chocolate brown and gold",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-11-30T15:17:16+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1728,34 +1756,6 @@
       "angle": "Fashion Intelligence: Luvme Hair Highlights Originalive™ Approach to Lasting Human Hair Qual...",
       "score": 2,
       "published": "2026-11-30T15:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "e7997de6beca",
-      "title": "Kirsten Dunst on Becoming the First Celebrity Face of Khaite",
-      "link": "https://www.harpersbazaar.com/fashion/a74535228/kirsten-dunst-khaite-campaign/",
-      "summary": "She talks to Bazaar about the campaign, motherhood, and what Sofia Coppola taught her about style",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-11-30T14:58:19+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "0f41b3d6ae3f",
-      "title": "All the Best Deals from CurrentBody’s Cyber Monday 2026 Sale",
-      "link": "https://www.harpersbazaar.com/beauty/skin-care/a74550448/currentbody-black-friday-2026/",
-      "summary": "Time’s running out to save up to 20 percent on buzzy LED devices, radio frequency tools, and more",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: All the Best Deals from CurrentBody’s Cyber Monday 2026 Sale...",
-      "score": 0,
-      "published": "2026-11-30T13:43:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2825,52 +2825,52 @@
   ],
   "trends": [
     {
-      "term": "alejandro garnacho",
+      "term": "warren buffett",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "windfall tax",
+      "term": "hemant soren",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "copa del rey",
+      "term": "rain",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "airpods pro 3",
+      "term": "सैमसंग",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "antequera vs levante",
+      "term": "t.me",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "dfb-pokal",
+      "term": "న్యూజిలాండ్ జాతీయ క్రికెట్ జట్టు",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "michael caine",
+      "term": "fc cartagena vs elche",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ukraine vs england",
+      "term": "அமைச்சரவை",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "সুদ হার",
+      "term": "యోగి బాబు",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "indian army",
+      "term": "blue",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
