@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T23:46:04.028791+00:00",
+  "generated_at": "2026-12-03T04:36:32.817237+00:00",
   "owned_count": 0,
   "competitor_count": 24,
-  "industry_count": 158,
+  "industry_count": 160,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
@@ -19,7 +19,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Prabal Gurung Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-02T23:42:15+00:00",
+      "published": "2026-12-03T04:35:04+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Chanel Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-02T23:42:15+00:00",
+      "published": "2026-12-03T04:35:04+00:00",
       "discovered_via": "feed"
     },
     {
@@ -47,7 +47,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Lafayette 148 New York Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-02T23:42:15+00:00",
+      "published": "2026-12-03T04:35:04+00:00",
       "discovered_via": "feed"
     },
     {
@@ -61,7 +61,91 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Kenzo Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-02T23:42:15+00:00",
+      "published": "2026-12-03T04:35:04+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ba2eee795007",
+      "title": "RTI activist Deepak Patil shot dead at wedding in Aurad, Karnataka amid personal enmity claims",
+      "link": "https://www.indiatoday.in/india/video/rti-activist-deepak-patil-shot-dead-at-aurad-wedding-venue-in-karnataka-ytvd-3052616-2026-12-03?utm_source=rss",
+      "summary": "RTI activist Deepak Patil shot dead at wedding in Aurad, Karnataka amid personal enmity claims",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: RTI activist Deepak Patil shot dead at wedding in Aurad, Karnataka amid personal enmity claims — A Complete Style Guide",
+      "score": 1,
+      "published": "2026-12-03T03:47:57+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1f3eadf6a38e",
+      "title": "Mango Takes a Softer Approach to Cold-Weather Style",
+      "link": "https://www.fashiongonerogue.com/story/mango-december-2026/",
+      "summary": "Mango gives December dressing a softer touch with lace-trimmed camisoles, shades of green, and jackets worth keeping on. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Mango Takes a Softer Approach to Cold-Weather Style...",
+      "score": 2,
+      "published": "2026-12-03T03:38:04+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ad7284c38c5e",
+      "title": "An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in Rome",
+      "link": "https://www.vogue.com/slideshow/chanel-2027-metiers-dart-front-row-celebrities-rome",
+      "summary": "Lily-Rose Depp! A$AP Rocky! A Chanel show is always stacked with stars—and the label's Italian showcase today was no different.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in R...",
+      "score": 2,
+      "published": "2026-12-03T02:07:42+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cb9608ffa49f",
+      "title": "The Biggest Celebrity Engagements of 2026—So Far",
+      "link": "https://www.vogue.com/article/celebrity-engagements-2026",
+      "summary": "The latest couple to share their engagement news in 2026? Actress Elle Fanning and her boyfriend, Gus Wenner.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-02T23:59:24+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f0ee303432c7",
+      "title": "Anna Van Patten Dresses Up in Lace for Mia Le Journal",
+      "link": "https://www.fashiongonerogue.com/photo-shoot/anna-van-patten-mia-le-journal-2026/",
+      "summary": "Anna Van Patten slips into sheer lace and plush coats for Mia Le Journal’s cover story. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Anna Van Patten Dresses Up in Lace for Mia Le Journal...",
+      "score": 1,
+      "published": "2026-12-02T23:56:07+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c31df4c29bff",
+      "title": "The 18 Most Giftable Hair Products and Tools to Shop Now",
+      "link": "https://www.harpersbazaar.com/beauty/hair/a74521680/best-haircare-gifts/",
+      "summary": "From hair growth devices to coveted stylers that might help them skip a salon visit",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The 18 Most Giftable Hair Products and Tools to Shop Now...",
+      "score": 1,
+      "published": "2026-12-02T23:45:26+00:00",
       "discovered_via": "feed"
     },
     {
@@ -146,20 +230,6 @@
       "angle": "Fashion Intelligence: Morgan Maher Has Always Been That Girl...",
       "score": 0,
       "published": "2026-12-02T21:58:37+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ad7284c38c5e",
-      "title": "An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in Rome",
-      "link": "https://www.vogue.com/slideshow/chanel-2027-metiers-dart-front-row-celebrities-rome",
-      "summary": "Lily-Rose Depp! A$AP Rocky! A Chanel show is always stacked with stars—and the label's Italian showcase today was no different.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in R...",
-      "score": 2,
-      "published": "2026-12-02T21:58:31+00:00",
       "discovered_via": "feed"
     },
     {
@@ -863,20 +933,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "76aa337dc4f1",
-      "title": "Keeping the PhotoVogue spirit alive! The PhotoVogue Monday Story",
-      "link": "https://www.vogue.com/article/keeping-the-spirit-alive-more-than-a-month-in-pictures-the-pvmonday-story",
-      "summary": "Join us in celebrating the pics of the day since June 2025 until today",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Keeping the PhotoVogue spirit alive! The PhotoVogue Monday Story...",
-      "score": 0,
-      "published": "2026-12-02T07:32:45+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "cd5105897423",
       "title": "First Prada, Now Zara and H&M—Winter’s Most Expensive-Looking Coat Trend Is Suddenly Everywhere",
       "link": "https://www.whowhatwear.com/fashion/shopping/best-fur-trimmed-jackets-and-coats",
@@ -1409,20 +1465,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "9c32310c4e22",
-      "title": "“This Is How I Hear Black Music”: Masego Is Our Winter Music Director",
-      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74522411/masego-winter-issue-music-director/",
-      "summary": "The Jamaican American singer crafts an exclusive playlist for Bazaar",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Art & Craft",
-      "angle": "Fashion Intelligence: “This Is How I Hear Black Music”: Masego Is Our Winter Music Director...",
-      "score": 1,
-      "published": "2026-12-01T14:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "646c7594447e",
       "title": "Rahul Agarwal Joins Blackberrys as Senior Vice President",
       "link": "https://in.apparelresources.com/business-news/retail/rahul-agarwal-joins-blackberrys-senior-vice-president/",
@@ -1798,20 +1840,6 @@
       "angle": "Fashion Intelligence: Top 60 Unique Christmas Gift Ideas for Women 2026...",
       "score": 2,
       "published": "2026-11-30T02:00:33+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7c2c346040f4",
-      "title": "Zara’s Holiday Sweaters Are Ready for the Family Photo",
-      "link": "https://www.fashiongonerogue.com/story/zara-holiday-sweaters-2026/",
-      "summary": "Zara gives playful Christmas sweaters a dressier setting, with pointed collars, plaid wraps, and a well-placed beret. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-11-30T02:00:13+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2559,52 +2587,52 @@
   ],
   "trends": [
     {
-      "term": "বিগ বস",
+      "term": "hal share price",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "हार्दिक पंड्या",
+      "term": "एक्सेंचर",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "us",
+      "term": "gmp ipo",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "రాశి",
+      "term": "bel share price",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "किसान",
+      "term": "ಯದುವೀರ್ ಕೃಷ್ಣದತ್ತ ಚಾಮರಾಜ ಒಡೆಯರ್",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "yassir zabiri",
+      "term": "bosch share price",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "पूर्वांचल एक्सप्रेसवे",
+      "term": "இராசி",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ஊதியம்",
+      "term": "ghmc",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "संसद",
+      "term": "ధర",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "jonathan david",
+      "term": "సన్రైజర్స్ హైదరాబాద్",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
