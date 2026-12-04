@@ -1,13 +1,41 @@
 {
-  "generated_at": "2026-12-04T02:48:54.791207+00:00",
+  "generated_at": "2026-12-04T05:44:29.270265+00:00",
   "owned_count": 0,
   "competitor_count": 24,
-  "industry_count": 169,
+  "industry_count": 166,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "383c9d0e8dd6",
+      "title": "Roberto Cavalli Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Roberto Cavalli Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-04T05:40:45+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "06806c26df87",
+      "title": "Dolce & Gabbana Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Dolce & Gabbana Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-04T05:40:45+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "c89ebb61fe58",
       "title": "LaPointe Pre-Fall 2027",
@@ -19,7 +47,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: LaPointe Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +61,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Frederick Anderson Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -47,7 +75,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Veronica Beard Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -61,7 +89,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Cinq à Sept Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -75,7 +103,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Lanvin Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -89,7 +117,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Etro Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
@@ -103,21 +131,49 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Erdem Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-04T02:44:53+00:00",
+      "published": "2026-12-04T05:40:45+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "c565616e858f",
-      "title": "Andhra Pradesh minister criticises Rahul Gandhi for showing photos of women MPs after delimitation bill",
-      "link": "https://www.indiatoday.in/india/video/andhra-pradesh-minister-condemns-rahul-gandhi-over-display-of-women-mps-photos-after-delimitation-bill-ytvd-3053502-2026-12-04?utm_source=rss",
-      "summary": "Andhra Pradesh minister criticises Rahul Gandhi for showing photos of women MPs after delimitation bill",
+      "id": "5a9ee4472ce6",
+      "title": "“You Can Feel the Buzz”: How Dublin Is Prepping for Dior",
+      "link": "https://www.vogue.com/article/you-can-feel-the-buzz-how-dublin-is-prepping-for-dior",
+      "summary": "Vogue Business caught up with students, hoteliers, shopkeepers and more as they prepared for Dior’s Dublin Fall show.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: “You Can Feel the Buzz”: How Dublin Is Prepping for Dior...",
+      "score": 1,
+      "published": "2026-12-04T05:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "7120da051a14",
+      "title": "Wasn't shown will, forced to sign: Scindia's cousin challenges estate deal",
+      "link": "https://www.indiatoday.in/india/madhya-pradesh/story/vijaya-raje-scindia-estate-dispute-jyotiraditya-scindias-cousin-pratima-devi-challenges-family-settlement-ptag-3053540-2026-12-04?utm_source=rss",
+      "summary": "Wasn't shown will, forced to sign: Scindia's cousin challenges estate deal",
       "source": "India Today Fashion",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Andhra Pradesh minister criticises Rahul Gandhi for showing photos of ...",
+      "angle": "Fashion Intelligence: Wasn't shown will, forced to sign: Scindia's cousin challenges estate ...",
       "score": 1,
-      "published": "2026-12-04T02:13:16+00:00",
+      "published": "2026-12-04T05:05:49+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "902652a01579",
+      "title": "An Editor's Picks: 7 Fashion Brands to Know in 2027 If You Want to Stay Ahead of the Curve",
+      "link": "https://www.whowhatwear.com/fashion/new-fashion-brands-to-know-2027",
+      "summary": "\"Where did you get from?\"",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: An Editor's Picks: 7 Fashion Brands to Know in 2027 If You Want to Sta...",
+      "score": 2,
+      "published": "2026-12-04T03:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -317,20 +373,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ef40ebb2ae7b",
-      "title": "Quality Time! Luxe Watches for a Cozy Game Night",
-      "link": "https://www.vogue.com/article/quality-time-luxe-watches-for-a-cozy-game-night",
-      "summary": "It’s easy to lose track of time during the holidays, especially on a nice night in. Should you want to keep an eye on the hour, though, here are some nice ways to do it.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Quality Time! Luxe Watches for a Cozy Game Night...",
-      "score": 0,
-      "published": "2026-12-03T20:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "daa7096eb440",
       "title": "12 Stunning Photos Of A Young Julianne Moore",
       "link": "https://www.vogue.com/slideshow/photos-of-young-julianne-moore",
@@ -340,6 +382,20 @@
       "is_competitor": false,
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: 12 Stunning Photos Of A Young Julianne Moore...",
+      "score": 0,
+      "published": "2026-12-03T20:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ef40ebb2ae7b",
+      "title": "Quality Time! Luxe Watches for a Cozy Game Night",
+      "link": "https://www.vogue.com/article/quality-time-luxe-watches-for-a-cozy-game-night",
+      "summary": "It’s easy to lose track of time during the holidays, especially on a nice night in. Should you want to keep an eye on the hour, though, here are some nice ways to do it.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Quality Time! Luxe Watches for a Cozy Game Night...",
       "score": 0,
       "published": "2026-12-03T20:00:00+00:00",
       "discovered_via": "feed"
@@ -415,20 +471,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "699846bac33d",
-      "title": "Stones, sticks, chairs rain on Bihar wedding guests amid clash over Bhojpuri song",
-      "link": "https://www.indiatoday.in/india/story/muzaffarpur-wedding-violence-bhojpuri-song-dance-row-four-detained-3053435-2026-12-03?utm_source=rss",
-      "summary": "Stones, sticks, chairs rain on Bihar wedding guests amid clash over Bhojpuri song",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: Stones, sticks, chairs rain on Bihar wedding guests amid clash over Bhojpuri song — A Complete Style Guide",
-      "score": 1,
-      "published": "2026-12-03T18:22:18+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "838478221cf9",
       "title": "52 Thoughts I Had About Episode 1 of Netflix’s New ‘Pride and Prejudice’",
       "link": "https://www.vogue.com/article/52-thoughts-pride-and-prejudice-netflix-episode-1",
@@ -454,20 +496,6 @@
       "angle": "Fashion Intelligence: Who Is Elle Fanning’s Fiancé, Gus Wenner?...",
       "score": 0,
       "published": "2026-12-03T18:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7cf273fe796d",
-      "title": "Lalu Yadav sends show-cause notices to daughter Misa, 2 RJD MPs for cross-voting",
-      "link": "https://www.indiatoday.in/india/story/lalu-yadavs-show-cause-notice-to-3-rjd-mps-including-daughter-misa-bharti-for-voting-for-delimitation-bill-3053437-2026-12-03?utm_source=rss",
-      "summary": "Lalu Yadav sends show-cause notices to daughter Misa, 2 RJD MPs for cross-voting",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Lalu Yadav sends show-cause notices to daughter Misa, 2 RJD MPs for cr...",
-      "score": 1,
-      "published": "2026-12-03T17:47:30+00:00",
       "discovered_via": "feed"
     },
     {
@@ -765,34 +793,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "1e500ea7afbb",
-      "title": "Zendaya on ‘Dune: Part 3,’ Married Life, Teasing-As-Love-Language, and (Much) More | Read Vogue’s Winter 2027 Cover Story",
-      "link": "https://www.vogue.com/article/zendaya-winter-cover-2027-interview",
-      "summary": "See inside Vogue’s cover story on Zendaya for the Winter 2027 issue.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Zendaya on ‘Dune: Part 3,’ Married Life, Teasing-As-Love-Language, and...",
-      "score": 0,
-      "published": "2026-12-03T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d144d14f34d2",
-      "title": "A Visual History of Zendaya’s Method Dressing",
-      "link": "https://www.vogue.com/article/zendaya-method-dressing-history",
-      "summary": "In honor of her fourth Vogue cover, take a look back at Zendaya’s long history of method dressing, from ‘The Greatest Showman’ to ‘Dune: Part Three.’",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: A Visual History of Zendaya’s Method Dressing...",
-      "score": 2,
-      "published": "2026-12-03T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "c958a9508e12",
       "title": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
       "link": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
@@ -804,20 +804,6 @@
       "angle": "Fashion Intelligence: L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow ...",
       "score": 1,
       "published": "2026-12-03T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cf61de83f6d3",
-      "title": "Elle Fanning’s Engagement Ring Revives an Elizabeth Taylor Favorite",
-      "link": "https://www.vogue.com/article/elle-fanning-engagement-ring-asscher-cut",
-      "summary": "While Taylor Swift and Selena Gomez have opted for old mine- and marquise-cut diamonds, Elle Fanning’s Asscher-cut stone harks back to Art Deco era glamour",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Fashion Intelligence: Elle Fanning’s Engagement Ring Revives an Elizabeth Taylor Favorite...",
-      "score": 0,
-      "published": "2026-12-03T12:07:03+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1591,20 +1577,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "cd5105897423",
-      "title": "First Prada, Now Zara and H&M—Winter’s Most Expensive-Looking Coat Trend Is Suddenly Everywhere",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-fur-trimmed-jackets-and-coats",
-      "summary": "Cosy never looked better.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-02T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b90021fdd66c",
       "title": "For Love & Lemons’ Holiday Lounge Is a Homebody’s Dream",
       "link": "https://www.fashiongonerogue.com/story/for-love-lemons-holiday-lounge-2026/",
@@ -1812,20 +1784,6 @@
       "angle": "Fashion Intelligence: Research & Development Showroom Is Hiring A Wholesale Account Executiv...",
       "score": 5,
       "published": "2026-12-01T15:10:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "646c7594447e",
-      "title": "Rahul Agarwal Joins Blackberrys as Senior Vice President",
-      "link": "https://in.apparelresources.com/business-news/retail/rahul-agarwal-joins-blackberrys-senior-vice-president/",
-      "summary": "Blackberrys has appointed Rahul Agarwal as Senior Vice President. He brings over two decades of experience across Indian and international markets. Agarwal joins Blackberrys from Metro Brands Limited, where he served as Vice President (Business Head). He previously spent nearly 15 years with Bata across India and Malay",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Rahul Agarwal Joins Blackberrys as Senior Vice President...",
-      "score": 1,
-      "published": "2026-12-01T13:58:11+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2713,52 +2671,52 @@
   ],
   "trends": [
     {
-      "term": "new covid 19 variant perijove",
+      "term": "panchayat panchayat season 5",
+      "summary": "",
+      "aza_category": "Trend Alert"
+    },
+    {
+      "term": "pun vs ap",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "nep vs ita",
+      "term": "গ্রেফতার",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "lil wayne",
+      "term": "ડિસેમ્બર ૪",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "বিল",
+      "term": "punjab vs andhra",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "lalu prasad yadav",
+      "term": "முதலைகள்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "गुरुग्राम",
+      "term": "axis bank share price",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "emma watson",
+      "term": "राशिफल",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "prajavani cartoon",
+      "term": "money control",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "utpanna ekadashi 2026",
-      "summary": "",
-      "aza_category": "Fashion & Style"
-    },
-    {
-      "term": "सैयद मुश्ताक अली ट्रॉफी",
+      "term": "జెన్సన్ హువాంగ్",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
