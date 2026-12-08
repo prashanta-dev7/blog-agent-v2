@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:45:36.838033+00:00",
+  "generated_at": "2026-12-08T16:14:20.413360+00:00",
   "owned_count": 0,
   "competitor_count": 24,
   "industry_count": 179,
@@ -8,6 +8,20 @@
     "US": 1791
   },
   "articles": [
+    {
+      "id": "60ff5c9c4144",
+      "title": "Carolina Herrera Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/carolina-herrera",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Carolina Herrera Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-08T16:10:10+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "d5b2e7ce8fda",
       "title": "Khaite Pre-Fall 2027",
@@ -19,7 +33,217 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Khaite Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-08T12:42:15+00:00",
+      "published": "2026-12-08T16:10:10+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f8685be41c00",
+      "title": "These Jeans Trends Are Losing Their Cool Factor in 2027—Here's What's Replacing Them",
+      "link": "https://www.whowhatwear.com/fashion/denim/dated-jeans-trends-2027",
+      "summary": "Denim, but make it 2027.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-08T16:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d5d41731bf4b",
+      "title": "The 8 Standout Fragrances to Add to Your Wardrobe",
+      "link": "https://www.harpersbazaar.com/beauty/a74464748/ulta-beauty-fragrances-prestige/",
+      "summary": "Discover an alluring selection of luxury scents and exclusive launches at Ulta Beauty.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: The 8 Standout Fragrances to Add to Your Wardrobe...",
+      "score": 3,
+      "published": "2026-12-08T16:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "84e7ef7a6841",
+      "title": "Anya Taylor-Joy Trades Her Splattered Dune: Part Three Premiere Gown for a Sheer Maison Margiela After-Party Dress",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74639720/anya-taylor-joy-nude-sheer-maison-margiela-dress-dune-paris-premiere-photos/",
+      "summary": "When in Paris!",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Anya Taylor-Joy Trades Her Splattered Dune: Part Three Premiere Gown f...",
+      "score": 2,
+      "published": "2026-12-08T15:42:26+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6190356944f6",
+      "title": "Miley Cyrus and Maxx Morando Step Out for Their First Date Night Since Their Wedding",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74639706/miley-cyrus-maxx-morando-first-date-night-post-wedding-photos/",
+      "summary": "And the moment served as a sweet nod to Miley’s mom",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: Miley Cyrus and Maxx Morando Step Out for Their First Date Night Since Their Wedding — A Complete Style Guide",
+      "score": 1,
+      "published": "2026-12-08T15:37:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "890628afb476",
+      "title": "Richard Burbridge Wants to Photograph the Sweat and Patina of His Subjects",
+      "link": "https://www.harpersbazaar.com/culture/film-tv/a74604069/richard-burbridge-je-suis-casting-frontal-interview/",
+      "summary": "The photographer and casting director Franziska Bachofen-Ech team up for a one-night showing of portraits in “Frontal”",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Richard Burbridge Wants to Photograph the Sweat and Patina of His Subj...",
+      "score": 1,
+      "published": "2026-12-08T15:37:24+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "80ef1e0143b9",
+      "title": "Cindy Crawford Shares a Heartbreaking Reflection on Grief, Two Months After Son Presley’s Death",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74639665/cindy-crawford-statement-grief-after-son-presley-gerber-death-instagram-post/",
+      "summary": "“I’m not worried about Presley. I talk to him all the time,” she writes. “Now I worry about us. How we move forward carrying this loss.”",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Cindy Crawford Shares a Heartbreaking Reflection on Grief, Two Months ...",
+      "score": 0,
+      "published": "2026-12-08T15:11:21+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f17e4ea3e5b3",
+      "title": "Geraldine Viswanathan On How Elmo Turned Her Off Movies As a Child",
+      "link": "https://www.harpersbazaar.com/culture/film-tv/a74523691/geraldine-viswanathan-first-now-next/",
+      "summary": "The actress stars in the Dig , the new Peacock show created by Mike Schur and Amy Poehler",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Geraldine Viswanathan On How Elmo Turned Her Off Movies As a Child...",
+      "score": 1,
+      "published": "2026-12-08T14:53:58+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "546b8406fb64",
+      "title": "Marcel Dzama Makes Sense of the World by Going to the Moon",
+      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74634998/marcel-dzama-who-loves-the-moon/",
+      "summary": "A special pop-up installation, created in collaboration with Capital One, took place in early December as part of Miami Art Week.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Marcel Dzama Makes Sense of the World by Going to the Moon...",
+      "score": 0,
+      "published": "2026-12-08T14:50:26+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ae7cfd9b0c6a",
+      "title": "Vogue Toasted to the Best Dressed People of 2026 With a Stylish Cocktail Party at Faux",
+      "link": "https://www.vogue.com/slideshow/vogue-best-dressed-list-party",
+      "summary": "Upon arrival, hosts Cole Escola, Paloma Elsesser, Sarah Pidgeon, and Audrey Nuna made a beeline for their Barbies, recreated in their likeness and kitted out in miniature versions of their memorable outfits from the year past.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Vogue Toasted to the Best Dressed People of 2026 With a Stylish Cockta...",
+      "score": 2,
+      "published": "2026-12-08T14:49:28+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b2f7d3d4f465",
+      "title": "Emma Mackey Enters the Fantastical, Fashionable World of Greta Gerwig’s ‘Narnia: The Magician’s Nephew’",
+      "link": "https://www.vogue.com/article/emma-mackey-enters-greta-gerwigs-narnia-the-magicians-nephew",
+      "summary": "She plays sorceress Jadis, with a look that is a cross between Joan Jett and Patti Smith",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Emma Mackey Enters the Fantastical, Fashionable World of Greta Gerwig’...",
+      "score": 1,
+      "published": "2026-12-08T14:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "843a980025f4",
+      "title": "Alexandria Ocasio-Cortez Announces Her Run for Chuck Schumer’s Senate Seat in 2028",
+      "link": "https://www.vogue.com/article/alexandria-ocasio-cortez-senate-run-announcement",
+      "summary": "Following Chuck Schumer’s surprise retirement announcement this past weekend, the New York representative Alexandria Ocasio-Cortez confirmed she is entering the race to succeed him in 2028.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Alexandria Ocasio-Cortez Announces Her Run for Chuck Schumer’s Senate ...",
+      "score": 0,
+      "published": "2026-12-08T13:56:51+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "4ff78578d310",
+      "title": "Lola Bute’s Fashion Awards Essentials? Diet Coke, a Tea Towel and Jimmy Choos",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/lola-bute-fashion-awards-2026-outfit-jimmy-choo",
+      "summary": "Oh, what a night!",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Lola Bute’s Fashion Awards Essentials? Diet Coke, a Tea Towel and Jimm...",
+      "score": 1,
+      "published": "2026-12-08T13:26:03+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6de5d399c20b",
+      "title": "Rosalía Pairs Ballet Layers with New Balance’s 990v7",
+      "link": "https://www.fashiongonerogue.com/story/rosalia-new-balance-990v7-2026/",
+      "summary": "Rosalía and New Balance find an easy balance between loose sportswear, soft pink knitwear, and chunky sneakers. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Rosalía Pairs Ballet Layers with New Balance’s 990v7...",
+      "score": 1,
+      "published": "2026-12-08T13:05:18+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f5fa426ee6ca",
+      "title": "13 Designers Craft Custom Stockings—and Share Their Go-To Gifts Under $300",
+      "link": "https://www.vogue.com/article/designer-stocking-stuffers-2026",
+      "summary": "Designers around the world share their custom Christmas stockings and favorite under $300 stocking stuffers.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "The Craft Story: Celebrating the Hands Behind the Fabric",
+      "score": 2,
+      "published": "2026-12-08T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "90274826e703",
+      "title": "Meet 'Zombie Cells,' Longevity Skin Care’s Latest Frontier",
+      "link": "https://fashionista.com/2026/12/zombie-cells-senescent-cells-anti-aging-skin-care",
+      "summary": "Brands like OneSkin, Peach &amp; Lily and Parëva Beauty are leading skin-care innovations combating a key player in the aging process.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Meet 'Zombie Cells,' Longevity Skin Care’s Latest Frontier...",
+      "score": 2,
+      "published": "2026-12-08T13:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -32,6 +256,20 @@
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Fashion Intelligence: The Category Is: Editor Empties—15 Beauty Products We Used to the Very...",
+      "score": 1,
+      "published": "2026-12-08T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "7ea492764b5d",
+      "title": "An Exercise in Exquisite Taste: The Fine Jewelry Gift Guide",
+      "link": "https://www.whowhatwear.com/fashion/jewelry/fine-jewelry-gift-guide-2026",
+      "summary": "Whether you're new to fine jewelry or are a seasoned pro.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: An Exercise in Exquisite Taste: The Fine Jewelry Gift Guide...",
       "score": 1,
       "published": "2026-12-08T12:00:00+00:00",
       "discovered_via": "feed"
@@ -62,20 +300,6 @@
       "angle": "Fashion Intelligence: On the Podcast: Vogue Editors Discuss the Surge of New Female Creative...",
       "score": 2,
       "published": "2026-12-08T11:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f75e21c260db",
-      "title": "Kerala jewellery heist mastermind arrested in Mysuru; stolen gold still missing",
-      "link": "https://www.indiatoday.in/india/story/palakkad-jewellery-robbery-planner-arrested-in-mysuru-stolen-gold-missing-ptag-3056735-2026-12-08?utm_source=rss",
-      "summary": "Kerala jewellery heist mastermind arrested in Mysuru; stolen gold still missing",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Kerala jewellery heist mastermind arrested in Mysuru; stolen gold stil...",
-      "score": 1,
-      "published": "2026-12-08T11:08:56+00:00",
       "discovered_via": "feed"
     },
     {
@@ -751,20 +975,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "a92e4dfe296a",
-      "title": "What’s In Store for Fashion Supply Chains This Winter?",
-      "link": "https://www.vogue.com/article/whats-in-store-for-fashion-supply-chains-this-winter",
-      "summary": "After a summer defined by extreme heat, suppliers in the Northern Hemisphere are now facing extreme cold. But without fair wages, better purchasing practices and long-term supply chain investments, it’s hard for suppliers to adapt.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: What’s In Store for Fashion Supply Chains This Winter?...",
-      "score": 1,
-      "published": "2026-12-07T13:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "f9945cb30ccb",
       "title": "14 Best Sling Bags For Men: Top Carriers in 2026)",
       "link": "https://www.fashionbeans.com/article/best-sling-bags-for-men/",
@@ -807,34 +1017,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "d21eaa25b227",
-      "title": "20 Wedding Suits for the Bride That Go Beyond the Big, White Gown",
-      "link": "https://www.vogue.com/article/best-wedding-suits-and-sets",
-      "summary": "From crisp jacket and trouser sets to chic skirt and blazer combos, we found 20 wedding suits perfect for the modern bride.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: 20 Wedding Suits for the Bride That Go Beyond the Big, White Gown — A Complete Style Guide",
-      "score": 2,
-      "published": "2026-12-07T12:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "00e731b00795",
-      "title": "Is It Time For a Frosted Tips Revival?",
-      "link": "https://www.vogue.com/article/frosted-tips-hair-revival-how-to-get-the-look",
-      "summary": "A pro stylist weighs in on the trend—and shares how to get the look in a 2026 (not 2006) way.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Is It Time For a Frosted Tips Revival?...",
-      "score": 1,
-      "published": "2026-12-07T12:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "46ae4f2e7781",
       "title": "Fashion People Still Wear Ankle Boots With Jeans—They Just Choose This Boot Trend Over Any Other",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/curved-heel-ankle-boots-jeans-trend-sandra-bullock-2026",
@@ -860,34 +1042,6 @@
       "angle": "Fashion Intelligence: 8 Best Brands Like Ralph Lauren: 2026 Top Style Alternatives...",
       "score": 3,
       "published": "2026-12-07T11:45:17+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ce4f43037f9f",
-      "title": "These Are Fashion’s It Items of 2026, From Sidewalk-Hugging Sandals to a Must-Have Silk Robe Coat",
-      "link": "https://www.vogue.com/article/these-are-fashions-it-items-of-2026-from-sidewalk-hugging-sandals-to-a-must-have-silk-robe-coat",
-      "summary": "For 2026, it may be near impossible to sum up the state of fashion in a single word, but one thing’s for certain: we had fun covering it. Check out Vogue’s top it items of the year.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: These Are Fashion’s It Items of 2026, From Sidewalk-Hugging Sandals to...",
-      "score": 2,
-      "published": "2026-12-07T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "6a9c7c20d72c",
-      "title": "The Best Sneakers for Women Will Never Go Out of Style",
-      "link": "https://www.vogue.com/slideshow/best-sneakers-for-women",
-      "summary": "Shop Vogue’s top sneakers picks for women—from heritage white classics to sumptuous suede styles.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Art & Craft",
-      "angle": "Fashion Intelligence: The Best Sneakers for Women Will Never Go Out of Style...",
-      "score": 1,
-      "published": "2026-12-07T11:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1605,48 +1759,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "0ca096b1fef0",
-      "title": "Victoria Beckham Just Wore the Shoe Colour Trend That Makes All-Black Much More Interesting",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/cobalt-blue-heels-trend-victoria-beckham-2026",
-      "summary": "Such an upgrade.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 1,
-      "published": "2026-12-05T10:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "59986de1690c",
-      "title": "Practical, Personal, and Chic: 36 Gifts That Will Impress the Stylish Traveler in Your Life",
-      "link": "https://www.whowhatwear.com/fashion/shopping/best-travel-gifts",
-      "summary": "From hardworking accessories to airport-outfit upgrades.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Practical, Personal, and Chic: 36 Gifts That Will Impress the Stylish ...",
-      "score": 1,
-      "published": "2026-12-05T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c293ad826dbd",
-      "title": "Not Every Dress Works With Tights and Boots—Apple Martin's $178 One Does",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/apple-martin-red-dress",
-      "summary": "It's bound to sell out.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Not Every Dress Works With Tights and Boots—Apple Martin's $178 One Do...",
-      "score": 1,
-      "published": "2026-12-05T09:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "8c83a7992fe0",
       "title": "BIBA Appoints Amit Gupta as Head of Fabric – Sourcing",
       "link": "https://in.apparelresources.com/business-news/retail/biba-appoints-amit-gupta-head-fabric-sourcing/",
@@ -1857,62 +1969,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ce13b73e7df9",
-      "title": "How to Build the Perfect Winter Capsule Wardrobe",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74580581/winter-capsule-wardrobe-2026/",
-      "summary": "The 26 pieces you can mix, match, and wear throughout the season",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: How to Build the Perfect Winter Capsule Wardrobe...",
-      "score": 2,
-      "published": "2026-12-04T15:42:50+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5f741f0ba1f0",
-      "title": "Penélope Cruz Performances, Ranked",
-      "link": "https://www.harpersbazaar.com/culture/film-tv/a74590775/penelope-cruz-performances-ranked/",
-      "summary": "Six of the 10 films come from her career-long partnership with Pedro Almodóvar",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Penélope Cruz Performances, Ranked...",
-      "score": 0,
-      "published": "2026-12-04T15:25:58+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7ad0d10875e9",
-      "title": "Duchess Meghan Wears the Perfect Party Dress With Petal Sleeves",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74612568/meghan-markle-velvet-party-dress-petal-sleeves-the-fold-london-shop/",
-      "summary": "Introducing: your next holiday outfit",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Duchess Meghan Wears the Perfect Party Dress With Petal Sleeves...",
-      "score": 3,
-      "published": "2026-12-04T15:20:32+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "fae27396ae90",
-      "title": "Olivia Colman's Low Chignon Is the Styling Trick That Makes Mature Hair Look So Elegant: How to Recreate It",
-      "link": "https://www.harpersbazaar.com/beauty/diet-fitness/a74612755/olivia-colman-low-chignon-hairstyle/",
-      "summary": "It's sophisticated and surprisingly easy to recreate",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Olivia Colman's Low Chignon Is the Styling Trick That Makes Mature Hai...",
-      "score": 0,
-      "published": "2026-12-04T14:56:01+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "8cb9906843a7",
       "title": "Kidbea Reports Rs 50 Cr Revenue in H1 FY27, GMV Jumps 97.6%",
       "link": "https://in.apparelresources.com/business-news/retail/kidbea-reports-rs-50-cr-revenue-h1-fy27-gmv-jumps-97-6/",
@@ -1997,20 +2053,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "a0af49430e5e",
-      "title": "The 45 Best Fitness Gifts for the Most Active Person You Know",
-      "link": "https://www.harpersbazaar.com/beauty/health/g23900366/best-fitness-gifts-ideas/",
-      "summary": "From a Prada exercise mat to a top-rated pair of compression boots",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The 45 Best Fitness Gifts for the Most Active Person You Know...",
-      "score": 0,
-      "published": "2026-12-03T23:10:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "a4e039da7b84",
       "title": "Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA",
       "link": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
@@ -2022,34 +2064,6 @@
       "angle": "Fashion Intelligence: Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA...",
       "score": 2,
       "published": "2026-12-03T23:03:09+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "05f9b719ba11",
-      "title": "Kylie Jenner Makes a Surprise Appearance at the Dune: Part Three After-Party in ’80s Comme des Garçons",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74604920/kylie-jenner-surprise-appearance-dune-part-three-after-party/",
-      "summary": "She joined boyfriend Timothée Chalamet for the celebration",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Kylie Jenner Makes a Surprise Appearance at the Dune: Part Three After...",
-      "score": 0,
-      "published": "2026-12-03T22:13:58+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "12739e43bb4f",
-      "title": "Margot Robbie’s Square-Toe Chanel Heels Are the Highlight of Her Look",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74603461/margot-robbie-square-toe-chanel-heels-wuthering-heights-london-screening-photos/",
-      "summary": "She chose a sharp, layered look for a Wuthering Heights screening in London",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Margot Robbie’s Square-Toe Chanel Heels Are the Highlight of Her Look...",
-      "score": 0,
-      "published": "2026-12-03T20:42:13+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2501,20 +2515,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "dcdd16e389c8",
-      "title": "Rooms Showroom Is Hiring an Account Executive in New York, NY (Hybrid)",
-      "link": "https://fashionista.com/2026/11/rooms-showroom-is-hiring-an-account-executive-in-new-york-ny-2",
-      "summary": "ROOMS is a multi-brand womenswear showroom based in SoHo, New York, representing a curated portfolio of contemporary fashion brands from the U.S. and around the world.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Rooms Showroom Is Hiring an Account Executive in New York, NY (Hybrid)...",
-      "score": 5,
-      "published": "2026-11-18T17:39:58+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "8b37d0a3aaf1",
       "title": "Priyanka Jawalkar Stuns in a Hot Pink Sheer Saree with Teal and Gold Bangles",
       "link": "https://southindiafashion.com/2026/12/priyanka-jawalkar-stuns-in-a-hot-pink-sheer-saree-with-teal-and-gold-bangles.html",
@@ -2853,52 +2853,52 @@
   ],
   "trends": [
     {
-      "term": "ಷೇರು",
+      "term": "acl two",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "अखिलेश यादव",
+      "term": "manoj kumar bhatia actor",
+      "summary": "",
+      "aza_category": "Celebrity Style"
+    },
+    {
+      "term": "मनोज कुमार",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "anticipatory bail",
+      "term": "pepe",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "निसान",
+      "term": "al hussein vs al-seeb",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "અમિત શાહ",
+      "term": "विधिमंडळ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "oppo coloros 17 december rollout",
+      "term": "పెట్టుబడి",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "భారత మహిళల జాతీయ క్రికెట్ జట్టు",
+      "term": "கன்னியாகுமரி",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "राजस्थान रॉयल्स",
+      "term": "perijove covid variant",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "సుమలత",
-      "summary": "",
-      "aza_category": "Fashion & Style"
-    },
-    {
-      "term": "rasikh salam baroda",
+      "term": "गुरनूर बराड़",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
