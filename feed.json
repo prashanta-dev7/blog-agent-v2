@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T16:25:07.639049+00:00",
+  "generated_at": "2026-12-12T20:25:27.451769+00:00",
   "owned_count": 0,
-  "competitor_count": 20,
-  "industry_count": 167,
+  "competitor_count": 22,
+  "industry_count": 165,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
@@ -19,7 +19,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Heirlome Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-12T16:19:51+00:00",
+      "published": "2026-12-12T20:22:15+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Ashlyn Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-12T16:19:51+00:00",
+      "published": "2026-12-12T20:22:15+00:00",
       "discovered_via": "feed"
     },
     {
@@ -47,7 +47,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: LoveShackFancy Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-12T16:19:51+00:00",
+      "published": "2026-12-12T20:22:15+00:00",
       "discovered_via": "feed"
     },
     {
@@ -61,7 +61,77 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Fforme Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-12T16:19:51+00:00",
+      "published": "2026-12-12T20:22:15+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f7eb8feca253",
+      "title": "The American Designer Fashion People Are Loving Right Now",
+      "link": "https://www.whowhatwear.com/fashion/shopping/emily-dawn-long",
+      "summary": "Shop one of the industry's most exciting labels.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: The American Designer Fashion People Are Loving Right Now...",
+      "score": 3,
+      "published": "2026-12-12T20:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "8b0a5709c646",
+      "title": "The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee Date",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74684485/justin-hailey-bieber-matching-sporty-90s-neon-looks-coffee-date-photos/",
+      "summary": "So ’90s",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Biebers Match in Sporty Neon Statements for a Los Angeles Coffee D...",
+      "score": 0,
+      "published": "2026-12-12T19:04:19+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cc35bbb0d117",
+      "title": "I’m Not Shy About Asking Random People on the Street Where They Got Something—28 Fashion and Beauty Links I’ve Collected Lately",
+      "link": "https://www.whowhatwear.com/fashion/shopping/editor-fashion-beauty-recommendations",
+      "summary": "Who needs an algorithm when you live in New York?",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: I’m Not Shy About Asking Random People on the Street Where They Got So...",
+      "score": 2,
+      "published": "2026-12-12T18:17:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9ea6581e9c8a",
+      "title": "Zendaya and Timothée Chalamet’s Matching Dune Looks Prove Double the Leather, Double the Fun",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/",
+      "summary": "Their BFF style strikes again",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Zendaya and Timothée Chalamet’s Matching Dune Looks Prove Double the L...",
+      "score": 1,
+      "published": "2026-12-12T17:32:06+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f56ccd916e59",
+      "title": "Zendaya and Timothée Chalamet Leave Arrakis and Enter The Matrix",
+      "link": "https://www.vogue.com/article/zendaya-and-timothee-chalamet-leave-arrakis-and-enter-the-matrix-2026-12-12",
+      "summary": "Is that Paul and Chani or Neo and Trinity? The “Dune: Part Three” costars appear to be method dressing for another sci-fi franchise.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Zendaya and Timothée Chalamet Leave Arrakis and Enter The Matrix...",
+      "score": 1,
+      "published": "2026-12-12T17:08:38+00:00",
       "discovered_via": "feed"
     },
     {
@@ -104,20 +174,6 @@
       "angle": "Fashion Intelligence: The Place We Carry by Mehrdad Mosaferi...",
       "score": 0,
       "published": "2026-12-12T14:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "63d70f17fa71",
-      "title": "Rahul Gandhi leads a strong roadshow in Jaipur with large crowds",
-      "link": "https://www.indiatoday.in/india/video/rahul-gandhi-leads-roadshow-in-jaipur-showcasing-political-strength-ytvd-3059907-2026-12-12?utm_source=rss",
-      "summary": "Rahul Gandhi leads a strong roadshow in Jaipur with large crowds",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Rahul Gandhi leads a strong roadshow in Jaipur with large crowds...",
-      "score": 1,
-      "published": "2026-12-12T13:02:01+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1115,20 +1171,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "2202f9b439f9",
-      "title": "The Spring 2027 Jewelry Trends to Shop Next Season",
-      "link": "https://www.vogue.com/article/spring-2027-jewelry-trends",
-      "summary": "Designers have spoken: Beaded necklaces, starburst earrings, brooches, and shoulder dusters are the jewelry trends to embrace for spring 2027.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-12-11T14:01:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "99a988c7a130",
       "title": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
       "link": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
@@ -1283,20 +1325,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "d143d16a6bac",
-      "title": "I Don't Do Boring Beauty Gifts—17 Gift Sets That Scream \"I Know What I'm Talking About\"",
-      "link": "https://www.whowhatwear.com/beauty/best-beauty-christmas-gift-sets",
-      "summary": "Straight from an editor's wish list.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: I Don't Do Boring Beauty Gifts—17 Gift Sets That Scream \"I Know What I...",
-      "score": 1,
-      "published": "2026-12-11T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "9113793945ff",
       "title": "It’s True, These Jeans Trends Are Starting to Feel a Little “Dated” Now",
       "link": "https://www.whowhatwear.com/fashion/denim/dated-winter-jeans-trends-2026",
@@ -1306,6 +1334,20 @@
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-11T07:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d143d16a6bac",
+      "title": "I Don't Do Boring Beauty Gifts—17 Gift Sets That Scream \"I Know What I'm Talking About\"",
+      "link": "https://www.whowhatwear.com/beauty/best-beauty-christmas-gift-sets",
+      "summary": "Straight from an editor's wish list.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I Don't Do Boring Beauty Gifts—17 Gift Sets That Scream \"I Know What I...",
       "score": 1,
       "published": "2026-12-11T07:00:00+00:00",
       "discovered_via": "feed"
@@ -1364,48 +1406,6 @@
       "angle": "Fashion Intelligence: We Finally Know Who Bought Princess Diana’s Revenge Dress...",
       "score": 1,
       "published": "2026-12-10T21:32:08+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "645772d34d9d",
-      "title": "I Skied the Swiss Alps in The North Face x Skims—Here's My Full Review of the Newest Collection",
-      "link": "https://www.whowhatwear.com/fashion/winter/the-north-face-skims-launch-december-2026",
-      "summary": "What to buy whether you're a skier or an après aficionado.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 1,
-      "published": "2026-12-10T21:17:57+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c958813a9ff8",
-      "title": "Not Chocolate Brown—Women in Their 30s Are Choosing This Anti-Trend Boot Color Instead",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/cognac-boot-color-trend",
-      "summary": "It girls agree.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-10T21:03:04+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "13f96cd4c16d",
-      "title": "If You're Going to Wear This \"Ugly\" Shoe Trend, Skip Black and Try This Fashion-Person Color Instead",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/red-clogs-trend-jennifer-lawrence-2026",
-      "summary": "Follow J.Law's lead.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-12-10T21:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1854,34 +1854,6 @@
       "angle": "Fashion Intelligence: Is Taylor Swift’s Latest Updo an Ode to Folklore ?...",
       "score": 1,
       "published": "2026-12-09T21:28:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9dc87cbfbfd5",
-      "title": "The 30 Best Makeup Gift Sets for Just About Everyone",
-      "link": "https://www.harpersbazaar.com/beauty/makeup/a74412977/best-makeup-gifts/",
-      "summary": "From playful keychain accessories to must-have vault collections",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The 30 Best Makeup Gift Sets for Just About Everyone...",
-      "score": 1,
-      "published": "2026-12-09T21:25:32+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7ba9959da74c",
-      "title": "Nara Smith Is Golden in a Crinkly Velvet Dress Perfect for the Holidays",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74655191/nara-smith-holiday-dressing-gold-tove-dress-jennifer-hudson-show-photos/",
-      "summary": "She shimmered on the Jennifer Hudson Show",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 2,
-      "published": "2026-12-09T21:09:42+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2613,6 +2585,34 @@
       "discovered_via": "feed"
     },
     {
+      "id": "91f503674b5f",
+      "title": "Torani Festive Wear for Diwali: A Modern Expression of Indian Dressing",
+      "link": "https://www.torani.in/blogs/news/torani-festive-wear-for-diwali-a-modern-expression-of-indian-dressing",
+      "summary": "Diwali dressing has always been about more than finding something new to wear. It’s about getting ready for Lakshmi Puja, welcoming family home, hosting friends for cards, and gathering around the table for a festive meal. Each occasion calls for something a little different, and our outfits are becoming just as varied",
+      "source": "Torani",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 5,
+      "published": "2026-10-19T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e92df3a2ed36",
+      "title": "Shop Wedding Outfits for Bride from Torani's Latest Bridal Collection",
+      "link": "https://www.torani.in/blogs/news/shop-wedding-outfits-for-bride-from-toranis-latest-bridal-collection",
+      "summary": "A wedding wardrobe has more than one story to tell. The mehendi calls for colour and movement, the sangeet brings a little more freedom to experiment, while the wedding day often leans towards richer, more ceremonial dressing. Each celebration has its own mood, and the outfit gets to be part of it. Torani’s latest brid",
+      "source": "Torani",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: Shop Wedding Outfits for Bride from Torani's Latest Bridal Collection — A Complete Style Guide",
+      "score": 5,
+      "published": "2026-10-16T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "618ce4e314b9",
       "title": "Navratri 2026: What To Wear for All 9 Days",
       "link": "https://blog.kalkifashion.com/navratri-2026-outfits-what-to-wear-for-all-9-days/",
@@ -2629,52 +2629,52 @@
   ],
   "trends": [
     {
-      "term": "दक्षिण आफ्रिका वि बांगलादेश",
+      "term": "yassir zabiri",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "aakriti shah case",
+      "term": "राशिफल",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "netflix subscription",
+      "term": "aditya roy kapoor",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "south africa vs bangladesh",
+      "term": "jordan henderson",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sa बनाम ban",
+      "term": "robert downey jr",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "manika batra",
+      "term": "from series",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "दक्षिण अफ्रीका बनाम बांगलादेश",
+      "term": "kabhi khushi kabhie gham",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "movie roles",
+      "term": "elliot anderson",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "south africa national cricket team",
+      "term": "football matches today",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ramayana movie ott",
+      "term": "mumbai weather",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
