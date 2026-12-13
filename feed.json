@@ -1,13 +1,97 @@
 {
-  "generated_at": "2026-12-13T15:26:50.619182+00:00",
+  "generated_at": "2026-12-13T19:43:48.795286+00:00",
   "owned_count": 0,
   "competitor_count": 21,
-  "industry_count": 168,
+  "industry_count": 160,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "5ca25eaea2ee",
+      "title": "The Best Dressed Stars of the Week Nailed Gutsy Glamour",
+      "link": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-kate-middleton-kendall-jenner",
+      "summary": "Bold colors! Avant-garde silhouettes! This week was all about risk-taking on the red carpet.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: The Best Dressed Stars of the Week Nailed Gutsy Glamour...",
+      "score": 1,
+      "published": "2026-12-13T19:02:15+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "7b858f3b3f24",
+      "title": "3 Magical Holiday Makeup Looks to Try This Season",
+      "link": "https://www.vogue.com/article/magical-holiday-makeup-looks",
+      "summary": "Celebrity makeup artist Jo Baker coaches 'Vogue' how to get the prettiest looks of the season.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-12-13T18:49:39+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "414358347d29",
+      "title": "The Taylor Swift Restaurant Guide to New York City",
+      "link": "https://www.vogue.com/article/the-taylor-swift-restaurant-guide-to-new-york-city",
+      "summary": "From Torrisi to Chez Margaux, here are all the hotspots Taylor Swift, Travis Kelce, and her famous friends have been spotted at.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: The Taylor Swift Restaurant Guide to New York City...",
+      "score": 0,
+      "published": "2026-12-13T18:08:13+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b4e133d2f3af",
+      "title": "Angelina Jolie Touches Down in Mumbai With a Tribute to Indian Fashion",
+      "link": "https://www.vogue.com/article/angelina-jolie-time-100-gala-indian-fashion",
+      "summary": "The star attended the Time100 Next India gala in Mumbai wearing a custom look by one of India’s most celebrated designers.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Angelina Jolie Touches Down in Mumbai With a Tribute to Indian Fashion...",
+      "score": 3,
+      "published": "2026-12-13T16:46:56+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "651b62222e0c",
+      "title": "Taylor Swift’s Style Evolution Through the Years",
+      "link": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/g71309753/taylor-swift-complete-style-fashion-evolution/",
+      "summary": "This showgirl has seen some seriously fashionable moments",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Taylor Swift’s Style Evolution Through the Years...",
+      "score": 3,
+      "published": "2026-12-13T16:13:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "54965b0a83e9",
+      "title": "Fashion People Aren't Wearing Just Any Coat With Jeans—These Are the Trends They're Choosing",
+      "link": "https://www.whowhatwear.com/fashion/denim/best-coats-to-wear-with-jeans",
+      "summary": "Your jeans deserve a better coat.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
+      "published": "2026-12-13T16:00:00+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "696aea9110c9",
       "title": "Zendaya’s London Dune Look Is by One of the City’s Most Experimental Designers",
@@ -877,20 +961,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "77b40886e3a7",
-      "title": "The Best of Lancôme, From Cult Classics to Modern Marvels",
-      "link": "https://www.vogue.com/article/best-lancome-products",
-      "summary": "Discover the 12 best Lancôme products, from iconic Juicy Tubes and Teint Idole foundation, to beloved fragrances and innovative skin care.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Best of Lancôme, From Cult Classics to Modern Marvels...",
-      "score": 0,
-      "published": "2026-12-11T22:10:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "eff1a2405994",
       "title": "Before You Try This Growing Denim Trend, Check Out How It Girls Wear It First",
       "link": "https://www.whowhatwear.com/fashion/trends/loose-jeans-outfit-ideas-2027",
@@ -1059,20 +1129,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "84f9422e3f18",
-      "title": "Inside British Tennis Star Cameron Norrie and Louise Jacobi’s Christmastime Wedding at Kensington Palace",
-      "link": "https://www.vogue.com/slideshow/cameron-norrie-and-louise-jacobi-wedding",
-      "summary": "Seven years after a chance encounter in a New York nightclub, Cameron Norrie and Louise Jacobi celebrated their love with a sunset ceremony at Kensington Palace and a rose-strewn reception at Claridge’s.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: Inside British Tennis Star Cameron Norrie and Louise Jacobi’s Christmastime Wedding at Kensington Palace — A Complete Style Guide",
-      "score": 1,
-      "published": "2026-12-11T19:04:27+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "2c55324f1401",
       "title": "All the Celebrities at NBC’s 100th Anniversary Celebration",
       "link": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74677793/all-the-celebrities-nbc-100-anniversary-the-live-celebration-red-carpet-photos/",
@@ -1084,20 +1140,6 @@
       "angle": "Fashion Intelligence: All the Celebrities at NBC’s 100th Anniversary Celebration...",
       "score": 0,
       "published": "2026-12-11T19:02:40+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "de3a28fe118c",
-      "title": "Kate Middleton and Princess Charlotte Coordinate in Festive Coats With a Nod to Princess Diana",
-      "link": "https://www.vogue.com/article/kate-middleton-princess-charlotte-christmas-coats-12-11-2026",
-      "summary": "At her annual Westminster Abbey carol service, the Princess of Wales wore a bespoke Emilia Wickstead tartan coat dress that recalled a late-’80s Princess Diana favorite.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 2,
-      "published": "2026-12-11T18:53:53+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1227,20 +1269,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "4c384e2fdc88",
-      "title": "Amal Clooney Channels Jackie O for an Audience With Pope Leo at the Vatican",
-      "link": "https://www.vogue.com/article/amal-clooney-jackie-o-pope-leo-the-vatican-2026-12-11",
-      "summary": "Today, Amal Clooney and her husband, George Clooney, had a private audience with Pope Leo XIV at the Vatican, for which the barrister wore custom Gucci.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Amal Clooney Channels Jackie O for an Audience With Pope Leo at the Va...",
-      "score": 0,
-      "published": "2026-12-11T17:15:20+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b82ff2ca3965",
       "title": "Princess Kate Is So Festive in a Red-and-Green Tartan Coatdress at Her Annual “Together at Christmas” Carol Service",
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74666085/kate-middleton-together-at-christmas-carol-service-2026-outfit-tartan-coatdress-photos/",
@@ -1322,20 +1350,6 @@
       "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
       "score": 3,
       "published": "2026-12-11T16:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "df4a8facb511",
-      "title": "Alexa Chung Just Wore the Winter Jeans Trend I've Spotted on 3 Fashion Editors This Week",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/flocked-jeans-trend-alexa-chung-2026",
-      "summary": "Now I'm convinced I need a pair.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-11T15:41:08+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1462,20 +1476,6 @@
       "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
       "score": 5,
       "published": "2026-12-11T12:01:50+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f003e6ef2c11",
-      "title": "FashionBeans Fashion Awards 2026",
-      "link": "https://www.fashionbeans.com/article/fashionbeans-fashion-awards-2026/",
-      "summary": "The image we kept coming back to this year wasn’t a front-row photograph. It was the Long Room at Trinity College Dublin, with Dior about to show a collection that asked us to look again at Irish lace. There was something moving about a house that could stage a show anywhere deciding to make that &#8230; Continue readi",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: FashionBeans Fashion Awards 2026...",
-      "score": 3,
-      "published": "2026-12-11T09:34:32+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1703,20 +1703,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "82f54beae9bf",
-      "title": "Monaco’s Royal Twins Prince Jacques and Princess Gabriella Turn 12",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74663369/monaco-twins-prince-jacques-princess-gabriella-12-birthday-royal-portraits/",
-      "summary": "The family marked the occasion with new royal portraits of the kids",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Monaco’s Royal Twins Prince Jacques and Princess Gabriella Turn 12...",
-      "score": 1,
-      "published": "2026-12-10T15:02:58+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "3a8c7443903d",
       "title": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
       "link": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
@@ -1801,34 +1787,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "30bc9215d2fe",
-      "title": "The Right Beanie Changes the Whole Coat",
-      "link": "https://www.fashionbeans.com/article/stiksen-merino-beanie-fit-guide/",
-      "summary": "Put on a beanie after buttoning your coat and you can see exactly what it does. A little extra height balances a broad collar. A neat fold lets the coat keep its shape. A fisherman’s beanie sits high enough to leave some ear showing, which looks sharp with a boxy jacket but is less appealing &#8230; Continue reading Th",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The Right Beanie Changes the Whole Coat...",
-      "score": 1,
-      "published": "2026-12-10T12:07:57+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "73ded9f9d05e",
-      "title": "42 Best Luxury Gifts for Men Who Love Any Trends in 2026",
-      "link": "https://www.fashionbeans.com/article/best-luxury-gifts-for-men/",
-      "summary": "FYI After our latest research, we&#8217;ve refined our list by updating a few products and adding best for attributes to make it easier for you to find the perfect luxury gifts for men. These attributes offer a quick guide for matching gifts with the recipient&#8217;s personality or interests. Despite the changes, the ",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-10T11:51:36+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "13928d61c622",
       "title": "HOKA Taps Agilitas to Enter India’s Growing Sportswear Market",
       "link": "https://in.apparelresources.com/business-news/retail/hoka-taps-agilitas-enter-indias-growing-sportswear-market/",
@@ -1843,62 +1801,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ad22630f3222",
-      "title": "70 Unique Christmas Gifts For Men in 2026",
-      "link": "https://www.fashionbeans.com/article/christmas-gifts-for-men/",
-      "summary": "FYI We’ve freshened up our top 10 picks after diving into the latest must-haves for this holiday season. While the Amazon Echo Speaker still holds the crown as our top overall choice (it’s just that good), we’ve swapped out some of the other options to keep things interesting. These new picks are packed with cool &#823",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: 70 Unique Christmas Gifts For Men in 2026...",
-      "score": 1,
-      "published": "2026-12-10T09:30:22+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "baad08d8750b",
-      "title": "75 Best Gifts for Husbands For Every Occasion",
-      "link": "https://www.fashionbeans.com/article/best-gifts-for-husbands/",
-      "summary": "Navigating the maze to find the best gifts for husbands can be as tricky as convincing him to ask for directions. But at the end of the day, it’s all about striking that perfect chord between what he loves, what he needs, and what will make his eyes light up like the kid who got &#8230; Continue reading 75 Best Gifts f",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-12-10T09:01:28+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9a8f87d4b902",
-      "title": "Best Christmas Fragrances for Men: A Gift Guide for 2026",
-      "link": "https://www.fashionbeans.com/article/christmas-mens-fragrances-guide/",
-      "summary": "FYI In this latest revision, we’ve refined our recommendations by adding a few new fragrances to the lineup to help you find the perfect scent for any occasion. We&#8217;ve introduced Tom Ford Tuscan Leather for its luxurious and bold profile, ideal for making a lasting impression. Dolce &#38; Gabbana The One EDP also ",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Best Christmas Fragrances for Men: A Gift Guide for 2026...",
-      "score": 1,
-      "published": "2026-12-10T08:00:58+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9329882c0d58",
-      "title": "Top 30 Gag Gifts for Men: Hilarious Ideas for Every Occasion 2026",
-      "link": "https://www.fashionbeans.com/article/funny-gifts-for-men/",
-      "summary": "FYI After reviewing the latest offerings, we’re happy to report that our original picks still hold strong. And that&#8217;s not just us hitting our favorite Bullshit button. The Light-Up Beardaments Beard Ornaments has taken our top choice from the original Beardaments (because when you have ornaments in your beard, th",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-12-10T06:00:29+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "83dec375d351",
       "title": "Finding the Right Watch for His Style",
       "link": "https://www.fashiongonerogue.com/story/finding-watch-his-style/",
@@ -1910,20 +1812,6 @@
       "angle": "Fashion Intelligence: Finding the Right Watch for His Style...",
       "score": 2,
       "published": "2026-12-10T03:13:52+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5e49f8cc392f",
-      "title": "29 Best Leather Gifts for Him in 2026 – Unique and Timeless Choices",
-      "link": "https://www.fashionbeans.com/article/best-leather-gifts-for-men/",
-      "summary": "FYI After our latest round of research, we’ve refined this article by adding best for attributes to each product, making it easier to find the ideal leather gift for every type of recipient, from adventurers to style enthusiasts. We also updated a few older product selections to reflect the latest offerings, ensuring o",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 29 Best Leather Gifts for Him in 2026 – Unique and Timeless Choices...",
-      "score": 1,
-      "published": "2026-12-10T01:43:32+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2657,52 +2545,52 @@
   ],
   "trends": [
     {
-      "term": "atlético madrid vs valencia cf standings",
+      "term": "ajax vs cambuur",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "shimron hetmyer",
+      "term": "aditya roy kapoor",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "14 december 2026 holiday in delhi",
-      "summary": "",
-      "aza_category": "Occasion Dressing"
-    },
-    {
-      "term": "বৃষ্টি",
+      "term": "guru randhawa",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "स्कूटर",
+      "term": "napoli vs milan",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "കടുവ",
+      "term": "javokhir sindarov world chess champion",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "babar azam",
+      "term": "trisha",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ரோகித் சர்மா",
+      "term": "fenerbahçe vs trabzonspor standings",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
+      "term": "disha patani",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "priyanka naithani",
+      "term": "abhay verma",
+      "summary": "",
+      "aza_category": "Fashion & Style"
+    },
+    {
+      "term": "hoffenheim vs bayern munich standings",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
