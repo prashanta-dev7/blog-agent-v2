@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:08:44.751336+00:00",
+  "generated_at": "2026-12-16T00:56:17.721144+00:00",
   "owned_count": 0,
   "competitor_count": 20,
   "industry_count": 173,
@@ -8,6 +8,160 @@
     "US": 1791
   },
   "articles": [
+    {
+      "id": "028da2e4caa7",
+      "title": "Rachel Comey Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/rachel-comey",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Rachel Comey Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-16T00:55:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c934dbc7e606",
+      "title": "The Tights-and-Shoe-Color Combo That's Rarer and Cooler Than Black Tights With Black Shoes",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/brown-shoes-with-gray-tights-elsa-hosk",
+      "summary": "As seen on color-trend expert Elsa Hosk.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: The Tights-and-Shoe-Color Combo That's Rarer and Cooler Than Black Tig...",
+      "score": 1,
+      "published": "2026-12-15T23:35:38+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d3c9ed483a95",
+      "title": "Meghan Markle and Princess Lilibet Twinned in a Major 2027 Dress Trend on Their New Christmas Card",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/meghan-markle-christmas-card-2026-dress",
+      "summary": "PSA: Meghan's dress is still in stock at Nordstrom (for now).",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-12-15T23:19:01+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "0fa9cdbc8816",
+      "title": "Prince Harry and Duchess Meghan Give Us a Glimpse Into Their U.K. Home With Their 2026 Holiday Card",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74713236/prince-harry-meghan-markle-2026-holiday-card-archie-lilibet-first-look-at-uk-home/",
+      "summary": "Picture-perfect",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 0,
+      "published": "2026-12-15T22:35:02+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "987aa171a95e",
+      "title": "10 Times Kate Middleton Switched Up Her Hairstyle",
+      "link": "https://www.harpersbazaar.com/beauty/hair/a74711538/kate-middleton-hairstyles-transformations/",
+      "summary": "Braids, clips, and even a bob—these are the Princess of Wales’s most notable hair transformations of all time.",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 10 Times Kate Middleton Switched Up Her Hairstyle...",
+      "score": 1,
+      "published": "2026-12-15T22:02:54+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "0db4354722fd",
+      "title": "See the Royal Family’s Christmas Cards Throughout History",
+      "link": "https://www.vogue.com/slideshow/british-royal-christmas-cards-throughout-history",
+      "summary": "The Duke and Duchess of Sussex just shared their Christmas card for 2026, featuring a cozy family portrait with Prince Archie and Princess Lilibet in the English countryside. From Princess Mary to Prince William and Kate Middleton, here are royal Christmas cards throughout history.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: See the Royal Family’s Christmas Cards Throughout History...",
+      "score": 0,
+      "published": "2026-12-15T22:01:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "12873cdc0f84",
+      "title": "Meghan Markle and Prince Harry Share a Cozy Family Holiday Card: See the Photo Here",
+      "link": "https://www.vogue.com/article/meghan-markle-prince-harry-holiday-card-2026",
+      "summary": "See a new photo of the Duke and Duchess of Sussex celebrating their first English countryside Christmas with Prince Archie and Princess Lilibet—and all the details on Meghan Markle’s festive holiday wardrobe.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 1,
+      "published": "2026-12-15T22:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9b3ef44c2bdc",
+      "title": "The 15 Best Pop Culture Moments of 2026",
+      "link": "https://www.vogue.com/article/best-pop-culture-moments-of-2026",
+      "summary": "What a year, guys. What a year. (And it's not even over yet!)",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The 15 Best Pop Culture Moments of 2026...",
+      "score": 0,
+      "published": "2026-12-15T22:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ffc42d8c6e87",
+      "title": "The New JW Anderson Store Is Not About Fashion, It’s About Living a Beautiful Life",
+      "link": "https://www.vogue.com/article/jw-anderson-store-new-york",
+      "summary": "Ceramics and housewares fill out the designer's New York flagship—and reveal something about the creative process.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: The New JW Anderson Store Is Not About Fashion, It’s About Living a Be...",
+      "score": 2,
+      "published": "2026-12-15T21:43:51+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3be3ef14ac67",
+      "title": "For ‘Werwulf’ Costume Designer Linda Muir, the Devil Is in the Details",
+      "link": "https://www.vogue.com/article/werwulf-costume-design-linda-muir-interview",
+      "summary": "Reuniting with Robert Eggers for a fifth time, Muir talks to Vogue about combing through medieval manuscripts and battling relentless Dartmoor rain to outfit the director’s latest grueling historical horror.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: For ‘Werwulf’ Costume Designer Linda Muir, the Devil Is in the Details...",
+      "score": 2,
+      "published": "2026-12-15T21:31:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "086ea6d999f2",
+      "title": "Wait, Did Karlie Kloss Just Wear a Highly Symbolic Dress to Taylor Swift's Birthday Dinner?",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/karlie-kloss-taylor-swift-birthday-dinner-new-york-2026",
+      "summary": "'Tis the damn season.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: Wait, Did Karlie Kloss Just Wear a Highly Symbolic Dress to Taylor Swi...",
+      "score": 3,
+      "published": "2026-12-15T21:15:33+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "cdddb76155e5",
       "title": "Dead Flowers, Raw Garlic, Sensory Deprivation: How Marina Abramović Celebrated Her 80th Birthday",
@@ -20,20 +174,6 @@
       "angle": "Fashion Intelligence: Dead Flowers, Raw Garlic, Sensory Deprivation: How Marina Abramović Ce...",
       "score": 0,
       "published": "2026-12-15T21:06:39+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "028da2e4caa7",
-      "title": "Rachel Comey Pre-Fall 2027",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/rachel-comey",
-      "summary": "",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Rachel Comey Pre-Fall 2027...",
-      "score": 0,
-      "published": "2026-12-15T21:05:18+00:00",
       "discovered_via": "feed"
     },
     {
@@ -807,43 +947,15 @@
       "discovered_via": "feed"
     },
     {
-      "id": "90d033e52c07",
-      "title": "Inside the Rise of the AI Co-Founder",
-      "link": "https://www.vogue.com/article/inside-the-rise-of-the-ai-co-founder",
-      "summary": "The advent of AI is raising important questions about how to embrace these tools without losing the people and creative thinking that give a business its value.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Inside the Rise of the AI Co-Founder...",
-      "score": 0,
-      "published": "2026-12-15T10:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cb9ba102220d",
-      "title": "The Vogue Business AI Tracker",
-      "link": "https://www.vogue.com/story/technology/the-vogue-business-ai-tracker",
-      "summary": "Vogue Business brings you a weekly update of the most interesting stories in the world of AI that you need on your radar.Stay tuned as we spotlight AI initiatives in the fashion and beauty industry each week.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Vogue Business AI Tracker...",
-      "score": 2,
-      "published": "2026-12-15T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "2cb6cc2d2702",
-      "title": "The 10 Best Westman Atelier Products, Because Yes, They’re Worth It",
+      "title": "The 10 Best Westman Atelier Products Because, Yes, They're Worth It",
       "link": "https://www.whowhatwear.com/beauty/makeup/best-westman-atelier-beauty-products",
       "summary": "We put the brand's best formulas to the test.",
       "source": "Who What Wear",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The 10 Best Westman Atelier Products, Because Yes, They’re Worth It...",
+      "angle": "Fashion Intelligence: The 10 Best Westman Atelier Products Because, Yes, They're Worth It...",
       "score": 1,
       "published": "2026-12-15T10:00:00+00:00",
       "discovered_via": "feed"
@@ -860,20 +972,6 @@
       "angle": "Fashion Intelligence: Myntra Under ED Lens Over Alleged FDI Violations, Faces US$535 Million...",
       "score": 1,
       "published": "2026-12-15T08:50:28+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "14033b40b58b",
-      "title": "From Gorpcore to Glamour: Kate Middleton’s 10 Best Looks of 2026",
-      "link": "https://www.vogue.com/slideshow/kate-middleton-best-looks-of-2026-royal-fashion",
-      "summary": "From a perfectly on-theme St. Patrick’s Day look through to effortlessly elegant Victoria Beckham for a festive wreath-making session with Mary Berry, the Princess of Wales has pulled out one knockout look after another.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: From Gorpcore to Glamour: Kate Middleton’s 10 Best Looks of 2026...",
-      "score": 1,
-      "published": "2026-12-15T08:08:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -916,34 +1014,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
       "published": "2026-12-15T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "bf1dbd71cb1e",
-      "title": "Champagne Taste, Prosecco Money: What Should Fashion Do About the Duppie?",
-      "link": "https://www.vogue.com/article/champagne-taste-prosecco-money-what-should-fashion-do-about-the-duppie",
-      "summary": "Downwardly mobile young people will be a defining demographic of the next generation. What does their rise mean for fashion?",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Champagne Taste, Prosecco Money: What Should Fashion Do About the Dupp...",
-      "score": 1,
-      "published": "2026-12-15T05:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "71c17a4b68d5",
-      "title": "How Trunk Shows Became Big Business",
-      "link": "https://www.vogue.com/article/how-trunk-shows-became-big-business",
-      "summary": "With rising retail costs and a tough wholesale environment, brand founders are returning to a more traditional, intimate shopping environment where they can meet customers one-on-one and tell their stories in person.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: How Trunk Shows Became Big Business...",
-      "score": 3,
-      "published": "2026-12-15T05:30:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1032,7 +1102,7 @@
     },
     {
       "id": "41eb543dd18a",
-      "title": "Spotted at Taylor's Bday: The It Sweater of Winter 2026/27, and Exactly What to Wear With It",
+      "title": "Spotted at Taylor's Bday: The It Sweater of Winter 2026/27 and Exactly What to Wear With It",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/u-neck-sweater-trend-gigi-hadid",
       "summary": "Gigi's outfit wins the night.",
       "source": "Who What Wear",
@@ -1466,7 +1536,7 @@
     },
     {
       "id": "f982de16bc69",
-      "title": "The 5 Winter 2027 Shoe Trends That Fashion People Are Gravitating Towards at This Very Moment",
+      "title": "The 5 Winter 2027 Shoe Trends Fashion People Are Gravitating Toward at This Very Moment",
       "link": "https://www.whowhatwear.com/fashion/trends/winter-2027-shoe-trends",
       "summary": "Chic and comfortable? Yes, please.",
       "source": "Who What Wear",
@@ -1661,48 +1731,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "e3408b06c153",
-      "title": "This Retailer’s Coats Go Viral Every Single Winter—Here’s What’s Trending",
-      "link": "https://www.whowhatwear.com/fashion/shopping/aritzia-winter-2026",
-      "summary": "Shop outerwear and seasonal staples.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-12-13T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "e81620ff3508",
-      "title": "L.A. It Girls Know How to Make Leggings Look Chic—This Is the Style They Keep Wearing With Trainers",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/flared-leggings-trainer-trend-hailey-bieber-2026",
-      "summary": "Take note.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-13T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "342b0c99f2e9",
-      "title": "From Subtle Sparkle to Plaid Prints—19 Ideas to Save for Your Festive Mani",
-      "link": "https://www.whowhatwear.com/beauty/nails/christmas-nail-designs-2026-uk",
-      "summary": "All decked out.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-12-13T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "9b7bb0eff7eb",
       "title": "Blake Lively Matches Her Coat to Her Bag for a Suede-on-Suede Look",
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74684621/blake-lively-winter-naked-dressing-suede-staples-new-york-city-street-style-photos/",
@@ -1854,34 +1882,6 @@
       "angle": "Fashion Intelligence: Everything We’re Eyeing From Nordstrom’s Winter Sale...",
       "score": 0,
       "published": "2026-12-11T20:32:37+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3a4eb9ffd538",
-      "title": "The 47 Best Wellness Gifts for Everyone in Your Life",
-      "link": "https://www.harpersbazaar.com/beauty/health/g45271308/best-wellness-gifts/",
-      "summary": "Featuring soothing picks from brands like Therabody and Alo Yoga",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The 47 Best Wellness Gifts for Everyone in Your Life...",
-      "score": 1,
-      "published": "2026-12-11T20:20:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "64f2f8b35edf",
-      "title": "Amal Clooney Is So Posh in a Pillbox Hat and Gucci Skirt Suit for a Meeting With the Pope",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74679832/amal-george-clooney-pope-meeting-rome-gucci-skirt-suit-pillbox-hat-photos/",
-      "summary": "She coordinated looks with husband George for the special occasion",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Amal Clooney Is So Posh in a Pillbox Hat and Gucci Skirt Suit for a Me...",
-      "score": 1,
-      "published": "2026-12-11T20:16:52+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2431,6 +2431,76 @@
       "discovered_via": "feed"
     },
     {
+      "id": "64223a7a5267",
+      "title": "Anandhi's Charming Magenta Saree with a Gold Border and Gold Buttas",
+      "link": "https://southindiafashion.com/2026/12/anandhis-charming-magenta-saree-with-a-gold-border-and-gold-buttas.html",
+      "summary": "Anandhi looks fresh in a magenta-pink saree, a bright shade that suits a festive day or a family function. A gold border runs along the edges, and the body is scattered with small gold buttas. The saree and blouse The slim gold border and the buttas add just enough shine without taking over the colour. […]",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Anandhi's Charming Magenta Saree with a Gold Border and Gold Buttas...",
+      "score": 2,
+      "published": "2026-12-15T22:01:58+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ef4824e7710e",
+      "title": "An Enchanting Yellow Floral Ruffle Saree and Magenta Blouse for Payal Radhakrishna",
+      "link": "https://southindiafashion.com/2026/12/an-enchanting-yellow-floral-ruffle-saree-and-magenta-blouse-for-payal-radhakrishna.html",
+      "summary": "A yellow floral ruffle saree with a sleeveless magenta blouse is the kind of cheerful pairing that suits a mehendi or haldi function, and Payal Radhakrishna wore it with mehendi on her hands for a bright, festive-style shoot. The saree is a sunny yellow scattered with blue and white florals, with ruffles running down t",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Fashion Intelligence: An Enchanting Yellow Floral Ruffle Saree and Magenta Blouse for Payal ...",
+      "score": 3,
+      "published": "2026-12-15T22:01:46+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9a630673828a",
+      "title": "Priyanka Chowdary's Graceful Deep Red Silk Saree with a Gold Zari Border and Long Haram",
+      "link": "https://southindiafashion.com/2026/12/priyanka-chowdarys-graceful-deep-red-silk-saree-with-a-gold-zari-border-and-long-haram.html",
+      "summary": "A deep red silk saree with a gold zari border is the traditional look Priyanka Chowdary chose for this shoot. The rich red sets off the gold beautifully, and her long haram is the piece that stands out most. The saree and blouse The saree is a deep red silk with a gold zari border […]",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: Priyanka Chowdary's Graceful Deep Red Silk Saree with a Gold Zari Bord...",
+      "score": 4,
+      "published": "2026-12-15T22:01:36+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5c31ee8611e4",
+      "title": "Keerthy Suresh's Sparkling Black Sequin Kurta and Sharara with a Sheer Dupatta",
+      "link": "https://southindiafashion.com/2026/12/keerthy-sureshs-sparkling-black-sequin-kurta-and-sharara-with-a-sheer-dupatta.html",
+      "summary": "An all-black sharara set with plenty of sparkle is Keerthy Suresh's latest ethnic look. She paired a sequin-embroidered sleeveless kurta with a flared, tiered sharara and a sheer black dupatta. The kurta and sharara The sleeveless kurta has a round neckline and is covered in sequin embroidery from the neck down. Below ",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: Keerthy Suresh's Sparkling Black Sequin Kurta and Sharara with a Sheer...",
+      "score": 4,
+      "published": "2026-12-15T22:01:24+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "11c7be401b5b",
+      "title": "Payal Rajput Sparkles in a Beige and Maroon Half Saree with a Jasmine Braid",
+      "link": "https://southindiafashion.com/2026/12/payal-rajput-sparkles-in-a-beige-and-maroon-half-saree-with-a-jasmine-braid.html",
+      "summary": "Payal Rajput brings a classic half saree look in beige and maroon, with a gold-bordered maroon pallu draped over the shoulder. It is a combination that suits festive days and family functions. The beige skirt and maroon pallu are tied together by the gold border. Her beige elbow-sleeve blouse has maroon bands on the sl",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Payal Rajput Sparkles in a Beige and Maroon Half Saree with a Jasmine ...",
+      "score": 2,
+      "published": "2026-12-15T22:01:15+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "0d187caff4ad",
       "title": "Mirnalini Ravi Picks a Gorgeous Teal Embroidered Lehenga for Her Sangeet",
       "link": "https://southindiafashion.com/2026/12/mirnalini-ravi-picks-a-gorgeous-teal-embroidered-lehenga-for-her-sangeet.html",
@@ -2498,76 +2568,6 @@
       "angle": "Fashion Intelligence: Preethi Asrani Glows in a Black Floor-Length Anarkali with White Flora...",
       "score": 4,
       "published": "2026-12-12T23:11:28+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "243188a63515",
-      "title": "Divi Vadthya Looks Lovely in a Mint Green and Peach Half Saree with Temple Jewellery",
-      "link": "https://southindiafashion.com/2026/12/divi-vadthya-looks-lovely-in-a-mint-green-and-peach-half-saree-with-temple-jewellery.html",
-      "summary": "Divi Vadthya picks a half saree in mint green and peach for a traditional look that suits festivals and family functions. The mint green voni carries a deep green border with an ikat-style pattern and gold edging. It is draped over a pleated peach skirt with gold stripes. Her green blouse repeats the same ikat-style […",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Divi Vadthya Looks Lovely in a Mint Green and Peach Half Saree with Te...",
-      "score": 4,
-      "published": "2026-12-12T23:11:16+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "8551ec849fa6",
-      "title": "Alia Bhatt's Stunning Pale Pink Sequin Saree by Aangiwali at the TIME100 Next India Gala",
-      "link": "https://southindiafashion.com/2026/12/alia-bhatts-stunning-pale-pink-sequin-saree-by-aangiwali-at-the-time100-next-india-gala.html",
-      "summary": "At the TIME100 Next India gala at the Jio World Convention Centre in Mumbai, Alia Bhatt wore a pale pink sequin saree by Aangiwali . Sequins cover the saree from the pleats to the pallu, which falls loose over one shoulder. She paired it with a matching pale pink sleeveless blouse with a V-neckline in […]",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Alia Bhatt's Stunning Pale Pink Sequin Saree by Aangiwali at the TIME1...",
-      "score": 1,
-      "published": "2026-12-12T23:11:09+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cdb1c0c6cb42",
-      "title": "Kiran Guttikonda Weds Sai Durga Tej in a Resplendent Peach Silk Bridal Saree",
-      "link": "https://southindiafashion.com/2026/12/kiran-guttikonda-weds-sai-durga-tej-in-a-resplendent-peach-silk-bridal-saree.html",
-      "summary": "For her wedding to actor Sai Durga Tej at Taj Falaknuma Palace in Hyderabad, Kiran Guttikonda chose a pastel peach silk saree with gold embroidery and a sheer matching veil. Her blouse was richly embellished in the same peach-gold tone, with elbow-length sleeves, and the mehndi on her hands showed beautifully against s",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: Kiran Guttikonda Weds Sai Durga Tej in a Resplendent Peach Silk Bridal Saree — A Complete Style Guide",
-      "score": 6,
-      "published": "2026-12-11T21:02:09+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5816a72a6eb4",
-      "title": "Nabha Natesh's Playful Green Langa Voni with a Pink Puff-Sleeve Blouse",
-      "link": "https://southindiafashion.com/2026/12/nabha-nateshs-playful-green-langa-voni-with-a-pink-puff-sleeve-blouse.html",
-      "summary": "Nabha Natesh gives the traditional langa voni a fresh, playful spin with a green voni edged in a gold border, draped over a cream skirt scattered with pink floral motifs. The half saree and blouse The green voni falls neatly over one shoulder, and its gold border picks up the warm tones of her jewellery. […]",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Nabha Natesh's Playful Green Langa Voni with a Pink Puff-Sleeve Blouse...",
-      "score": 3,
-      "published": "2026-12-11T21:02:01+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "4e57e26778ae",
-      "title": "Meenakshi Chaudhary's Ethereal Emerald Floral Saree at the Vrushakarma Success Meet",
-      "link": "https://southindiafashion.com/2026/12/meenakshi-chaudharys-ethereal-emerald-floral-saree-at-the-vrushakarma-success-meet.html",
-      "summary": "At the Vrushakarma success meet, Meenakshi Chaudhary wore a sheer emerald green saree scattered with white floral prints. A fine white beaded trail runs along the drape. She paired it with a matching sleeveless blouse with a V-neckline in the same floral print, which kept the whole look in one rich shade of green. The ",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Meenakshi Chaudhary's Ethereal Emerald Floral Saree at the Vrushakarma...",
-      "score": 1,
-      "published": "2026-12-11T21:01:54+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2713,52 +2713,52 @@
   ],
   "trends": [
     {
-      "term": "karim adeyemi",
+      "term": "ప్రజాశక్తి",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "temp",
+      "term": "இந்தியன் பிரீமியர் லீக்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "gabriel jesus",
+      "term": "एल नीनो",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "allan",
+      "term": "ગુજરાત",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "lucknow weather",
+      "term": "ಕ್ರಿಕೆಟ್",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "fc cartagena vs sevilla",
+      "term": "రుతుపవనం",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "muse",
+      "term": "జియో",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "bologna vs palermo",
+      "term": "கவுதம் கம்பீர்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "aditya roy kapoor",
+      "term": "dow jones industrial average",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "antequera vs villarreal",
+      "term": "മോഷണം",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
