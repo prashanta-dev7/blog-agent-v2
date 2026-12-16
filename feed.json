@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-16T13:07:29.839912+00:00",
+  "generated_at": "2026-12-16T15:48:44.368000+00:00",
   "owned_count": 0,
   "competitor_count": 20,
-  "industry_count": 182,
+  "industry_count": 185,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "a62673bfc764",
+      "title": "Max Mara Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Max Mara Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-16T15:47:16+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "a4004364a30a",
       "title": "TWP Pre-Fall 2027",
@@ -19,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: TWP Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-16T13:04:34+00:00",
+      "published": "2026-12-16T15:47:16+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +47,217 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Rachel Comey Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-16T13:04:34+00:00",
+      "published": "2026-12-16T15:47:16+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cbc1ca238f41",
+      "title": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/",
+      "summary": "She and Law Roach took a break from the big red-carpet drama",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Pa...",
+      "score": 0,
+      "published": "2026-12-16T15:33:27+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "4d0f220013d6",
+      "title": "India launches telecom manufacturing zone in Gwalior to boost exports and trade",
+      "link": "https://www.indiatoday.in/india/video/indias-telecom-manufacturing-zone-launched-in-gwalior-to-boost-exports-ytvd-3062758-2026-12-16?utm_source=rss",
+      "summary": "India launches telecom manufacturing zone in Gwalior to boost exports and trade",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 1,
+      "published": "2026-12-16T15:30:04+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "252a51e23ee9",
+      "title": "Rihanna Goes Holiday Shopping in a Phoebe Philo Fur Coat and a Pair of Comfy Sweatpants",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720453/rihanna-pajama-dressing-phoebe-philo-fur-coat-flannel-sweatpants-nyc-street-style-photos/",
+      "summary": "The queen of high-low dressing",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 1,
+      "published": "2026-12-16T15:27:13+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c22501ee95cf",
+      "title": "Madhya Pradesh nurse murder: CCTV shows suspect entering home, escaping via terrace",
+      "link": "https://www.indiatoday.in/india/story/shivpuri-nurse-murder-cctv-shows-suspect-entering-fleeing-home-3062712-2026-12-16?utm_source=rss",
+      "summary": "Madhya Pradesh nurse murder: CCTV shows suspect entering home, escaping via terrace",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Madhya Pradesh nurse murder: CCTV shows suspect entering home, escapin...",
+      "score": 1,
+      "published": "2026-12-16T15:14:27+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "258e31db3aa9",
+      "title": "It Girls Are Wearing This Dress Micro-Trend With Heels and Fur-Trimmed Coats to Look Elegant This Winter",
+      "link": "https://www.whowhatwear.com/fashion/dresses/embroidered-fringe-dress-trend",
+      "summary": "Elegant and opulent.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
+      "published": "2026-12-16T15:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "068e6d3095bb",
+      "title": "The Royals Come Together for King Charles III’s Pre-Christmas Lunch",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720429/royal-family-king-charles-christmas-lunch-guests-prince-william-kate-middleton-photos/",
+      "summary": "From Prince William and Kate to Princesses Beatrice and Eugenie",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Royals Come Together for King Charles III’s Pre-Christmas Lunch...",
+      "score": 0,
+      "published": "2026-12-16T14:58:59+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "df991c7e0f39",
+      "title": "IAF airlifts indigenous Zorawar light tank from Chandigarh to Leh in C-17 aircraft",
+      "link": "https://www.indiatoday.in/india/story/iaf-airlifts-indigenous-zorawar-light-tank-chandigarh-leh-c-17-aircraft-vijay-diwas-3062722-2026-12-16?utm_source=rss",
+      "summary": "IAF airlifts indigenous Zorawar light tank from Chandigarh to Leh in C-17 aircraft",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Art & Craft",
+      "angle": "The Craft Story: Celebrating the Hands Behind the Fabric",
+      "score": 1,
+      "published": "2026-12-16T14:51:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d98297142f93",
+      "title": "India’s Athleisure Boom Is Stretching Faster Than Its Nylon Can Keep Up",
+      "link": "https://in.apparelresources.com/business-news/retail/indias-athleisure-boom-stretching-faster-nylon-can-keep/",
+      "summary": "A growing number of Indian brands are entering the activewear, sportswear and yoga apparel space. These include HRX, Blissclub, Alcis Sports, CAVA, Silvertraq, TechnoSport, Bird Eye, Kica Active, FREECULTR, Nivia, Proyog, Yama Yoga, Terractive, Ela Wear, Pace Active, Athlos and Satva. India&#8217;s athleisure market is",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: India’s Athleisure Boom Is Stretching Faster Than Its Nylon Can Keep U...",
+      "score": 2,
+      "published": "2026-12-16T14:32:42+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9cd046eafdbf",
+      "title": "Cosmovisión Andina by Rachele Daminelli",
+      "link": "https://www.vogue.com/article/cosmovision-andina-by-rachele-daminelli",
+      "summary": "Rachele Daminelli travels through Andean communities to meet the women keeping weaving traditions alive, documenting the deep-rooted connection to the land that their craft carries.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: Cosmovisión Andina by Rachele Daminelli...",
+      "score": 1,
+      "published": "2026-12-16T14:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "32062d4aec3a",
+      "title": "Louis Vuitton’s Keith Haring Collection Puts Art in Rotation",
+      "link": "https://www.fashiongonerogue.com/story/louis-vuitton-keith-haring/",
+      "summary": "Nicolas Ghesquière explores Keith Haring’s New York through Louis Vuitton bags, personalized denim, and colorful knitwear. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 2,
+      "published": "2026-12-16T13:56:52+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1c3e8ee1c6d5",
+      "title": "Myntra Wins Interim Relief in ED’s Rs. 1,654-Crore FEMA Probe",
+      "link": "https://in.apparelresources.com/business-news/retail/myntra-wins-interim-relief-eds-rs-1654-crore-fema-probe/",
+      "summary": "The Karnataka High Court has granted interim relief to Myntra by staying an Enforcement Directorate (ED) show-cause notice concerning alleged violations of the Foreign Exchange Management Act (FEMA) involving Rs. 1,654 crore (US $179 million). The order was passed by Justice CM Poonacha on a petition filed by Myntra De",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Myntra Wins Interim Relief in ED’s Rs. 1,654-Crore FEMA Probe...",
+      "score": 1,
+      "published": "2026-12-16T13:46:47+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c4aea9d0394b",
+      "title": "Bestseller India Elevates Sneha Bhatnagar to Head of Brand Marketing at ONLY",
+      "link": "https://in.apparelresources.com/business-news/retail/bestseller-india-elevates-sneha-bhatnagar-head-brand-marketing/",
+      "summary": "Sneha Bhatnagar has been promoted to Head of Brand Marketing for ONLY at Bestseller India. She has around 12 years of experience in fashion marketing, brand communications, campaign storytelling and digital marketing. She has been with Bestseller India for almost seven years. Before this promotion she was Marketing Man",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Bestseller India Elevates Sneha Bhatnagar to Head of Brand Marketing a...",
+      "score": 2,
+      "published": "2026-12-16T13:37:53+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "38c1a682e143",
+      "title": "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
+      "link": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
+      "summary": "For \"Fashionista Face It,\" the celeb esthetician shared which at-home beauty devices are \"terrible for your skin,\" the one part of your beauty routine you \"don't need to spend a ton of money on\" and more.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From ...",
+      "score": 2,
+      "published": "2026-12-16T13:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "83028616b963",
+      "title": "US Fast Fashion Brand CIDER Enters Indian Market Through Myntra",
+      "link": "https://in.apparelresources.com/business-news/retail/us-fast-fashion-brand-cider-enters-indian-market-myntra/",
+      "summary": "US-based fast-fashion Brand CIDER has entered the Indian market through Myntra, introducing over 3,000 styles across women&#8217;s western wear categories, including dresses, tops, denim bottoms and knitwear. Fenco Lin, Co-founder of CIDER, said, “Myntra’s proven track record as a preferred launchpad for international ",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: US Fast Fashion Brand CIDER Enters Indian Market Through Myntra...",
+      "score": 6,
+      "published": "2026-12-16T13:27:50+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3d8f347aa77c",
+      "title": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+      "link": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
+      "summary": "Experts explain how new design hires impact the secondhand market, from announcement to runway debut to market.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Be...",
+      "score": 3,
+      "published": "2026-12-16T13:15:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -205,20 +429,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "cc7478c6eca4",
-      "title": "Reporting for Duty: 2027’s New Style Guard",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
-      "summary": "Attention, indeed.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Reporting for Duty: 2027’s New Style Guard...",
-      "score": 1,
-      "published": "2026-12-16T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "55d8af7befbd",
       "title": "And Now, the Looks, Outfits and Style Moments That Dominated Fashion in 2026",
       "link": "https://www.whowhatwear.com/fashion/biggest-fashion-moments-2026",
@@ -270,6 +480,20 @@
       "is_competitor": false,
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: The Stats Don't Lie: These Were *Officially* the Most Popular Beauty P...",
+      "score": 1,
+      "published": "2026-12-16T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cc7478c6eca4",
+      "title": "Reporting for Duty: 2027’s New Style Guard",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
+      "summary": "Attention, indeed.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Reporting for Duty: 2027’s New Style Guard...",
       "score": 1,
       "published": "2026-12-16T10:00:00+00:00",
       "discovered_via": "feed"
@@ -331,16 +555,16 @@
       "discovered_via": "feed"
     },
     {
-      "id": "2a7f3f6307f8",
-      "title": "Your Jeans Look So Much Chicer When Paired With These 4 Winter Trends",
-      "link": "https://www.whowhatwear.com/fashion/trends/winter-trends-to-wear-with-jeans",
-      "summary": "Prepare for compliments.",
+      "id": "2e16dace6662",
+      "title": "You're Out—You're In: 6 Shoe Trends Getting Booted in 2027 and 6 to Wear Instead",
+      "link": "https://www.whowhatwear.com/fashion/shoes/outdated-shoe-trends-2027",
+      "summary": "It's time for a proper clean-out.",
       "source": "Who What Wear",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
+      "score": 2,
       "published": "2026-12-16T09:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -359,22 +583,22 @@
       "discovered_via": "feed"
     },
     {
-      "id": "2e16dace6662",
-      "title": "You're Out—You're In: 6 Shoe Trends Getting Booted in 2027 and 6 to Wear Instead",
-      "link": "https://www.whowhatwear.com/fashion/shoes/outdated-shoe-trends-2027",
-      "summary": "It's time for a proper clean-out.",
+      "id": "2a7f3f6307f8",
+      "title": "Your Jeans Look So Much Chicer When Paired With These 4 Winter Trends",
+      "link": "https://www.whowhatwear.com/fashion/trends/winter-trends-to-wear-with-jeans",
+      "summary": "Prepare for compliments.",
       "source": "Who What Wear",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
+      "score": 1,
       "published": "2026-12-16T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
       "id": "e9f13fde921c",
-      "title": "Scandi Style is Elite—Here's What It Girls Are Wearing Now Instead of Boring Winter Jackets",
+      "title": "Scandi Style Is Elite—Here's What It Girls Are Wearing Now Instead of Boring Winter Jackets",
       "link": "https://www.whowhatwear.com/fashion/trends/button-up-jackets-2026",
       "summary": "Button up.",
       "source": "Who What Wear",
@@ -920,9 +1144,9 @@
     },
     {
       "id": "769a517013f4",
-      "title": "How Do You Updo? Holiday Hair Inspiration, See On Stylish Women Across New York City",
+      "title": "How Do You Updo? Holiday Hair Inspiration, See on Stylish Women Across New York City",
       "link": "https://www.vogue.com/article/holiday-updos-2026",
-      "summary": "“This isn’t the updo from your prom era,” says hairstylist Monique Francis. “Now, the goal is looking effortlessly chic, which means letting go of perfection.”",
+      "summary": "“This isn’t the updo from your prom era,” says hairstylist Monique Francis. “Now the goal is looking effortlessly chic, which means letting go of perfection.”",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
@@ -930,20 +1154,6 @@
       "angle": "Festive Dressing: How to Own This Occasion",
       "score": 0,
       "published": "2026-12-15T16:41:33+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "b4614f650a4e",
-      "title": "Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Philo)",
-      "link": "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15",
-      "summary": "When it comes to bundled-up holiday dressing—or cozy clothes in general—follow Rihanna’s lead and zhuzh up your sweatpants with some high-octane styling.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Ph...",
-      "score": 1,
-      "published": "2026-12-15T16:25:25+00:00",
       "discovered_via": "feed"
     },
     {
@@ -961,17 +1171,17 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b1e77f35a19b",
-      "title": "These Vogue-Approved Totes Are the Best Work Bags for Women",
-      "link": "https://www.vogue.com/article/best-work-bags-for-women",
-      "summary": "Shop Vogue’s guide to the best work bags for women, from classic canvas carryalls to sleek leather totes, from L.L. Bean, Coach, The Row, Khaite, and more.",
-      "source": "Vogue US",
+      "id": "1059b2bbff82",
+      "title": "I'm a French Fashion Editor—These Are My 5 Rules for Chic Ski Style",
+      "link": "https://www.whowhatwear.com/fashion/winter/french-ski-shopping-eugenie-trochu",
+      "summary": "Dress for the mountains, not like everyone on them.",
+      "source": "Who What Wear",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: These Vogue-Approved Totes Are the Best Work Bags for Women...",
-      "score": 0,
-      "published": "2026-12-15T16:07:17+00:00",
+      "angle": "Fashion Intelligence: I'm a French Fashion Editor—These Are My 5 Rules for Chic Ski Style...",
+      "score": 3,
+      "published": "2026-12-15T16:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -985,20 +1195,6 @@
       "aza_category": "Fashion & Style",
       "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
       "score": 2,
-      "published": "2026-12-15T16:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "1059b2bbff82",
-      "title": "I'm a French Fashion Editor—These Are My 5 Rules for Chic Ski Style",
-      "link": "https://www.whowhatwear.com/fashion/winter/french-ski-shopping-eugenie-trochu",
-      "summary": "Dress for the mountains, not like everyone on them.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: I'm a French Fashion Editor—These Are My 5 Rules for Chic Ski Style...",
-      "score": 3,
       "published": "2026-12-15T16:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1283,20 +1479,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "20c91c96fe33",
-      "title": "Styli Appoints Ikshwaku Dwivedi as Head of Private Label",
-      "link": "https://in.apparelresources.com/business-news/retail/styli-appoints-ikshwaku-dwivedi-head-private-label/",
-      "summary": "Ikshwaku Dwivedi has joined Dubai-based fashion e-commerce platform Styli as Head of Private Label. He has nearly 20 years of experience in e-commerce, consumer brands, private labels, product management and international business expansion. Before joining Styli, he was Director, Rocket Growth at Coupang, a major South",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Styli Appoints Ikshwaku Dwivedi as Head of Private Label...",
-      "score": 3,
-      "published": "2026-12-15T11:19:48+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "3b0f30f83956",
       "title": "The Holiday-Party Outfit Is Getting a Makeover—These 6 Trends Are Leading the Way",
       "link": "https://www.whowhatwear.com/fashion/outfit-ideas/holiday-party-outfit-trends-2026",
@@ -1437,20 +1619,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "c0fb5fd1eae2",
-      "title": "Myntra Under ED Lens Over Alleged FDI Violations, Faces US$535 Million Penalty",
-      "link": "https://in.apparelresources.com/business-news/retail/myntra-ed-lens-alleged-fdi-violations-faces-us535-million-penalty/",
-      "summary": "Enforcement Directorate (ED), the country&#8217;s financial crime agency, has warned Myntra, the fashion e-commerce platform owned by Walmart&#8217;s Flipkart, that it could face a penalty of up to US $535 million and have its shares seized. According to agency documents, the ED alleges that Myntra used a “dummy compan",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Myntra Under ED Lens Over Alleged FDI Violations, Faces US$535 Million...",
-      "score": 1,
-      "published": "2026-12-15T08:50:28+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "111d5311f1f6",
       "title": "7 Best Pop Socket Alternatives in 2026",
       "link": "https://www.fashionbeans.com/article/pop-socket-alternatives/",
@@ -1479,20 +1647,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "c1cd1700ee81",
-      "title": "Fashion's Most Elegant Dressers Have Already Found 2027's First It Bag, and It’s Still in Stock",
-      "link": "https://www.whowhatwear.com/fashion/handbags/mulberry-bayswater-east-west-bag",
-      "summary": "A fresh take on a classic.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Fashion's Most Elegant Dressers Have Already Found 2027's First It Bag...",
-      "score": 2,
-      "published": "2026-12-15T07:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "353de43b6d9c",
       "title": "I Predict Nail Trends for a Living—These 6 Polishes Will Be Worn on the Chicest Hands This Winter",
       "link": "https://www.whowhatwear.com/beauty/nails/manucurist-winter-nail-colours",
@@ -1503,6 +1657,20 @@
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
+      "published": "2026-12-15T07:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c1cd1700ee81",
+      "title": "Fashion's Most Elegant Dressers Have Already Found 2027's First It Bag, and It’s Still in Stock",
+      "link": "https://www.whowhatwear.com/fashion/handbags/mulberry-bayswater-east-west-bag",
+      "summary": "A fresh take on a classic.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Fashion's Most Elegant Dressers Have Already Found 2027's First It Bag...",
+      "score": 2,
       "published": "2026-12-15T07:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1532,20 +1700,6 @@
       "angle": "Fashion Intelligence: 25 Best Luxury Watches For Men: Show Up In Style 2026...",
       "score": 3,
       "published": "2026-12-15T04:00:20+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3c96a892c312",
-      "title": "Spell’s Calypso Collection Goes Beyond the Beach",
-      "link": "https://www.fashiongonerogue.com/story/spell-calypso-collection/",
-      "summary": "Spell’s Calypso collection mixes nostalgic florals and easy layers for a holiday wardrobe that earns its suitcase space. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 1,
-      "published": "2026-12-15T03:21:27+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1619,20 +1773,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "e3eabc6e61a9",
-      "title": "Lubica Belanova Wears Party-Ready Makeup for ELLE Bulgaria",
-      "link": "https://www.fashiongonerogue.com/editorial/lubica-belanova-elle-bulgaria/",
-      "summary": "Lubica Belanova’s ELLE Bulgaria beauty editorial puts a playful spin on evening glamour with shimmer and shine. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Lubica Belanova Wears Party-Ready Makeup for ELLE Bulgaria...",
-      "score": 2,
-      "published": "2026-12-14T23:49:18+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "41eb543dd18a",
       "title": "Spotted at Taylor's Bday: The It Sweater of Winter 2026/27 and Exactly What to Wear With It",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/u-neck-sweater-trend-gigi-hadid",
@@ -1658,20 +1798,6 @@
       "angle": "Fashion Intelligence: Kiwame Tokyo Iwao Ginkai Review: The Watch I Almost Left Japan Without...",
       "score": 1,
       "published": "2026-12-14T23:17:52+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "19177498441c",
-      "title": "I Founded a Cult-Favorite Jewelry Brand—Here Are the Everyday Diamond Staples I Rely On for Effortless Style",
-      "link": "https://www.whowhatwear.com/fashion/shopping/ring-concierge",
-      "summary": "From signet rings to tennis bracelets.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I Founded a Cult-Favorite Jewelry Brand—Here Are the Everyday Diamond ...",
-      "score": 2,
-      "published": "2026-12-14T21:49:31+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2081,48 +2207,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "edb50db4b041",
-      "title": "Gifts Under $100 That Look More Expensive Than They Are",
-      "link": "https://www.harpersbazaar.com/fashion/trends/g4452/gifts-under-100/",
-      "summary": "From cashmere beanies to luxurious hand creams, these gifts will surprise and delight",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Gifts Under $100 That Look More Expensive Than They Are...",
-      "score": 0,
-      "published": "2026-12-11T21:15:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "8c219e6031ee",
-      "title": "Why You Might Want to Think Twice About Under-Eye Filler",
-      "link": "https://www.harpersbazaar.com/beauty/skin-care/a74632073/under-eye-filler-risk-explained/",
-      "summary": "The popular injectable treatment has long been the solution for hollowness, but it comes at a cost. Experts break down alternative tired-eye fixes.",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Why You Might Want to Think Twice About Under-Eye Filler...",
-      "score": 0,
-      "published": "2026-12-11T21:13:52+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a82768138c0a",
-      "title": "Pippa Middleton Makes a Rare Appearance With Her Husband and Son",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74680032/pippa-middleton-husband-son-arthur-appearance-together-at-christmas-carol-service-2026-photos/",
-      "summary": "",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Pippa Middleton Makes a Rare Appearance With Her Husband and Son...",
-      "score": 0,
-      "published": "2026-12-11T20:50:03+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "cb5b1f888c75",
       "title": "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
       "link": "https://fashionista.com/2026/12/beauty-brands-sku-reduction-retail-strategy-2",
@@ -2148,20 +2232,6 @@
       "angle": "Fashion Intelligence: Akla: An Oral-Care Brand Formulating Elevated Toothpaste in Switzerlan...",
       "score": 2,
       "published": "2026-12-11T15:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "636715934008",
-      "title": "Arvind Ltd Incorporates Two Wholly Owned Subsidiaries, Arvind NXT Brands and Arvind NXT",
-      "link": "https://in.apparelresources.com/business-news/manufacturing/arvind-ltd-incorporates-two-wholly-owned-subsidiaries-arvind-nxt-brands-arvind-nxt/",
-      "summary": "Arvind Limited has incorporated two wholly owned subsidiaries, Arvind NXT Brands Private Limited (ANBPL) and Arvind NXT Private Limited (ANPL), covering branded apparel, fashion and lifestyle businesses, as well as textile technologies and manufacturing. ANBPL will focus on apparel, fashion and lifestyle brands, coveri",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Arvind Ltd Incorporates Two Wholly Owned Subsidiaries, Arvind NXT Bran...",
-      "score": 3,
-      "published": "2026-12-11T14:54:51+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2529,34 +2599,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "035a447e2e99",
-      "title": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
-      "link": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
-      "summary": "Plus, swimwear brand Summersalt closes.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday ...",
-      "score": 3,
-      "published": "2026-12-03T17:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d8a04b0a50e7",
-      "title": "What Fashion People Are Gifting This Year",
-      "link": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
-      "summary": "Tanya Taylor, Julia Berolzheimer, Caroline Maguire and more share their holiday picks.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: What Fashion People Are Gifting This Year...",
-      "score": 1,
-      "published": "2026-12-03T13:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "64223a7a5267",
       "title": "Anandhi's Charming Magenta Saree with a Gold Border and Gold Buttas",
       "link": "https://southindiafashion.com/2026/12/anandhis-charming-magenta-saree-with-a-gold-border-and-gold-buttas.html",
@@ -2839,52 +2881,52 @@
   ],
   "trends": [
     {
-      "term": "रोहित शर्मा",
+      "term": "ஹர்திக் பாண்டியா",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "വാഹനം",
+      "term": "monsoon",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "rajasthan royals",
+      "term": "debt-to-gdp ratio",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "james coles",
+      "term": "सास ससुर की",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "निशांत कुमार",
+      "term": "al-fayha vs al-nassr",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "प्रशांत वीर",
+      "term": "finn allen",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "गुंतवणूक",
+      "term": "ജ്യോതിഷം",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "జ్యోతిక",
+      "term": "psg vs mamelodi sundowns",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ಚಿನ್ನ",
+      "term": "ஆளூர் ஷா நவாஸ்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "राज्य सभा",
+      "term": "హర్మన్ప్రీత్ కౌర్",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
