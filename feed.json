@@ -1,13 +1,167 @@
 {
-  "generated_at": "2026-12-18T07:42:51.298585+00:00",
+  "generated_at": "2026-12-18T10:57:06.313502+00:00",
   "owned_count": 0,
   "competitor_count": 20,
-  "industry_count": 173,
+  "industry_count": 177,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "0a68cf33eabe",
+      "title": "Xerf Is Beauty’s Next Viral Treatment. But Is It Worth the Hype?",
+      "link": "https://www.vogue.com/article/xerf-is-beautys-next-viral-treatment-but-is-it-worth-the-hype",
+      "summary": "The no-needle, no-downtime Korean tweakment is the latest to go viral thanks to A-listers and their aestheticians. Its popularity underscores the needs of today’s beauty consumer.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Xerf Is Beauty’s Next Viral Treatment. But Is It Worth the Hype?...",
+      "score": 1,
+      "published": "2026-12-18T10:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ddb87efaf6fd",
+      "title": "Inside the Rise of the Stress Economy",
+      "link": "https://www.vogue.com/article/inside-the-rise-of-the-stress-economy",
+      "summary": "From neurocosmetics to sleep tech, brands are moving into the stress economy. But how can they deliver meaningful benefits without adding to the problem?",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Inside the Rise of the Stress Economy...",
+      "score": 1,
+      "published": "2026-12-18T10:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "904f20a31d4f",
+      "title": "The Vogue Business Beauty Trend Tracker",
+      "link": "https://www.vogue.com/article/the-vogue-business-beauty-tracker",
+      "summary": "Vogue Business brings you weekly exclusive data from Spate tracking historic growth across brands, trends and ingredients. Stay tuned as we spotlight a different beauty category each week.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 3,
+      "published": "2026-12-18T10:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "71914b551570",
+      "title": "Queen Letizia Has an Unexpected Take on Christmas Red",
+      "link": "https://www.vogue.com/article/queen-letizia-has-an-unexpected-take-on-christmas-red-2026-12-18",
+      "summary": "The Spanish monarch is eschewing the traditional holiday color palette in favor of head-to-toe rust—with a little help from her favorite French footwear brand.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Queen Letizia Has an Unexpected Take on Christmas Red...",
+      "score": 3,
+      "published": "2026-12-18T09:52:02+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3053d21e23ad",
+      "title": "It Doesn't Have to Be Heels—It Girls Are Wearing Leather Trousers With These Elegant Flats",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/leather-trousers-ballet-flats-outfit-alexa-chung-2026",
+      "summary": "Just as chic.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-18T09:49:44+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3b700b3e6f5a",
+      "title": "Drip Club Secures US $9 Million to Expand Its Invite-Only Fashion App",
+      "link": "https://in.apparelresources.com/business-news/retail/drip-club-secures-us-9-million-expand-invite-fashion-app/",
+      "summary": "Men’s fashion startup Drip Club has raised US $9 million (Rs. 83 crore) in a seed funding round at a valuation of US $30 million(Rs. 276 crore). The round, reportedly completed earlier this year, saw participation from Peak XV Partners, Activate, WhatsApp global head and CRED founder Kunal Shah, comedian and entreprene",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Drip Club Secures US $9 Million to Expand Its Invite-Only Fashion App...",
+      "score": 1,
+      "published": "2026-12-18T09:46:05+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c04dbcc01c93",
+      "title": "Velvet! Brocade! Feathers! Every Fun Holiday Trend I'm Buying From Nordstrom",
+      "link": "https://www.whowhatwear.com/fashion/shopping/maximalist-nordstrom-shopping-winter-2026",
+      "summary": "Everything you need all in one place.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-18T09:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "fc09d0543832",
+      "title": "Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/charli-xcx-tall-ugg-boots",
+      "summary": "Courtesy of Charli XCX.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans...",
+      "score": 1,
+      "published": "2026-12-18T09:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5da0220fb6e1",
+      "title": "One It Coat, Two It Bags—Just Another Winter’s Day for Jennifer Lawrence",
+      "link": "https://www.vogue.com/article/one-it-coat-two-it-bags-just-another-winters-day-for-jennifer-lawrence-2026-12-18",
+      "summary": "Jennifer Lawrence has mastered the art of high-low winter dressing, but before the end of 2026, she had to give a few more pieces their moment in the sun.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: One It Coat, Two It Bags—Just Another Winter’s Day for Jennifer Lawren...",
+      "score": 1,
+      "published": "2026-12-18T09:31:30+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6c4ffd0926b9",
+      "title": "Back From Arrakis, Zendaya Gets Cozy for Some Christmas Shopping",
+      "link": "https://www.vogue.com/article/zendaya-gets-cozy-for-some-christmas-shopping-2026-12-18",
+      "summary": "With her “Dune: Part Three” wardrobe behind her, Zendaya steps out with her mom and Law Roach to Khaite.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Back From Arrakis, Zendaya Gets Cozy for Some Christmas Shopping...",
+      "score": 0,
+      "published": "2026-12-18T09:17:15+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5bd3802f8080",
+      "title": "7 Viral Fashion Items That Will Continue to Be Relevant in 2027",
+      "link": "https://www.whowhatwear.com/fashion/trends/viral-fashion-items-2026-2027",
+      "summary": "These It pieces aren't going anywhere.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 7 Viral Fashion Items That Will Continue to Be Relevant in 2027...",
+      "score": 1,
+      "published": "2026-12-18T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "e307e5b5b0c4",
       "title": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
@@ -639,6 +793,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "651c90c84c8c",
+      "title": "20 Luxury Gifts for Cigar Lovers (Besides Cigars) in 2026",
+      "link": "https://www.fashionbeans.com/article/best-gifts-for-cigar-lovers/",
+      "summary": "FYI After conducting thorough research, we&#8217;ve made a few updates to our curated list of the luxury gifts for cigar lovers. We’ve rearranged some of the products to help you find the perfect gift faster, adding new best for attributes to make navigating our recommendations easier. Notably, the Whiskey Glass with C",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 20 Luxury Gifts for Cigar Lovers (Besides Cigars) in 2026...",
+      "score": 1,
+      "published": "2026-12-17T15:37:10+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "54d8f2e735b2",
       "title": "Michelle and Barack Obama Show Off Their Glamorous Holiday Party Looks",
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74732060/michelle-barack-obama-higher-ground-holiday-party-outfits-photos-shop/",
@@ -947,34 +1115,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "be13f1dbe5fa",
-      "title": "On the Podcast: ‘Artificial’ Star Ike Barinholtz Believes AI Is Trending the Wrong Way",
-      "link": "https://www.vogue.com/article/on-the-podcast-ike-barinholtz-believes-ai-is-trending-the-wrong-way",
-      "summary": "Actor and comedian Ike Barinholtz stops by “The Run-Through” to talk fashion, pasta, and playing Elon Musk in Luca Guadagnino and Simon Rich’s “Artificial.”",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-17T11:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "1daa931fc42e",
-      "title": "15 Moms on What They’re Giving Their Nannies for the Holidays",
-      "link": "https://www.vogue.com/article/what-moms-are-gifting-nannies-this-holiday-season",
-      "summary": "Plus, childcare workers spill about the best and worst holiday gifts they've received (best: Chanel makeup; worst: a single mini-muffin from a millionaire).",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 0,
-      "published": "2026-12-17T11:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "5cb016678332",
       "title": "6 Best Shoes That Look Like Balenciaga: Cool Kicks in 2026",
       "link": "https://www.fashionbeans.com/article/shoes-that-look-like-balenciaga/",
@@ -986,48 +1126,6 @@
       "angle": "Fashion Intelligence: 6 Best Shoes That Look Like Balenciaga: Cool Kicks in 2026...",
       "score": 2,
       "published": "2026-12-17T11:25:39+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "619ac0d39e62",
-      "title": "The Story Behind Elizabeth Taylor’s Ruby Ring, a Christmas Present From Richard Burton",
-      "link": "https://www.vogue.com/article/elizabeth-taylor-ruby-ring-christmas-present-from-richard-burton",
-      "summary": "Twice married to Elizabeth Taylor, Richard Burton gifted the actress a jaw-dropping array of jewellery, and alongside the Taylor-Burton diamond, which was bought for $1million, his most impressive Christmas gift to her was a Van Cleef & Arpels ring.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: The Story Behind Elizabeth Taylor’s Ruby Ring, a Christmas Present Fro...",
-      "score": 1,
-      "published": "2026-12-17T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "fdc4611c90a3",
-      "title": "Zara’s New Arrivals Are Full of Winter’s Staples and Season’s Biggest Trends",
-      "link": "https://www.vogue.com/article/best-zara-finds",
-      "summary": "From leather jackets to party dresses, Zara’s new arrivals have it all.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-12-17T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "4eae0833d4d8",
-      "title": "8 Unique Airbnbs in Dublin to Book for Your 2027 Trip",
-      "link": "https://www.vogue.com/article/best-airbnbs-in-dublin",
-      "summary": "From Victorian estates to cozy cottages, the best Airbnbs in Dublin cover a lot of ground—here are eight we'd book for our next trip.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 8 Unique Airbnbs in Dublin to Book for Your 2027 Trip...",
-      "score": 0,
-      "published": "2026-12-17T11:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1056,6 +1154,34 @@
       "angle": "Fashion Intelligence: 8 Best Dive Watches For Men – Reliable + Well Built For 2026...",
       "score": 1,
       "published": "2026-12-17T10:31:38+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6c77a3139277",
+      "title": "10 Best Winter Boots for Men: Plan Ahead for Warmth in 2026",
+      "link": "https://www.fashionbeans.com/article/best-winter-boots-for-men/",
+      "summary": "Picking out winter footwear is often an uphill battle for me, and I trust that many men feel the same. Whether it’s poor water insulation, shoddy slip resistance, or outright hideous designs, it always seems like there’s a catch. That is unless we’re talking about the very best winter boots for men. Crafting a boot &#8",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: 10 Best Winter Boots for Men: Plan Ahead for Warmth in 2026...",
+      "score": 2,
+      "published": "2026-12-17T10:20:14+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6e587cfac5d2",
+      "title": "8 Fragrances Worn By The World’s Most Stylish Men",
+      "link": "https://www.fashionbeans.com/article/celebrity-mens-fragrances/",
+      "summary": "Having already read the FashionBeans guides to dressing for your body shape, nailing smart-casual and picking the right tie to wear with your shirt — you have read them, right? — it’s likely you’ve already got your appearance pretty down pat. But it’ll all be for naught if you don’t smell good. “Manners and a &#8230; C",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: 8 Fragrances Worn By The World’s Most Stylish Men...",
+      "score": 3,
+      "published": "2026-12-17T10:19:26+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1227,6 +1353,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "90a961ee4fc2",
+      "title": "6 Easy Ways To Wear The Season’s Biggest Trends",
+      "link": "https://www.fashionbeans.com/article/how-to-wear-ss19-fashion-trends/",
+      "summary": "Fashion trends are a lot like wasabi. (Hear us out). Applied sparingly, they lend your outfits a certain edge. Slather them on too liberally and expect tears. And yet, men are increasingly opting for the more-is-more option, diving feet first into looks as though what they see on runways, or on Instagram, has any relat",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 6,
+      "published": "2026-12-17T07:00:46+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "f8a80ed62216",
       "title": "The Best Sneaker Brands You’ve Never Heard Of",
       "link": "https://www.fashionbeans.com/article/best-sneaker-brands-youve-never-heard-of/",
@@ -1311,6 +1451,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "7f679c38b1bc",
+      "title": "18 Best Turtlenecks for Men: Perfect Layer 2026",
+      "link": "https://www.fashionbeans.com/article/best-turtlenecks-for-men/",
+      "summary": "It’s fair to say the best turtlenecks for men have been worn by some questionably-dressed characters over the years. To name but a few, Velma Dinkley, Ron Burgundy, and Dwayne &#8220;The Rock&#8221; Johnson (you know the picture). Yet they’re still considered ridiculously cool. Pretty impressive, right? Just as popular",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 18 Best Turtlenecks for Men: Perfect Layer 2026...",
+      "score": 1,
+      "published": "2026-12-17T01:44:45+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "0d81b82edd3a",
       "title": "10 Most Comfortable Casual Shoes For Men in 2026",
       "link": "https://www.fashionbeans.com/article/most-comfortable-casual-shoes-for-men/",
@@ -1381,20 +1535,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "498beb5b4985",
-      "title": "The Straps I’d Pick for Three Blancpain x Swatch Watches",
-      "link": "https://www.fashionbeans.com/article/blancpain-swatch-straps/",
-      "summary": "Chris Tran tries nylon and sailcloth straps on three Scuba Fifty Fathoms models and shows when you need a pair of 0.9 mm hex drivers.",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The Straps I’d Pick for Three Blancpain x Swatch Watches...",
-      "score": 2,
-      "published": "2026-12-16T21:17:02+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "c70f93990fc7",
       "title": "Festive New Year’s Eve Outfits to Ring in 2027",
       "link": "https://www.harpersbazaar.com/fashion/trends/a74666800/best-new-years-eve-outfit-ideas/",
@@ -1448,20 +1588,6 @@
       "angle": "Fashion Intelligence: Lily-Rose Depp Bundles Up in the Most Fabulous Fur-Trimmed Chanel Coat...",
       "score": 2,
       "published": "2026-12-16T19:57:14+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "314c01c56768",
-      "title": "Topcoat vs Overcoat: Why This Confusion Exists (And Which One You Actually Need)",
-      "link": "https://www.fashionbeans.com/article/topcoat-vs-overcoat/",
-      "summary": "You&#8217;re standing in a menswear store looking at two wool coats. The sales associate calls one a &#8220;topcoat&#8221; and the other an &#8220;overcoat.&#8221; They look similar—both are knee-length, both are wool, both cost about the same. You ask what the difference is, and you get a vague answer about formality ",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Topcoat vs Overcoat: Why This Confusion Exists (And Which One You Actu...",
-      "score": 2,
-      "published": "2026-12-16T19:15:42+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1675,20 +1801,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "c4aea9d0394b",
-      "title": "Bestseller India Elevates Sneha Bhatnagar to Head of Brand Marketing at ONLY",
-      "link": "https://in.apparelresources.com/business-news/retail/bestseller-india-elevates-sneha-bhatnagar-head-brand-marketing/",
-      "summary": "Sneha Bhatnagar has been promoted to Head of Brand Marketing for ONLY at Bestseller India. She has around 12 years of experience in fashion marketing, brand communications, campaign storytelling and digital marketing. She has been with Bestseller India for almost seven years. Before this promotion she was Marketing Man",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Bestseller India Elevates Sneha Bhatnagar to Head of Brand Marketing a...",
-      "score": 2,
-      "published": "2026-12-16T13:37:53+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "38c1a682e143",
       "title": "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
       "link": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
@@ -1742,62 +1854,6 @@
       "angle": "Fashion Intelligence: La Bola Negra Is the Type of Movie Miguel Bernardeau Has Been Waiting ...",
       "score": 0,
       "published": "2026-12-16T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "e2de2bbf00b4",
-      "title": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-      "link": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-      "summary": "Worth the hype.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 2,
-      "published": "2026-12-16T12:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a2e1efd75eb8",
-      "title": "Your Holiday Outfits Are Handled—25 Extremely Chic Pieces That Do All the Work",
-      "link": "https://www.whowhatwear.com/fashion/shopping/holiday-outfit-shopping-2026",
-      "summary": "Done and done.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Festive Dressing: How to Own This Occasion",
-      "score": 1,
-      "published": "2026-12-16T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3c56d6e99c5c",
-      "title": "\"Soft Yet Extreme\"—Sarah Pidgeon's December Beauty Cover Is Pure Perfection",
-      "link": "https://www.whowhatwear.com/fashion/cover-features/sarah-pidgeon-beauty-cover",
-      "summary": "Details straight from her makeup artist and hairstylist.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: \"Soft Yet Extreme\"—Sarah Pidgeon's December Beauty Cover Is Pure Perfe...",
-      "score": 1,
-      "published": "2026-12-16T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "53a6fda31949",
-      "title": "I Just Re-Created the Chicest French-Girl Winter Outfits for Under $500",
-      "link": "https://www.whowhatwear.com/fashion/shopping/french-girl-winter-outfits",
-      "summary": "Effortless looks for less.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I Just Re-Created the Chicest French-Girl Winter Outfits for Under $50...",
-      "score": 1,
-      "published": "2026-12-16T10:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2713,52 +2769,52 @@
   ],
   "trends": [
     {
-      "term": "uganda national cricket team vs united arab emirates national cricket team standings",
+      "term": "ചലച്ചിത്രമേള",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sta vs str",
+      "term": "ಗಂಗಾ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "madras high court",
+      "term": "marvel avengers secret wars",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "philippines vs thailand",
+      "term": "gst",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "scott mctominay napoli",
+      "term": "நக்கீரன்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "pawan khera",
+      "term": "नीतू सिंह",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "mdv vs brn",
+      "term": "neet",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "golmaal 5 trailer",
+      "term": "brad pitt",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "panathinaikos f.c. vs brighton & hove albion f.c.",
+      "term": "paul walter",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "km nataraj",
+      "term": "বেতন",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
