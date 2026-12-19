@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T10:28:52.345278+00:00",
+  "generated_at": "2026-12-19T15:41:35.081442+00:00",
   "owned_count": 0,
   "competitor_count": 18,
-  "industry_count": 180,
+  "industry_count": 183,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
@@ -19,7 +19,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: By Malene Birger Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-19T10:26:22+00:00",
+      "published": "2026-12-19T15:38:09+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Elisabetta Franchi Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-19T10:26:22+00:00",
+      "published": "2026-12-19T15:38:09+00:00",
       "discovered_via": "feed"
     },
     {
@@ -47,7 +47,7 @@
       "aza_category": "Trend Alert",
       "angle": "Fashion Intelligence: Ermanno Scervino Resort 2027...",
       "score": 0,
-      "published": "2026-12-19T10:26:22+00:00",
+      "published": "2026-12-19T15:38:09+00:00",
       "discovered_via": "feed"
     },
     {
@@ -61,7 +61,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Maria McManus Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-19T10:26:22+00:00",
+      "published": "2026-12-19T15:38:09+00:00",
       "discovered_via": "feed"
     },
     {
@@ -75,7 +75,231 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Ferrari Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-19T10:26:22+00:00",
+      "published": "2026-12-19T15:38:09+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "46b481801919",
+      "title": "Prince Harry and Duchess Meghan Head Back to California for Christmas",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74749283/prince-harry-meghan-markle-archie-lilibet-return-california-rare-family-photos/",
+      "summary": "With Archie and Lilibet in tow",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Prince Harry and Duchess Meghan Head Back to California for Christmas...",
+      "score": 0,
+      "published": "2026-12-19T15:30:14+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ce02107dc570",
+      "title": "Maharashtra farmer harassed over daughter's wedding loan, lenders recover Rs 1 crore",
+      "link": "https://www.indiatoday.in/india/story/maharashtra-farmer-loses-land-rs-2-5-lakh-wedding-loan-four-booked-3064997-2026-12-19?utm_source=rss",
+      "summary": "Maharashtra farmer harassed over daughter's wedding loan, lenders recover Rs 1 crore",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: Maharashtra farmer harassed over daughter's wedding loan, lenders recover Rs 1 crore — A Complete Style Guide",
+      "score": 1,
+      "published": "2026-12-19T15:05:35+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "578a29541ebd",
+      "title": "6 killed after drinking alcohol at Bengal wedding, methanol poisoning suspected",
+      "link": "https://www.indiatoday.in/india/story/alipurduar-wedding-alcohol-deaths-six-killed-suspected-methanol-poisoning-3064983-2026-12-19?utm_source=rss",
+      "summary": "6 killed after drinking alcohol at Bengal wedding, methanol poisoning suspected",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: 6 killed after drinking alcohol at Bengal wedding, methanol poisoning suspected — A Complete Style Guide",
+      "score": 1,
+      "published": "2026-12-19T14:08:39+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f01eeb7c1828",
+      "title": "Malabar Group launches 200 crore CSR project for Kerala over five years",
+      "link": "https://www.indiatoday.in/india/video/malabar-group-announces-200-crore-csr-initiative-for-kerala-ytvd-3064960-2026-12-19?utm_source=rss",
+      "summary": "Malabar Group launches 200 crore CSR project for Kerala over five years",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 1,
+      "published": "2026-12-19T13:12:16+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d8bedfec448c",
+      "title": "The Real-Life Gossip Column That Terrorized Gilded Age High Society",
+      "link": "https://www.vogue.com/article/gilded-age-gossip-column-town-topics",
+      "summary": "The show’s executive producer and writer share a behind-the-scenes look at how ‘The Gilded Age’ incorporates a real-life gossip column from the 1880s into the show’s juiciest plot points.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: The Real-Life Gossip Column That Terrorized Gilded Age High Society...",
+      "score": 1,
+      "published": "2026-12-19T13:01:18+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "148785dfa0b3",
+      "title": "Don’t Complicate It: 9 Closet Staples From Nordstrom That Will Set You Up for a Chic 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/best-closet-staples-december-2026",
+      "summary": "Shop everything from the perfect pair of jeans to sneakers you'll wear on repeat.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Don’t Complicate It: 9 Closet Staples From Nordstrom That Will Set You...",
+      "score": 1,
+      "published": "2026-12-19T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b817ec202cfa",
+      "title": "ICYMI: The Most Memorable Fashion Magazine Covers of 2026, House of Memoir Is Betting on Cultural Storytelling &amp; Taffeta Is Back",
+      "link": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-19",
+      "summary": "A must-read roundup of our most popular stories of the week.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: ICYMI: The Most Memorable Fashion Magazine Covers of 2026, House of Me...",
+      "score": 1,
+      "published": "2026-12-19T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e7014ae1b971",
+      "title": "Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park in Perambalur",
+      "link": "https://in.apparelresources.com/business-news/manufacturing/phoenix-kothari-gets-environmental-nod-for-%e2%82%b94000-crore-footwear-park-in-perambalur/",
+      "summary": "Phoenix Kothari Footwear, a joint venture between Kothari Industrial Corporation Limited (KICL) and Phoenix Singapore, has received environmental clearance for its proposed Phoenix Kothari Footwear Industrial Park in Perambalur, Tamil Nadu. Spread across more than 200 acres, the project involves a proposed investment o",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Phoenix Kothari Gets Environmental Nod for ₹4,000-Crore Footwear Park ...",
+      "score": 1,
+      "published": "2026-12-19T12:48:58+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "de005df48311",
+      "title": "I'm a 2027 Bride and Stylist—17 Nontraditional \"Wedding Dresses\" I'd Get Married In",
+      "link": "https://www.whowhatwear.com/living/wedding/stylist-rae-harrison-non-traditional-bridal-looks",
+      "summary": "From a yellow Dior midi dress to a polka-dot Carolina Herrera gown.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: I'm a 2027 Bride and Stylist—17 Nontraditional \"Wedding Dresses\" I'd Get Married In — A Complete Style Guide",
+      "score": 4,
+      "published": "2026-12-19T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "259ba0090b67",
+      "title": "I'm a Beauty Editor Who Hasn't Felt the Sun in 79 Days—9 Products Saving My Skin on a Winter Beach Trip",
+      "link": "https://www.whowhatwear.com/beauty/winter-beach-vacation-beauty-packing-list",
+      "summary": "From drugstore SPF lip balm to sun damage–reversing serum.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm a Beauty Editor Who Hasn't Felt the Sun in 79 Days—9 Products Savi...",
+      "score": 1,
+      "published": "2026-12-19T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "98192b89eae5",
+      "title": "How to Achieve Sugar Plum and Chocolate-Glazed Nails at Home, According to Hailey Bieber’s Nail Artist",
+      "link": "https://www.whowhatwear.com/beauty/nails/holiday-glazed-nails",
+      "summary": "A festive twist on an iconic manicure.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: How to Achieve Sugar Plum and Chocolate-Glazed Nails at Home, Accordin...",
+      "score": 1,
+      "published": "2026-12-19T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3fb48946882b",
+      "title": "Mirza International Promoters Tighten Grip with 7.10 Lakh Share Purchase, Raise Stake to 73.50%",
+      "link": "https://in.apparelresources.com/business-news/manufacturing/mirza-international-promoters-tighten-grip-with-7-10-lakh-share-purchase-raise-stake-to-73-50/",
+      "summary": "Leather footwear manufacturer, marketer and exporter, Mirza International Limited&#8217;s promoter group has increased its shareholding from 72.99% to 73.50% following the acquisition of a total of 7.10 lakh equity shares by Rashid Ahmed Mirza and Yasmin Mirza through market purchases in December 2026. According to rep",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Mirza International Promoters Tighten Grip with 7.10 Lakh Share Purcha...",
+      "score": 1,
+      "published": "2026-12-19T11:26:15+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f8095581c048",
+      "title": "In L.A., This Is the \"Winter\" Flat-Shoe Trend It Girls Are Wearing With Jeans.",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/flat-calf-hair-mules-shoe-trend-hailey-bieber",
+      "summary": "Allow Hailey Bieber to demonstrate.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 2,
+      "published": "2026-12-19T11:15:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "90324a04a3fc",
+      "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
+      "link": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+      "summary": "Emily in Paris is coming to an end. Here, some cues she could take from the locals.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: What Emily Should Actually Wear in Paris, According to the Street-Styl...",
+      "score": 2,
+      "published": "2026-12-19T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "99fefffeaf13",
+      "title": "A Local’s Guide to Montreal",
+      "link": "https://www.vogue.com/article/local-guide-to-montreal",
+      "summary": "Heading to Canada? Here's where to stay, eat, shop, and do everything in between—according to a local Vogue staffer.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: A Local’s Guide to Montreal...",
+      "score": 0,
+      "published": "2026-12-19T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "391cbac5d8f8",
+      "title": "35 Chic Winter Finds From Nordstrom, Zara, and Shopbop You'll Wear Well Into 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/winter-fashion-nordstrom-zara-shopbop",
+      "summary": "Starting at just $40.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: 35 Chic Winter Finds From Nordstrom, Zara, and Shopbop You'll Wear Wel...",
+      "score": 1,
+      "published": "2026-12-19T11:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1073,34 +1297,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "cca6c65f0559",
-      "title": "Revisiting Billie Eilish’s Singular Style, From 2017 to Now",
-      "link": "https://www.vogue.com/slideshow/billie-eilish-style-evolution",
-      "summary": "In honor of Billie Eilish’s birthday, take a look back at her style evolution from 2017 til now.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Revisiting Billie Eilish’s Singular Style, From 2017 to Now...",
-      "score": 1,
-      "published": "2026-12-18T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "82e7ce997133",
-      "title": "The 15 Best Bachelorette Party Destinations for Every Type of Bride",
-      "link": "https://www.vogue.com/article/the-best-bachelorette-party-destinations",
-      "summary": "Searching for the best bachelorette party destinations? Here are a few of our favorites, from international party hubs to stateside wellness retreats.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: The 15 Best Bachelorette Party Destinations for Every Type of Bride — A Complete Style Guide",
-      "score": 0,
-      "published": "2026-12-18T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "43f976e2d87a",
       "title": "What Did You Buy in 2026? The Year’s 26 Top-Shopped Items in Review",
       "link": "https://www.vogue.com/article/top-of-the-shopping-carts-2026",
@@ -1115,30 +1311,16 @@
       "discovered_via": "feed"
     },
     {
-      "id": "8ae658d8ebfd",
-      "title": "The Most-Read Vogue Runway Stories of 2026",
-      "link": "https://www.vogue.com/article/the-most-read-vogue-runway-stories-of-2026",
-      "summary": "2026 was the year of vintage. Why are Vogue Runway readers choosing archival over new? It might be the thrill of hunting for fashion with a backstory.",
+      "id": "cca6c65f0559",
+      "title": "Revisiting Billie Eilish’s Singular Style, From 2017 to Now",
+      "link": "https://www.vogue.com/slideshow/billie-eilish-style-evolution",
+      "summary": "In honor of Billie Eilish’s birthday, take a look back at her style evolution from 2017 til now.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Most-Read Vogue Runway Stories of 2026...",
-      "score": 2,
-      "published": "2026-12-18T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "df8b7e4e2223",
-      "title": "The Paris Men’s and Haute Couture Calendars Are Here",
-      "link": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here",
-      "summary": "Grace Wales Bonner’s debut at Hermès, Pieter Mulier’s first collection for Atelier Versace, and Nadège Vanhée’s inaugural couture show for Hermès are among the key moments to watch during the upcoming Paris men’s and haute couture weeks.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The Paris Men’s and Haute Couture Calendars Are Here...",
-      "score": 3,
+      "angle": "Fashion Intelligence: Revisiting Billie Eilish’s Singular Style, From 2017 to Now...",
+      "score": 1,
       "published": "2026-12-18T11:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1171,20 +1353,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "fc09d0543832",
-      "title": "Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/charli-xcx-tall-ugg-boots",
-      "summary": "Courtesy of Charli XCX.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans...",
-      "score": 1,
-      "published": "2026-12-18T09:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "c04dbcc01c93",
       "title": "Velvet! Brocade! Feathers! Every Fun Holiday Trend I'm Buying From Nordstrom",
       "link": "https://www.whowhatwear.com/fashion/shopping/maximalist-nordstrom-shopping-winter-2026",
@@ -1194,6 +1362,20 @@
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-18T09:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "fc09d0543832",
+      "title": "Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/charli-xcx-tall-ugg-boots",
+      "summary": "Courtesy of Charli XCX.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans...",
       "score": 1,
       "published": "2026-12-18T09:45:00+00:00",
       "discovered_via": "feed"
@@ -1437,34 +1619,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "aaf2b21c582d",
-      "title": "Fashion People Are Quietly Phasing Out These 5 Sneaker Trends for 2027",
-      "link": "https://www.whowhatwear.com/fashion/shoes/dated-sneaker-trends-2027",
-      "summary": "Sorry, not sorry.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-17T23:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7edf83b84650",
-      "title": "Beautiful Winter Blush Is My Thing—6 Makeup Artist–Approved Trends I'm Adding to My \"Must-Try\" List",
-      "link": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-      "summary": "A-listers approve too.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-17T22:50:48+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "b3e134dc7b74",
       "title": "The 19 Best Men’s Skincare Sets to Gift This Holiday",
       "link": "https://www.harpersbazaar.com/beauty/skin-care/g60993454/best-mens-skincare-gift-sets/",
@@ -1490,20 +1644,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 2,
       "published": "2026-12-17T22:35:51+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "24e6b50eb82d",
-      "title": "'Tis the Season to Be Cozy and Chic—27 Holiday Pajama and Lingerie Pieces That Guarantee Sweet Dreams",
-      "link": "https://www.whowhatwear.com/fashion/shopping/chic-holiday-pajamas-lingerie-loungewear-2026",
-      "summary": "Free People, Etam, Cou Cou Intimates, and more.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-17T22:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1588,20 +1728,6 @@
       "angle": "Fashion Intelligence: Is the Millennial Pouf Actually Back?...",
       "score": 2,
       "published": "2026-12-17T17:40:49+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "57721ead9939",
-      "title": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
-      "link": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
-      "summary": "Seven items I've already added to my Ulta cart.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks...",
-      "score": 1,
-      "published": "2026-12-17T17:37:11+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1731,20 +1857,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "9a31f6dcf047",
-      "title": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-      "link": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-      "summary": "The major silhouettes to know.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 4,
-      "published": "2026-12-17T15:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "7c0035561ae8",
       "title": "A Fashion Brand's Guide to Weathering Demand Spikes (Best of 2026)",
       "link": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2",
@@ -1871,20 +1983,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "78f9af7a5c6c",
-      "title": "CHK Secures Rs. 30 Crore Deal From Malaika Arora, Ashneer Grover and Harsh Badalia",
-      "link": "https://in.apparelresources.com/business-news/retail/chk-secures-rs-30-crore-deal-malaika-arora-ashneer-grover-harsh-badalia/",
-      "summary": "Homegrown sneaker brand CHK has secured an on-screen deal worth Rs. 30 crore (US $3.25 million) for 25% equity from Malaika Arora, Ashneer Grover and Harsh Badalia on season 2 of the fashion-business reality show Pitch To Get Rich. According to Harsh Maskara, Founder of CHK, the funds will be used in three areas. In [&",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: CHK Secures Rs. 30 Crore Deal From Malaika Arora, Ashneer Grover and H...",
-      "score": 4,
-      "published": "2026-12-17T12:43:16+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "73ded9f9d05e",
       "title": "42 Best Luxury Gifts for Men Who Love Any Trends in 2026",
       "link": "https://www.fashionbeans.com/article/best-luxury-gifts-for-men/",
@@ -1980,20 +2078,6 @@
       "angle": "Fashion Intelligence: 10 Autumn Style Moves To Make Right Now...",
       "score": 2,
       "published": "2026-12-17T09:00:53+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "b28045ee6516",
-      "title": "Liberty Shoes Promoter Group Stake Dips to 60.034% After 2,000-Share Sale",
-      "link": "https://in.apparelresources.com/business-news/retail/liberty-shoes-promoter-group-stake-dips-60-034-2000-share-sale/",
-      "summary": "Dinesh Kumar Gupta Hindu Undivided Family (HUF), a member of the promoter group of Karnal-based footwear manufacturer Liberty Shoes Limited, has sold 2,000 equity shares of the company through an open-market transaction. Following the sale, the combined shareholding of the 22 promoter group members and associated share",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Liberty Shoes Promoter Group Stake Dips to 60.034% After 2,000-Share S...",
-      "score": 1,
-      "published": "2026-12-17T08:59:42+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2134,34 +2218,6 @@
       "angle": "Fashion Intelligence: Everyday Chemist: A Canadian Skin-Care Brand Run by a Mother-Daughter ...",
       "score": 2,
       "published": "2026-12-16T16:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cbc1ca238f41",
-      "title": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/",
-      "summary": "She and Law Roach took a break from the big red-carpet drama",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Pa...",
-      "score": 0,
-      "published": "2026-12-16T15:33:27+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d98297142f93",
-      "title": "India’s Athleisure Boom Is Stretching Faster Than Its Nylon Can Keep Up",
-      "link": "https://in.apparelresources.com/business-news/retail/indias-athleisure-boom-stretching-faster-nylon-can-keep/",
-      "summary": "A growing number of Indian brands are entering the activewear, sportswear and yoga apparel space. These include HRX, Blissclub, Alcis Sports, CAVA, Silvertraq, TechnoSport, Bird Eye, Kica Active, FREECULTR, Nivia, Proyog, Yama Yoga, Terractive, Ela Wear, Pace Active, Athlos and Satva. India&#8217;s athleisure market is",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: India’s Athleisure Boom Is Stretching Faster Than Its Nylon Can Keep U...",
-      "score": 2,
-      "published": "2026-12-16T14:32:42+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2515,20 +2571,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "694c38d6dc98",
-      "title": "Why Indie Beauty and Wellness Brands Are Betting on In-Person Consumer Events (Best of 2026)",
-      "link": "https://fashionista.com/2026/12/canyon-ranch-beauty-wellness-events-brand-partnerships-2",
-      "summary": "HigherDose, Ogee WTHN and others are turning to activations like Canyon Ranch's \"Enchant at the Ranch\" retreat to reach new customers, and apparently it's working.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Why Indie Beauty and Wellness Brands Are Betting on In-Person Consumer...",
-      "score": 2,
-      "published": "2026-12-09T15:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "63b2ea07d386",
       "title": "Krithi Shetty's Radiant Orange and Pink Half Saree at the Vidudala Press Meet",
       "link": "https://southindiafashion.com/2026/12/krithi-shettys-radiant-orange-and-pink-half-saree-at-the-vidudala-press-meet.html",
@@ -2783,52 +2825,52 @@
   ],
   "trends": [
     {
-      "term": "തീവണ്ടി",
+      "term": "al qadsiah vs al-ahli",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "19 दिसंबर राशिफल",
+      "term": "sonia gandhi citizenship",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "kr780",
+      "term": "how many centuries of virat kohli",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "taken",
+      "term": "world cup 2027",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "washington sundar",
+      "term": "birmingham city f.c. vs west ham standings",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "आयात",
+      "term": "india women's national cricket team vs south africa women's national cricket team",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "kusal mendis",
+      "term": "virat kohli total centuries",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "mohammed siraj",
+      "term": "lottery sambad night",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "कुशाल मेंडिस",
+      "term": "dar e nijaat episode 40 release date",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "भारतीय रिज़र्व बैंक",
+      "term": "norwich city vs wolves",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
