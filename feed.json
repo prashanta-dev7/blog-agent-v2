@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T10:36:09.472036+00:00",
+  "generated_at": "2026-12-20T15:58:00.470199+00:00",
   "owned_count": 0,
   "competitor_count": 17,
-  "industry_count": 181,
+  "industry_count": 180,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
@@ -19,7 +19,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: By Malene Birger Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-20T10:32:05+00:00",
+      "published": "2026-12-20T15:57:02+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Elisabetta Franchi Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-20T10:32:05+00:00",
+      "published": "2026-12-20T15:57:02+00:00",
       "discovered_via": "feed"
     },
     {
@@ -47,49 +47,203 @@
       "aza_category": "Trend Alert",
       "angle": "Fashion Intelligence: Ermanno Scervino Resort 2027...",
       "score": 0,
-      "published": "2026-12-20T10:32:05+00:00",
+      "published": "2026-12-20T15:57:02+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "b3aff8f387b3",
-      "title": "Maria McManus Pre-Fall 2027",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
-      "summary": "",
+      "id": "7adb4ed339f9",
+      "title": "In Aspen, Jacob Elordi Wears His Heart on His Hockey Jersey",
+      "link": "https://www.vogue.com/article/in-aspen-jacob-elordi-wears-his-heart-on-his-hockey-jersey-2026-12-20",
+      "summary": "From matching Arc’teryx jackets to piece of sportswear paying tribute to Kendall Jenner, Jacob Elordi embraces a new era of couple dressing on the slopes.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Maria McManus Pre-Fall 2027...",
-      "score": 0,
-      "published": "2026-12-20T10:32:05+00:00",
+      "angle": "Fashion Intelligence: In Aspen, Jacob Elordi Wears His Heart on His Hockey Jersey...",
+      "score": 2,
+      "published": "2026-12-20T15:52:05+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "a94f146815d5",
-      "title": "Ferrari Pre-Fall 2027",
-      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari",
-      "summary": "",
+      "id": "8df16d76d450",
+      "title": "Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing for SNL",
+      "link": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12",
+      "summary": "Two after-parties, two little black dresses, and two very stylish dates: Kylie Jenner rounded out her week in NYC with her boyfriend and best friend in tow.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Ferrari Pre-Fall 2027...",
-      "score": 0,
-      "published": "2026-12-20T10:32:05+00:00",
+      "angle": "Fashion Intelligence: Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing ...",
+      "score": 1,
+      "published": "2026-12-20T15:37:45+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "c323adb91925",
-      "title": "Advanced avionics, modern cockpit: India's new trainer aircraft ready for IAF",
-      "link": "https://www.indiatoday.in/india/story/htt-40-ankur-iaf-indigenous-basic-trainer-induction-tambaram-2026-3065316-2026-12-20?utm_source=rss",
-      "summary": "Advanced avionics, modern cockpit: India's new trainer aircraft ready for IAF",
+      "id": "be5b613c04de",
+      "title": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/",
+      "summary": "Couple goals",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching...",
+      "score": 0,
+      "published": "2026-12-20T15:00:25+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cc85d60be878",
+      "title": "Kate Middleton Marks a Year of Milestones With a Joyful Family Christmas Card",
+      "link": "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18",
+      "summary": "From Prince George’s first term at Eton to Kate’s full return to royal duties, it’s been a landmark year for the Wales family—and their latest multi-photo Christmas card offers a candid insight into how they’re spending the holidays.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Fashion Intelligence: Kate Middleton Marks a Year of Milestones With a Joyful Family Christm...",
+      "score": 0,
+      "published": "2026-12-20T13:49:12+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "fa054f846b66",
+      "title": "Zara’s Ski Drop Is Ready for a Chalet Escape",
+      "link": "https://www.fashiongonerogue.com/story/zara-ski-drop-2026/",
+      "summary": "Zara adds a playful touch to mountain dressing with mint hoods, rope belts, and plenty of fringe. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Zara’s Ski Drop Is Ready for a Chalet Escape...",
+      "score": 1,
+      "published": "2026-12-20T13:27:33+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ecb059dd43ba",
+      "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
+      "link": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
+      "summary": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True...",
+      "score": 2,
+      "published": "2026-12-20T13:27:07+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "2638e2ac1503",
+      "title": "“Get Yourself Extremely Thanked.” Vogue’s 1944 Take on Christmas Window Shopping",
+      "link": "https://www.vogue.com/article/1944/11/from-the-archives-christmas-window-shopping",
+      "summary": "Christmas gifts give shape and sparkle to these stained-glass-window pictures—gifts chosen by Vogue’s Editors as some of the season’s best.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: “Get Yourself Extremely Thanked.” Vogue’s 1944 Take on Christmas Windo...",
+      "score": 1,
+      "published": "2026-12-20T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "7e935fef5b74",
+      "title": "Punjab Police arrests 25 terror operatives in 50 days, recovers rocket launcher, IED",
+      "link": "https://www.indiatoday.in/india/story/punjab-police-terror-crackdown-25-arrested-explosives-heroin-seized-3065403-2026-12-20?utm_source=rss",
+      "summary": "Punjab Police arrests 25 terror operatives in 50 days, recovers rocket launcher, IED",
       "source": "India Today Fashion",
       "tier": "industry",
       "is_competitor": false,
-      "aza_category": "Art & Craft",
-      "angle": "The Craft Story: Celebrating the Hands Behind the Fabric",
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
       "score": 1,
-      "published": "2026-12-20T10:29:38+00:00",
+      "published": "2026-12-20T12:27:46+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b0ffe32f54b6",
+      "title": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+      "link": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+      "summary": "I did the price matching.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for ...",
+      "score": 2,
+      "published": "2026-12-20T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "fdacb7514104",
+      "title": "Not a Fur Coat and Knee Boots—It's Cooler to Wear Kendall's Anti-Trend Aspen Outfit",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits",
+      "summary": "See the It couple's matching anti-trend shoes.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 3,
+      "published": "2026-12-20T11:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6c5f78d4b531",
+      "title": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
+      "link": "https://www.vogue.com/article/the-hot-list-with-gab-waller",
+      "summary": "Gab Waller’s monthly cheat sheet of things to shop now before the most dreaded three words in online shopping appear (“out of stock”).",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite F...",
+      "score": 1,
+      "published": "2026-12-20T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f0ee67c69a42",
+      "title": "Here’s Where Vogue Editors Are Traveling This Winter",
+      "link": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
+      "summary": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: Here’s Where Vogue Editors Are Traveling This Winter...",
+      "score": 0,
+      "published": "2026-12-20T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f647e3e41ef7",
+      "title": "It’s Not About the Dress—20 Accessories That'll Make Your NYE Outfit Much More Interesting",
+      "link": "https://www.whowhatwear.com/fashion/shopping/new-years-eve-accessories-2026",
+      "summary": "Sparkle and shine.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: It’s Not About the Dress—20 Accessories That'll Make Your NYE Outfit M...",
+      "score": 2,
+      "published": "2026-12-20T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "8b49d22be491",
+      "title": "I’m a Fashion Editor So I Know About Designer Bags: This Specific Style Will Be Everywhere in 2027",
+      "link": "https://www.whowhatwear.com/fashion/handbags/flap-bag-trend-2027",
+      "summary": "Guaranteed.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: I’m a Fashion Editor So I Know About Designer Bags: This Specific Styl...",
+      "score": 3,
+      "published": "2026-12-20T11:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -146,20 +300,6 @@
       "angle": "Fashion Intelligence: It's a Jane Austen Winter—25 Romantic Fashion Items I'm Eyeing Right N...",
       "score": 1,
       "published": "2026-12-20T09:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "343f983620a7",
-      "title": "Very bad character: AIADMK leader slams TN minister's dressing choice, sparks row",
-      "link": "https://www.indiatoday.in/india/tamil-nadu/story/aiadmk-leader-sellur-raju-makes-controversial-remarks-against-tamil-nadu-tvk-minister-keerthana-dressing-choice-3065278-2026-12-20?utm_source=rss",
-      "summary": "Very bad character: AIADMK leader slams TN minister's dressing choice, sparks row",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Very bad character: AIADMK leader slams TN minister's dressing choice,...",
-      "score": 1,
-      "published": "2026-12-20T09:44:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -233,20 +373,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "097280ed702c",
-      "title": "Suvendu Adhikari's Delhi trip delayed after aircraft develops snag mid-air",
-      "link": "https://www.indiatoday.in/india/story/suvendu-adhikari-aircraft-snag-delays-bjp-national-executive-meeting-arrival-3065183-2026-12-20?utm_source=rss",
-      "summary": "Suvendu Adhikari's Delhi trip delayed after aircraft develops snag mid-air",
-      "source": "India Today Fashion",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Art & Craft",
-      "angle": "The Craft Story: Celebrating the Hands Behind the Fabric",
-      "score": 1,
-      "published": "2026-12-20T05:23:33+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "811878de7f5f",
       "title": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
       "link": "https://www.whowhatwear.com/fashion/trends/fashion-colour-trends-2027",
@@ -258,20 +384,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
       "published": "2026-12-20T03:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ecb059dd43ba",
-      "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
-      "link": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
-      "summary": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True...",
-      "score": 2,
-      "published": "2026-12-20T00:57:29+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1115,34 +1227,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "c2a96f7f0eb2",
-      "title": "Need a Gift, Like, Tomorrow? This It-Girl Jewelry Brand Has Free Overnight Shipping",
-      "link": "https://www.whowhatwear.com/fashion/jewelry/dorsey-jewelry-gift-ideas-free-overnight-shipping",
-      "summary": "You still have time.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Need a Gift, Like, Tomorrow? This It-Girl Jewelry Brand Has Free Overn...",
-      "score": 1,
-      "published": "2026-12-18T20:59:51+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cad6b01011aa",
-      "title": "If You Spot This Micro-Trend During the Holidays, Congrats! You've Found an It Girl",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/fur-trim-holiday-micro-trend-hailey-bieber-kylie-jenner-2026",
-      "summary": "The easiest indicator.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-18T19:43:54+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "f2041e5f0b70",
       "title": "Gifts That Beauty-Obsessed Teens Actually Want For Christmas",
       "link": "https://www.vogue.com/article/gifts-that-beauty-obsessed-teens-actually-want-for-christmas",
@@ -1241,20 +1325,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "dbcc81639ba1",
-      "title": "I'm a Celebrity Makeup Artist—This Holiday Season, I'm Trading a Classic Smoky Eye for a Rich Burgundy One",
-      "link": "https://www.whowhatwear.com/beauty/makeup/ash-k-holm-burgundy-smoky-eye",
-      "summary": "Soft, modern, and so luxe.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-18T18:13:51+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "22ec94b25092",
       "title": "Dress Code: Suitsupply",
       "link": "https://www.fashionbeans.com/article/suitsupply/",
@@ -1280,34 +1350,6 @@
       "angle": "Fashion Intelligence: My Time. My Style. My Gondolo....",
       "score": 1,
       "published": "2026-12-18T18:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c84275f81013",
-      "title": "Shop Our Favorite Celebrity Looks of the Week",
-      "link": "https://www.vogue.com/article/best-celebrity-outfits",
-      "summary": "Shop the best celebrity street style looks of the week, perfect for the season ahead—just a few simple clicks away.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-18T17:43:04+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d9c208ce75d2",
-      "title": "Not Even Olivia Munn and John Mulaney Can Escape Elf on the Shelf",
-      "link": "https://www.vogue.com/article/olivia-munn-and-john-mulaney-elf-on-the-shelf-2026-12-18",
-      "summary": "“He’s like an international Radio City Rockette who does a new spectacular every morning,” John Mulaney says of the family’s festive addition, Henry the Elf.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Not Even Olivia Munn and John Mulaney Can Escape Elf on the Shelf...",
-      "score": 1,
-      "published": "2026-12-18T17:19:04+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1395,34 +1437,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "14ae9707a140",
-      "title": "Kendall Jenner and Jacob Elordi Take Their Couple Style to the Slopes",
-      "link": "https://www.vogue.com/article/kendall-jenner-and-jacob-elordi-take-their-couple-style-to-the-slopes-2026-12-18",
-      "summary": "Taking their shared penchant for gorpcore to new heights, Kendall Jenner and Jacob Elordi wore coordinating ski gear in Aspen.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Kendall Jenner and Jacob Elordi Take Their Couple Style to the Slopes...",
-      "score": 1,
-      "published": "2026-12-18T15:58:12+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a08d455ade01",
-      "title": "In ‘Clarissa,’ the Fabrics Spin Tales of Their Own",
-      "link": "https://www.vogue.com/article/clarissa-costumes-eniola-dawodu",
-      "summary": "Filmmakers Chuko Esiri and Arie Esiri sought out a crew of Nigerian collaborators for the film, including costume designer Eniola Dawodu, who borrowed from both archival and contemporary Nigerian fashion.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: In ‘Clarissa,’ the Fabrics Spin Tales of Their Own...",
-      "score": 2,
-      "published": "2026-12-18T15:47:23+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "dbc2c64ac294",
       "title": "How I Shop: Ciara Miller (Best of 2026)",
       "link": "https://fashionista.com/2026/12/ciara-miller-fashion-style-interview-2",
@@ -1434,20 +1448,6 @@
       "angle": "Fashion Intelligence: How I Shop: Ciara Miller (Best of 2026)...",
       "score": 1,
       "published": "2026-12-18T15:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5825b8bcc303",
-      "title": "Kylie Jenner Is Training to Become an ‘SNL’ WAG",
-      "link": "https://www.vogue.com/article/kylie-jenner-snl-wag-2026-12-18",
-      "summary": "Though she came to town on comedy WAG duties, Kylie Jenner’s sleek, sexy night out look was no laughing matter.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Kylie Jenner Is Training to Become an ‘SNL’ WAG...",
-      "score": 0,
-      "published": "2026-12-18T15:22:38+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2165,20 +2165,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "5324e6f36dc6",
-      "title": "Jennifer Lawrence Braves the New York City Rain in a Suede Jacket and Clogs",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74722333/jennifer-lawrence-rainy-nyc-outfit-blundstone-clogs-street-style-photos/",
-      "summary": "Rubber accessories be damned",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Jennifer Lawrence Braves the New York City Rain in a Suede Jacket and ...",
-      "score": 0,
-      "published": "2026-12-16T18:33:30+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "8e08faa7308b",
       "title": "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
       "link": "https://fashionista.com/2026/12/retailers-competing-with-indie-fragrance-brands-2",
@@ -2783,52 +2769,52 @@
   ],
   "trends": [
     {
-      "term": "तक",
+      "term": "jiohotstar",
+      "summary": "",
+      "aza_category": "Celebrity Style"
+    },
+    {
+      "term": "bibisara assaubayeva",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "प्रधानमंत्री",
+      "term": "கால்நடை",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ರೋಹಿತ್ ಶರ್ಮಾ",
+      "term": "kick live",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ওয়েস্ট বেঙ্গল",
+      "term": "is xat admit card out",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "பாக்ஸ் ஆபிஸ்",
+      "term": "cat 2026 expected result date",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "श्रीलंका महिला राष्ट्रीय क्रिकेट टीम",
+      "term": "विठाबाई नारायणगावकर",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "பங்குச்சந்தை",
+      "term": "শিলিগুড়ি করিডোর",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "प्रधानमंत्री किसान सन्मान निधी योजना",
+      "term": "hal tejas mk2",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "cm kamal yojana registration link",
-      "summary": "",
-      "aza_category": "Fashion & Style"
-    },
-    {
-      "term": "सोने",
+      "term": "कल का मौसम",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
