@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-25T08:30:49.704481+00:00",
+  "generated_at": "2026-12-25T11:57:46.520200+00:00",
   "owned_count": 0,
   "competitor_count": 14,
-  "industry_count": 183,
+  "industry_count": 190,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "3d263b43a147",
+      "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
+      "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Romeo Gigli Spring 1999 Ready-to-Wear...",
+      "score": 1,
+      "published": "2026-12-25T11:55:57+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "dd9c471df59e",
       "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
@@ -19,21 +33,217 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Romeo Gigli Spring 1996 Ready-to-Wear...",
       "score": 1,
-      "published": "2026-12-25T08:27:01+00:00",
+      "published": "2026-12-25T11:55:57+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "f587869628fb",
-      "title": "Masu Fall 2027 Menswear",
-      "link": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
-      "summary": "",
+      "id": "e7ca5238adbf",
+      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+      "link": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "summary": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Masu Fall 2027 Menswear...",
+      "angle": "Fashion Intelligence: Every Outfit Kate Middleton Has Worn on Christmas Day...",
       "score": 2,
-      "published": "2026-12-25T08:27:01+00:00",
+      "published": "2026-12-25T11:13:43+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9a6066201570",
+      "title": "The Best Activewear Brands to Know and Shop in 2027",
+      "link": "https://www.vogue.com/article/best-activewear",
+      "summary": "Whether’s it’s yoga, running, or pilates, the brands on our best activewear list—Lululemon, Vuori, Adidas, and Nike—push the limits of performance wear.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Best Activewear Brands to Know and Shop in 2027...",
+      "score": 2,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c262dd8f27ba",
+      "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
+      "link": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
+      "summary": "Costume designer Isabel Van Renterghem reveals how a vintage parachute, sandbags, and military supplies became theatrical costumes in Lukas Dhont’s new World War I film “Coward.”",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresse...",
+      "score": 2,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "de4c6a63f559",
+      "title": "The Most-Saved Vogue Runway Images of 2026",
+      "link": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
+      "summary": "These were the most-saved images of 2026 on the Vogue app.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Most-Saved Vogue Runway Images of 2026...",
+      "score": 1,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "576461207320",
+      "title": "The 43 Best Celebrity Front Row Moments of the Year",
+      "link": "https://www.vogue.com/slideshow/best-front-row-fashion-moments-of-2026",
+      "summary": "From A$AP Rocky at Chanel to Madonna at YSL, this year was a great year for stargazing.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "2bebd5300831",
+      "title": "The Best Gucci Handbags (and Their Histories) to Shop Right Now, From the Jackie to the Borsetto",
+      "link": "https://www.vogue.com/article/gucci-handbags",
+      "summary": "Be an informed buyer and learn everything you need to know about the best Gucci handbags.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Best Gucci Handbags (and Their Histories) to Shop Right Now, From ...",
+      "score": 0,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9d44530da419",
+      "title": "From the Archives: Vogue’s Most Festive and Fashionable Holiday Covers",
+      "link": "https://www.vogue.com/slideshow/from-the-archives-vogues-most-festive-holiday-covers",
+      "summary": "A tour of Vogue’s especially festive, holiday-themed winter covers, pulled from the archive.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 2,
+      "published": "2026-12-25T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "0bf6dba303df",
+      "title": "The ‘Hobby Holiday’ Is Here—Why Travelers Are Planning Trips Around Their Passions",
+      "link": "https://www.vogue.com/article/hobby-holidays-trend",
+      "summary": "From mahjong nights in Texas to hawk walks in Suffolk, these hotels are turning vacation time into passion-project time.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 0,
+      "published": "2026-12-25T10:56:57+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f4803d7160b5",
+      "title": "The Meaning Behind Meghan Markle’s Great British Style Reset",
+      "link": "https://www.vogue.com/article/the-meaning-behind-meghan-markles-great-british-wardrobe-reset",
+      "summary": "The subtle but significant shift in the Duchess of Sussex, Meghan Markle’s wardrobe in the wake of the big move has been pretty fascinating to watch. In California, the mum-of-two relied on breezy linen dresses, crisp shirts and easy denim (perfect for tending to the chickens or foraging in the garden with the kids), e",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Meaning Behind Meghan Markle’s Great British Style Reset...",
+      "score": 2,
+      "published": "2026-12-25T10:33:58+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "8b787b0294cb",
+      "title": "I Just Watched ‘The Family Stone’ for the First Time. These Are My Thoughts",
+      "link": "https://www.vogue.com/article/i-just-watched-the-family-stone-for-the-first-time-here-are-my-thoughts",
+      "summary": "This 2005 film hasn’t aged badly. In fact, it may have made even more sense if it were released today.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: I Just Watched ‘The Family Stone’ for the First Time. These Are My Tho...",
+      "score": 0,
+      "published": "2026-12-25T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3d51345b9c68",
+      "title": "Political controversy intensifies over traitor label sparking BJP and Congress exchanges",
+      "link": "https://www.indiatoday.in/india/video/political-controversy-escalates-over-traitor-label-in-india-ytvd-3068732-2026-12-25?utm_source=rss",
+      "summary": "Political controversy intensifies over traitor label sparking BJP and Congress exchanges",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Political controversy intensifies over traitor label sparking BJP and ...",
+      "score": 1,
+      "published": "2026-12-25T09:22:54+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e22d89eec693",
+      "title": "5 Ways It Girls Are Making Denim-and-Sweater Outfits Look Revolutionary",
+      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/new-jean-and-sweater-outfit-ideas",
+      "summary": "Fresh and exciting.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 5 Ways It Girls Are Making Denim-and-Sweater Outfits Look Revolutionar...",
+      "score": 1,
+      "published": "2026-12-25T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6ab925afd7cc",
+      "title": "The Boots, Coats, and Sweaters Fashion Girls Are Shopping for 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/best-boots-coats-sweaters-2027",
+      "summary": "It's looking like a seriously stylish new year.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Boots, Coats, and Sweaters Fashion Girls Are Shopping for 2027...",
+      "score": 1,
+      "published": "2026-12-25T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "84bc8cad4041",
+      "title": "I Live In L.A. and These Are the 5 Popular Shoe Trends It-Girls Are Wearing This Winter",
+      "link": "https://www.whowhatwear.com/fashion/shoes/shoe-trends-los-angeles-2026",
+      "summary": "East Coasters will be tempted to wear them, too.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 2,
+      "published": "2026-12-25T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d9d9cd250ad3",
+      "title": "Spotted in Studio City: The Jeans-and-Flats Uniform Chic Women Are Bringing Into 2027",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/dark-wash-jeans-high-vamp-flats-outfit-kirsten-dunst",
+      "summary": "Elegant, easy outfits incoming.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-25T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -65,20 +275,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b64ab6ab221e",
-      "title": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
-      "link": "https://www.whowhatwear.com/beauty/fragrance/best-chanel-extraits-perfumes",
-      "summary": "They're the height of luxury.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Of All the Fragrances I've Worn This Year, None Have Garnered More Com...",
-      "score": 1,
-      "published": "2026-12-25T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "ddefd9127518",
       "title": "Two Chic, Non-Blue Jeans Trend Fashion People Are Wearing With Trainers Now",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/white-beige-jeans-trainers-outfits-tracee-ellis-ross-2026",
@@ -89,6 +285,20 @@
       "aza_category": "Trend Alert",
       "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
       "score": 3,
+      "published": "2026-12-25T06:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b64ab6ab221e",
+      "title": "Of All the Fragrances I've Worn This Year, None Have Garnered More Compliments Than These",
+      "link": "https://www.whowhatwear.com/beauty/fragrance/best-chanel-extraits-perfumes",
+      "summary": "They're the height of luxury.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Of All the Fragrances I've Worn This Year, None Have Garnered More Com...",
+      "score": 1,
       "published": "2026-12-25T06:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -216,6 +426,20 @@
       "angle": "Fashion Intelligence: Everything We Know About Malcolm McRae, Anya Taylor-Joy’s Husband...",
       "score": 0,
       "published": "2026-12-24T17:53:38+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "059bc17c7613",
+      "title": "Dress Code: Deck",
+      "link": "https://www.fashionbeans.com/article/deck/",
+      "summary": "",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Dress Code: Deck...",
+      "score": 1,
+      "published": "2026-12-24T17:52:01+00:00",
       "discovered_via": "feed"
     },
     {
@@ -356,6 +580,20 @@
       "angle": "Festive Dressing: How to Own This Occasion",
       "score": 1,
       "published": "2026-12-24T15:30:19+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e584c9c0d63b",
+      "title": "The Levi’s 541 Athletic Taper Is Easy to Misjudge",
+      "link": "https://www.fashionbeans.com/article/levis-541-fit-guide-review/",
+      "summary": "The Levi’s 541 is the brand’s primary athletic-taper cut, designed for men who need more room through the seat and thigh without defaulting to a straight leg. It pairs a fuller top block with a controlled taper below the knee, creating a silhouette that balances comfort with definition. This guide breaks down how the 5",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: The Levi’s 541 Athletic Taper Is Easy to Misjudge...",
+      "score": 1,
+      "published": "2026-12-24T15:25:01+00:00",
       "discovered_via": "feed"
     },
     {
@@ -653,17 +891,17 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b3c264198bd8",
-      "title": "7 Jewelry Trends Everyone Will Be Wearing in 2027",
-      "link": "https://www.whowhatwear.com/fashion/trends/jewelry-trends-2027",
-      "summary": "Firework earrings! Chunky bangles!",
-      "source": "Who What Wear",
+      "id": "2c212ed96c95",
+      "title": "25 Best Sweaters For Men To Sport Year-Round 2026",
+      "link": "https://www.fashionbeans.com/article/best-sweaters-for-men/",
+      "summary": "Say goodbye to evenings in the sunshine and exposed skin as we greet the cold and begin to layer our clothing. In this article, we’ll pay particular attention to the best sweaters for men. The sweater is arguably the most integral winter layer and the one that will go on to define your style. Trust &#8230; Continue rea",
+      "source": "FashionBeans",
       "tier": "industry",
       "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-24T10:00:00+00:00",
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 25 Best Sweaters For Men To Sport Year-Round 2026...",
+      "score": 1,
+      "published": "2026-12-24T10:00:23+00:00",
       "discovered_via": "feed"
     },
     {
@@ -678,6 +916,48 @@
       "angle": "Fashion Intelligence: I Want to Look Fresh and Fashion-Forward in 2027—10 Chic and Relevant ...",
       "score": 1,
       "published": "2026-12-24T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b3c264198bd8",
+      "title": "7 Jewelry Trends Everyone Will Be Wearing in 2027",
+      "link": "https://www.whowhatwear.com/fashion/trends/jewelry-trends-2027",
+      "summary": "Firework earrings! Chunky bangles!",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 2,
+      "published": "2026-12-24T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "842b3e1b65d8",
+      "title": "The Best Autumn/Winter Footwear Trends For Men 2026",
+      "link": "https://www.fashionbeans.com/article/mens-autumn-winter-footwear-trends/",
+      "summary": "The transition from summer into the colder months brings with it many unpleasant changes: prolonged darkness, frigid temperatures and a woeful lack of ice cream vans, to name a few. However, for all of autumn/winter&#8217;s glaring faults, it does boast one redeeming feature. It equips you with a bombproof excuse to tr",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-12-24T09:56:37+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6b2f2eeb80b1",
+      "title": "10 Best Pouch Underwear – Ball Hammock Boxer Briefs 2026",
+      "link": "https://www.fashionbeans.com/article/best-pouch-underwear/",
+      "summary": "The verdict is in: not all underwear is great for your balls. Clothing designers took this fact to heart and developed the best pouch underwear with a freeing sack-sock (and in some cases a dick-pouch too) to protect your goods and support your sperm count. You can get everything from briefs to trunks with pouches &#82",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: 10 Best Pouch Underwear – Ball Hammock Boxer Briefs 2026...",
+      "score": 2,
+      "published": "2026-12-24T09:55:10+00:00",
       "discovered_via": "feed"
     },
     {
@@ -723,17 +1003,17 @@
       "discovered_via": "feed"
     },
     {
-      "id": "01f2344275db",
-      "title": "I'm a Fashion Editor With Expensive Taste—These Under-$150 Nordstrom Finds Look Very High-End to Me",
-      "link": "https://www.whowhatwear.com/fashion/affordable/under-150-winter-shopping-nordstrom",
-      "summary": "Ramen budget meets Row taste buds.",
-      "source": "Who What Wear",
+      "id": "3dfd33e6f524",
+      "title": "26 Best Sneaker Brands For Men In 2026",
+      "link": "https://www.fashionbeans.com/article/best-sneaker-brands/",
+      "summary": "There was a time not so very long ago when attending a special event in a pair of sneakers was a surefire way to flag yourself to your shiny-shoed peers as a sartorial pariah. However, sneakers are now en vogue, with the best sneaker brands constantly innovating new and stylish footwear. Attitudes have shifted in &#823",
+      "source": "FashionBeans",
       "tier": "industry",
       "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: I'm a Fashion Editor With Expensive Taste—These Under-$150 Nordstrom F...",
-      "score": 1,
-      "published": "2026-12-24T09:00:00+00:00",
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 26 Best Sneaker Brands For Men In 2026...",
+      "score": 2,
+      "published": "2026-12-24T09:12:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -751,6 +1031,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "01f2344275db",
+      "title": "I'm a Fashion Editor With Expensive Taste—These Under-$150 Nordstrom Finds Look Very High-End to Me",
+      "link": "https://www.whowhatwear.com/fashion/affordable/under-150-winter-shopping-nordstrom",
+      "summary": "Ramen budget meets Row taste buds.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm a Fashion Editor With Expensive Taste—These Under-$150 Nordstrom F...",
+      "score": 1,
+      "published": "2026-12-24T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "41da6892fe4c",
       "title": "Fashion People Won't Just Buy Their Sweaters Anywhere in 2027—They'll Buy Them Here, Here, and Here",
       "link": "https://www.whowhatwear.com/fashion/jumpers-sweaters/best-sweater-brands-2026",
@@ -760,6 +1054,20 @@
       "is_competitor": false,
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Fashion People Won't Just Buy Their Sweaters Anywhere in 2027—They'll ...",
+      "score": 1,
+      "published": "2026-12-24T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cefab5a53cce",
+      "title": "FYI: 2027's Top Color Trend Isn't Red, Brown, or Cobalt—It's This",
+      "link": "https://www.whowhatwear.com/fashion/trends/eggplant-color-trend-2027",
+      "summary": "Meet the not-so-neutral neutral that's taking over.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
       "published": "2026-12-24T09:00:00+00:00",
       "discovered_via": "feed"
@@ -779,17 +1087,31 @@
       "discovered_via": "feed"
     },
     {
-      "id": "cefab5a53cce",
-      "title": "FYI: 2027's Top Color Trend Isn't Red, Brown, or Cobalt—It's This",
-      "link": "https://www.whowhatwear.com/fashion/trends/eggplant-color-trend-2027",
-      "summary": "Meet the not-so-neutral neutral that's taking over.",
-      "source": "Who What Wear",
+      "id": "8b1fc056d378",
+      "title": "Casual Dress for Men – Outfits And Style Guide 2026",
+      "link": "https://www.fashionbeans.com/article/casual-dress-for-men/",
+      "summary": "It’s not difficult to look good in a suit. If you’ve got the money and a tailor who knows what they’re doing, much of the work is done for you. Hand over your cash, take their advice and let them make something that fits. All you have to do is tie your tie. Casual dress &#8230; Continue reading Casual Dress for Men &#8",
+      "source": "FashionBeans",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
+      "score": 3,
       "published": "2026-12-24T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "ed592f32b06e",
+      "title": "What Shoes To Wear With Every Style Of Trousers",
+      "link": "https://www.fashionbeans.com/article/what-shoes-to-wear-with-trousers/",
+      "summary": "If you’re wondering why you don’t see more men wearing puffer jackets to the beach or putting sriracha sauce on their ice cream, the answer is simple. Some things simply should not and do not and go together. The same goes for shoes and trousers. Sure, you’re probably well aware that flip-flops aren’t the perfect &#823",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: What Shoes To Wear With Every Style Of Trousers...",
+      "score": 2,
+      "published": "2026-12-24T08:30:20+00:00",
       "discovered_via": "feed"
     },
     {
@@ -975,20 +1297,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "6358cdc52c45",
-      "title": "What Exactly Is Mold-Free Coffee? 3 Experts Break It Down",
-      "link": "https://www.vogue.com/article/mold-free-coffee",
-      "summary": "Yes, your daily coffee probably contains mold in the form of mycotoxins. Vogue tapped three experts to break down whether drinking your daily coffee is bad for you, what mold-free coffee is, and the potential benefits of drinking it.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: What Exactly Is Mold-Free Coffee? 3 Experts Break It Down...",
-      "score": 0,
-      "published": "2026-12-23T21:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "a55e12e4c6ab",
       "title": "Polished, Luxe, and Elegant—the Fresh Trend It Girls Will Wear in 2027",
       "link": "https://www.whowhatwear.com/fashion/trends/taffeta-trend",
@@ -1129,48 +1437,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b169ed2a72fb",
-      "title": "Remembering the Keen Eye and Great Wit of Longtime Vogue Writer Vicki Woods",
-      "link": "https://www.vogue.com/article/vicki-woods-remembrance-hamish-bowles",
-      "summary": "Vicki Woods, who died this month at 79, was feisty, funny, and fearless. Here, Hamish Bowles remembers some of her greatest stories for Vogue.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Remembering the Keen Eye and Great Wit of Longtime Vogue Writer Vicki ...",
-      "score": 0,
-      "published": "2026-12-23T18:30:45+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "037ab2bcf163",
-      "title": "Inside Argentine Pop Star Tini Stoessel and Soccer Star Rodrigo De Paul’s Fairy Tale Wedding in Buenos Aires",
-      "link": "https://www.vogue.com/slideshow/tini-stoessel-and-rodrigo-de-paul-wedding",
-      "summary": "For her outdoor ceremony—which she mapped out in a 180-page document—the bride wore a custom Ludovic de Saint Sernin gown inspired by Rapunzel.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: Inside Argentine Pop Star Tini Stoessel and Soccer Star Rodrigo De Paul’s Fairy Tale Wedding in Buenos Aires — A Complete Style Guide",
-      "score": 2,
-      "published": "2026-12-23T18:14:51+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "eebbd0ecc35e",
-      "title": "‘The Liberation’ Star Carrie Coon Can See the Appeal of a Cult",
-      "link": "https://www.vogue.com/article/carrie-coon-the-liberation-interview",
-      "summary": "“I think that the rules we are living by are entirely fabricated and, on some level, we all know that,” Carrie Coon says. “And I think young people, young women in particular, are waking up to the idea that they’ve been sold a bill of goods.”",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: ‘The Liberation’ Star Carrie Coon Can See the Appeal of a Cult...",
-      "score": 0,
-      "published": "2026-12-23T18:10:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "477e304c682d",
       "title": "AI Could Never! —The Stories We Loved the Most in 2026 Were Uniquely Human",
       "link": "https://www.harpersbazaar.com/culture/features/a74782109/2026-culture-review-against-ai/",
@@ -1199,48 +1465,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "e2c5a01609a7",
-      "title": "Vogue’s Best Celebrity Beauty Secrets of 2026",
-      "link": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026",
-      "summary": "Vogue’s best Beauty Secrets of 2026 proved that some of the best skin care happens at the bathroom sink, starting with ice-cold wake-up calls that tone and snatch",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-23T17:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5a5add947937",
-      "title": "The Best Albums of 2026",
-      "link": "https://www.vogue.com/article/best-albums-of-2026",
-      "summary": "From dancefloor bangers to Swedish rap and indie heartbreakers, check out Vogue’s 52 picks for the best albums of 2026.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Best Albums of 2026...",
-      "score": 0,
-      "published": "2026-12-23T17:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "6d961f41dd0c",
-      "title": "Amal Clooney’s 8 Best Looks of 2026",
-      "link": "https://www.vogue.com/slideshow/amal-clooney-best-looks-2026",
-      "summary": "Whether it was vintage-inspired Balmain at the Golden Globes or liquid-gold Gucci at the Albies, human rights lawyer Amal Clooney spent 2026 topping the best-dressed list.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Amal Clooney’s 8 Best Looks of 2026...",
-      "score": 1,
-      "published": "2026-12-23T17:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "d61d4c1dec83",
       "title": "Rihanna and A$AP Rocky Attend the AWGE Holiday Party in Sleek Black Fits",
       "link": "https://www.harpersbazaar.com/celebrity/latest/a74782260/rihanna-asap-rocky-awge-2026-holiday-party-outfits-photos/",
@@ -1252,34 +1476,6 @@
       "angle": "Festive Dressing: How to Own This Occasion",
       "score": 0,
       "published": "2026-12-23T16:34:30+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "56e49a1b779d",
-      "title": "This Costume Designer Bride Made a ‘Deconstructed Ballet Slipper’ Dress for Her Hometown Wedding",
-      "link": "https://www.vogue.com/slideshow/emily-costantino-and-jordan-alexander-wedding",
-      "summary": "Between styling FKA Twigs on tour and planning a wedding in three months, ‘Club Kid’ costume designer Emily Costantino worked with a handful of designers to craft four custom looks—including a tea-dyed silk gown designed to feel like an antique artifact.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Bridal Edit: This Costume Designer Bride Made a ‘Deconstructed Ballet Slipper’ Dress for Her Hometown Wedding — A Complete Style Guide",
-      "score": 6,
-      "published": "2026-12-23T16:17:12+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "41921feab1dc",
-      "title": "Mariah Carey Has Found Her New Favorite Christmas Outfit",
-      "link": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23",
-      "summary": "We may have good skiing at home, but that doesn’t mean Mariah Carey can’t add a little Italian glamour to her Aspen style.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Mariah Carey Has Found Her New Favorite Christmas Outfit...",
-      "score": 2,
-      "published": "2026-12-23T15:48:33+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1350,20 +1546,6 @@
       "angle": "Fashion Intelligence: What It Takes to Win Activewear Buyers...",
       "score": 1,
       "published": "2026-12-23T14:39:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "6cf1cc79ddaf",
-      "title": "Handwritten Menus, Bouncers, and “Gen Z Brown”: 5 Restaurant Trends You’ll See Everywhere in 2027",
-      "link": "https://www.vogue.com/article/restaurant-dining-food-trends-2027",
-      "summary": "After a year of British pubs, steakhouses, and impossible-to-book tables, here’s where the restaurant winds are blowing in the year ahead—from the return of the clubstaurant to the end of overflowing butter sculptures.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-23T14:20:29+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1633,20 +1815,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "061d5a5d613e",
-      "title": "Plain Heels Are Fine, But in Europe, Everyone Knows This Shoe Trend Will Elevate a Little Black Dress",
-      "link": "https://www.whowhatwear.com/fashion/trends/animal-print-shoes-little-black-dress",
-      "summary": "It's the roaring twenties all over again. (Get it?)",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-23T09:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "ad22630f3222",
       "title": "70 Unique Christmas Gifts For Men in 2026",
       "link": "https://www.fashionbeans.com/article/christmas-gifts-for-men/",
@@ -1658,20 +1826,6 @@
       "angle": "Fashion Intelligence: 70 Unique Christmas Gifts For Men in 2026...",
       "score": 1,
       "published": "2026-12-23T09:30:22+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "70c9728ba17c",
-      "title": "The Kendall Jenner Capsule Collection: Winter Boots Edition",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-favorite-boots",
-      "summary": "Copy her closet.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 1,
-      "published": "2026-12-23T09:30:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1829,20 +1983,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "8acb1c84c8c7",
-      "title": "18 Types of Jackets for Men In 2026",
-      "link": "https://www.fashionbeans.com/article/types-of-jackets-for-men/",
-      "summary": "What’s the first piece of clothing you notice on someone? Their shoes? Nah, too far down. Their shirt? Often not visible at first glance. The pants? Likely obscured by a piece of outerwear. No matter which way you spin it, your jacket is getting spotted first. The types of jackets for men span the seasons &#8230; Conti",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: 18 Types of Jackets for Men In 2026...",
-      "score": 2,
-      "published": "2026-12-23T01:30:45+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "cc2d8cac2fa2",
       "title": "Pack Light, Look Chic: The Fashion Traveler’s Guide",
       "link": "https://www.fashiongonerogue.com/story/fashion-travelers-guide/",
@@ -1969,20 +2109,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "dba232395e99",
-      "title": "35 Best Small Gifts for Men That Make a Big Impact in 2026",
-      "link": "https://www.fashionbeans.com/article/best-small-gifts-for-men/",
-      "summary": "FYI After our latest round of research, we’ve made a few updates to our product recommendations. Several of the original picks have been replaced with newer models or more relevant alternatives. Additionally, we’ve included best for attributes to help you find the perfect small gift faster. Despite these changes, the A",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 35 Best Small Gifts for Men That Make a Big Impact in 2026...",
-      "score": 1,
-      "published": "2026-12-22T17:22:53+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "22e6e6d5e3a4",
       "title": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
       "link": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
@@ -2106,34 +2232,6 @@
       "angle": "Fashion Intelligence: An Esthetician and Longevity Expert on the Treatment That Can 'Really ...",
       "score": 1,
       "published": "2026-12-22T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ae17f1f86b5e",
-      "title": "30 Best Gifts for History Lovers in 2026",
-      "link": "https://www.fashionbeans.com/article/best-gifts-for-history-buffs/",
-      "summary": "FYI In our latest update, we&#8217;ve introduced the Vinyl Record Collector&#8217;s Logbook as an excellent choice for history buffs with a passion for music. Its ability to combine music history with personal collection tracking makes it a unique gift option. Additionally, we&#8217;ve streamlined the product descripti",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: 30 Best Gifts for History Lovers in 2026...",
-      "score": 1,
-      "published": "2026-12-22T11:05:14+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ecebc63e9954",
-      "title": "50 Best Gifts for Dads to Rock His World with Thoughtfulness",
-      "link": "https://www.fashionbeans.com/article/best-gifts-for-dads/",
-      "summary": "Finding the best gifts for dads can be a daunting task, especially when he insists he already has everything he needs. But worry not. Our comprehensive guide is here to help you navigate through a wide range of gift ideas that are sure to impress any dad. Whether he’s the tech-savvy gadgeteer, the style-conscious gentl",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: 50 Best Gifts for Dads to Rock His World with Thoughtfulness...",
-      "score": 1,
-      "published": "2026-12-22T10:27:41+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2769,52 +2867,52 @@
   ],
   "trends": [
     {
-      "term": "nagaland state lottery result",
-      "summary": "",
-      "aza_category": "Occasion Dressing"
-    },
-    {
-      "term": "ಭವಿಷ್ಯ",
+      "term": "దాదా",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "പാകിസ്ഥാന്",
+      "term": "എ.കെ. ആന്റണി",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "मिशेल मार्श",
+      "term": "महाराष्ट्र लोकसेवा आयोग",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ipl vs psl big offers",
+      "term": "भारत",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "క్రీడ",
+      "term": "bbc.com/hindi",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "बॉक्सिंग डे टेस्ट",
+      "term": "weihnachten",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ಚಿನ್ನದ ಬೆಲೆ",
+      "term": "ವಿರಾಟ್ ಕೊಹ್ಲಿ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "banks cyber attack",
+      "term": "bilawal bhutto zardari",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "அஜித் குமார்",
+      "term": "ఇండియన్ ప్రీమియర్ లీగ్",
+      "summary": "",
+      "aza_category": "Fashion & Style"
+    },
+    {
+      "term": "रेल",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
