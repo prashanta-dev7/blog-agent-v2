@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-26T08:05:34.192280+00:00",
+  "generated_at": "2026-12-26T11:27:13.585295+00:00",
   "owned_count": 0,
   "competitor_count": 14,
-  "industry_count": 184,
+  "industry_count": 189,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "7fe3516b4cc5",
+      "title": "Atelier Versace Fall 1995 Couture",
+      "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Atelier Versace Fall 1995 Couture...",
+      "score": 1,
+      "published": "2026-12-26T11:21:41+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "3d263b43a147",
       "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
@@ -19,21 +33,175 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Romeo Gigli Spring 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2026-12-26T08:05:19+00:00",
+      "published": "2026-12-26T11:21:41+00:00",
       "discovered_via": "feed"
     },
     {
-      "id": "dd9c471df59e",
-      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
-      "link": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
-      "summary": "",
+      "id": "a865999b21db",
+      "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+      "link": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
+      "summary": "How to be the brightest star in the room this NYE? Wear something that glitters.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspi...",
+      "score": 3,
+      "published": "2026-12-26T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "862e67afd09c",
+      "title": "30+ Best After Christmas Sales of 2026 to Shop Right Now",
+      "link": "https://www.vogue.com/article/after-christmas-sales-2026",
+      "summary": "Looking for the best after Christmas sales? With discounts up to 70% off, we curated the best fashion sales—from Net-a-Porter to Nordstrom, Shopbop, and more.",
       "source": "Vogue US",
       "tier": "industry",
       "is_competitor": false,
       "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Romeo Gigli Spring 1996 Ready-to-Wear...",
+      "angle": "Fashion Intelligence: 30+ Best After Christmas Sales of 2026 to Shop Right Now...",
       "score": 1,
-      "published": "2026-12-26T08:05:19+00:00",
+      "published": "2026-12-26T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "7e9846032e47",
+      "title": "The Unexpected Micro-Trend That Will Revamp Your Shoe Collection",
+      "link": "https://www.whowhatwear.com/fashion/shoes/cone-shoe-trend",
+      "summary": "They're runway-approved, too.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 3,
+      "published": "2026-12-26T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "8b3b8204bb66",
+      "title": "White Jeans Are Objectively the Chicest Winter Denim Trend—These Are the 2027 Shoe Trends to Pair Them With",
+      "link": "https://www.whowhatwear.com/fashion/trends/best-2027-shoe-trends-to-wear-with-white-jeans",
+      "summary": "Practical shoes only.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-26T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1f26d1c136f7",
+      "title": "Sarah Pidgeon Just Wore the Spring 2027 Ralph Lauren Top We Haven't Stopped Thinking About",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/ralph-lauren-spring-2027-gold-top-sarah-pidgeon",
+      "summary": "She styled it in the chicest possible way.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-26T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1479565269f1",
+      "title": "BJP launches Jan Ashirwad Yatra in Uttar Pradesh to seek public support for 2027 elections",
+      "link": "https://www.indiatoday.in/india/video/bjp-launches-jan-ashirwad-yatra-in-uttar-pradesh-ahead-of-2027-elections-ytvd-3069083-2026-12-26?utm_source=rss",
+      "summary": "BJP launches Jan Ashirwad Yatra in Uttar Pradesh to seek public support for 2027 elections",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 1,
+      "published": "2026-12-26T10:52:59+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1532f625e245",
+      "title": "27 Heavenly Old Images of Stage and Screen Icon Judi Dench",
+      "link": "https://www.vogue.com/slideshow/judi-dench-heavenly-old-images",
+      "summary": "Her pixie crop has been almost as permanent a fixture as her trademark twinkle.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 27 Heavenly Old Images of Stage and Screen Icon Judi Dench...",
+      "score": 0,
+      "published": "2026-12-26T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "34be5c58e702",
+      "title": "BTW, Gen Z Are Wearing Skinny Jeans Again—With These Specific Jackets and Shoes",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/black-skinny-jeans-outfit-iris-law-2026",
+      "summary": "I can confirm.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-26T10:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "02ba52b06a3b",
+      "title": "Crewnecks, Count Your Days—This Even More Elegant Sweater Trend Is About to Take Over",
+      "link": "https://www.whowhatwear.com/fashion/trends/belted-cardigan-trend",
+      "summary": "A nostalgic knitwear staple gets a sophisticated makeover.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 2,
+      "published": "2026-12-26T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "df188f50cff6",
+      "title": "This Is Everything From the COS End-of-Year Sale It Girls Will Be Wearing in 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/best-of-cos-sale-december-2026",
+      "summary": "Save up to 50%.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-26T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b85ea8285564",
+      "title": "Busy Ring Stacks Are the Hectic, Eclectic Jewelry Trend to Try This Winter",
+      "link": "https://www.whowhatwear.com/fashion/jewelry/ring-stack-jewelry-trend-2027",
+      "summary": "My inner maximalist is positively beside herself.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-26T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f2a80cc4ab6d",
+      "title": "I'm 23, My Sister Is 33—14 Shopbop Sale Finds We're Both Into for 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/best-of-shopbop-sale-december-2026",
+      "summary": "I'm a fashion editor. She's an educator.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm 23, My Sister Is 33—14 Shopbop Sale Finds We're Both Into for 2027...",
+      "score": 1,
+      "published": "2026-12-26T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -317,6 +485,34 @@
       "discovered_via": "feed"
     },
     {
+      "id": "19695ec41085",
+      "title": "16 Best Cologne for Young Men: Tried and Tested For 2026",
+      "link": "https://www.fashionbeans.com/article/best-cologne-for-young-men/",
+      "summary": "There comes a time in every man’s life when smelling nice is just as important as looking nice. Yes, you take showers. Yes, you practice good general hygiene. But beyond that, are you really taking the time to put your best olfactory foot forward? If not, you’ll definitely want to spend some time researching the &#8230",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: 16 Best Cologne for Young Men: Tried and Tested For 2026...",
+      "score": 1,
+      "published": "2026-12-25T10:27:20+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "01586ca15ef7",
+      "title": "The 6 Biggest Menswear Trends For Autumn/Winter",
+      "link": "https://www.fashionbeans.com/article/autumn-winter-fashion-trends-men/",
+      "summary": "This was the season in which menswear completely unfurled its freak flag. In AW19, all that rule-breaking and ostentatiousness that’s been bubbling under for the past half-decade erupted in a carnival of colours, prints and sumptuous fabrics. But menswear’s more-is-more moment makes it surprisingly tough to identify tr",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 4,
+      "published": "2026-12-25T10:13:30+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "dba931420646",
       "title": "17 Best Luxury Wallets For Men: Top Designer Picks in 2026",
       "link": "https://www.fashionbeans.com/article/best-luxury-wallets-for-men/",
@@ -356,6 +552,20 @@
       "angle": "Fashion Intelligence: The Dad Look: How To Dress Like A DILF...",
       "score": 3,
       "published": "2026-12-25T09:15:30+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "987969ed2c51",
+      "title": "How To Wear Brown: Men’s Style And Outfits Guide 2026",
+      "link": "https://www.fashionbeans.com/article/how-to-wear-brown/",
+      "summary": "When it comes to clothing, brown’s name is mud. Brown shoes, fine. A belt, sure. But pretty much anything else in the colour has traditionally been shunned as unwelcome and unflattering. Brown is ugly, they say. It conjures up images of everything regrettable about 1970s style. That hasn’t stopped the world’s best desi",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: How To Wear Brown: Men’s Style And Outfits Guide 2026...",
+      "score": 4,
+      "published": "2026-12-25T09:00:59+00:00",
       "discovered_via": "feed"
     },
     {
@@ -538,6 +748,20 @@
       "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
       "score": 3,
       "published": "2026-12-25T06:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1d6e7e871763",
+      "title": "The Menswear Reset: 2026’s Most Wearable Style Trends Right Now",
+      "link": "https://www.fashionbeans.com/article/menswear-reset-2026-style-trends/",
+      "summary": "Forget chasing the algorithm. The best-dressed men of 2026 are building wardrobes with intention and these are the eight trends worth investing in right now. Something shifted on the menswear calendar last season, and it wasn’t loud or theatrical. The industry didn’t announce it, but the change was undeniable once you ",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 6,
+      "published": "2026-12-25T05:26:23+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1059,34 +1283,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "177ea289ad8f",
-      "title": "15+ Best Matching Sweatsuits for Women to Shop Now",
-      "link": "https://www.vogue.com/article/matching-sweatsuits-athleisure",
-      "summary": "Consider the best sweatsuits for women as a comfy-chic option to wear at home or out. Shop Vogue-approved matching sweatsuits, from Nike to Skims and Varley.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 15+ Best Matching Sweatsuits for Women to Shop Now...",
-      "score": 1,
-      "published": "2026-12-24T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c84275f81013",
-      "title": "Shop Our Favorite Celebrity Looks of the Week",
-      "link": "https://www.vogue.com/article/best-celebrity-outfits",
-      "summary": "Shop the best celebrity street style looks of the week, perfect for the season ahead—just a few simple clicks away.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-24T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "3de73d5d466c",
       "title": "Football Casuals: How To Wear Terrace Fashion",
       "link": "https://www.fashionbeans.com/article/terrace-fashion-guide/",
@@ -1098,20 +1294,6 @@
       "angle": "Fashion Intelligence: Football Casuals: How To Wear Terrace Fashion...",
       "score": 3,
       "published": "2026-12-24T10:32:39+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a4644794270f",
-      "title": "The Major Astrological Events Coming in 2027—and What They Mean for Your Star Sign",
-      "link": "https://www.vogue.com/article/major-astrological-events-of-2027-every-star-sign",
-      "summary": "Five eclipses, three Mercury retrogrades, and Jupiter’s move into Virgo promise a gentler, more grounded 2027. Read your horoscope here.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: The Major Astrological Events Coming in 2027—and What They Mean for Yo...",
-      "score": 0,
-      "published": "2026-12-24T10:17:38+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1406,90 +1588,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
       "published": "2026-12-24T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "8c5c09344563",
-      "title": "’90s Kate Moss is My Airport Styling Muse—3 Chic Trends to Wear on Your Next Flight",
-      "link": "https://www.whowhatwear.com/fashion/airport-style/90s-kate-moss-airport-outfits",
-      "summary": "Supermodel-approved 'fits.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-24T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cfa68b2c57d6",
-      "title": "Bare Minimum or Princess Treatment? 2026 Proved That Couples Who Dress Together Stay Together",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/2026-best-dressed-couples",
-      "summary": "Cute!",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Bare Minimum or Princess Treatment? 2026 Proved That Couples Who Dress...",
-      "score": 1,
-      "published": "2026-12-24T05:45:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f3e18990ed2d",
-      "title": "It's Already 2027 at Zara—5 New-Season Trends That Look Exceptionally Expensive",
-      "link": "https://www.whowhatwear.com/fashion/shopping/zara-fashion-trends-2027",
-      "summary": "One step ahead.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-24T04:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "b29e0b9784b8",
-      "title": "The Easiest Way to Channel a French It Girl? This Editor-Loved Makeup Brand",
-      "link": "https://www.whowhatwear.com/beauty/makeup/best-violette-fr-beauty-products",
-      "summary": "Parisian girls do beauty best.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: The Easiest Way to Channel a French It Girl? This Editor-Loved Makeup ...",
-      "score": 2,
-      "published": "2026-12-24T00:27:26+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9759d4ba618b",
-      "title": "The $145 Loafers I'm Buying to Mimic Sarah Pidgeon's Viral Designer Flats",
-      "link": "https://www.whowhatwear.com/fashion/shoes/khaite-colt-loafers-alternative",
-      "summary": "I lied—I already bought them.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: The $145 Loafers I'm Buying to Mimic Sarah Pidgeon's Viral Designer Fl...",
-      "score": 1,
-      "published": "2026-12-23T23:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a55e12e4c6ab",
-      "title": "Polished, Luxe, and Elegant—the Fresh Trend It Girls Will Wear in 2027",
-      "link": "https://www.whowhatwear.com/fashion/trends/taffeta-trend",
-      "summary": "And the specific brand everyone is ordering from.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 3,
-      "published": "2026-12-23T21:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1826,34 +1924,6 @@
       "angle": "Fashion Intelligence: 7 Shoes like Vans – Similar Alternatives Any Day in 2026...",
       "score": 1,
       "published": "2026-12-23T12:17:03+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3fb995fa0db5",
-      "title": "Dress Code: Workshop",
-      "link": "https://www.fashionbeans.com/article/workshop/",
-      "summary": "",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Dress Code: Workshop...",
-      "score": 1,
-      "published": "2026-12-23T10:55:22+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9a1c5cb46b9a",
-      "title": "How To Dress With Sprezzatura",
-      "link": "https://www.fashionbeans.com/article/how-to-dress-with-sprezzatura/",
-      "summary": "What on earth is that man doing with his tie? Has he dressed in a huge hurry? What’s with the collar sticking out? Hold fire with your assumption that the subject of your disdain just doesn’t know how to dress well. Those points you critique may, in fact, be expressions of ‘sprezzatura’, the art of dressing &#8230; Con",
-      "source": "FashionBeans",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: How To Dress With Sprezzatura...",
-      "score": 1,
-      "published": "2026-12-23T10:29:55+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2585,6 +2655,34 @@
       "discovered_via": "feed"
     },
     {
+      "id": "90eb962e9b7f",
+      "title": "A Regal Red Saree with Gold Checks for Kavya Kalyanram's Wedding",
+      "link": "https://southindiafashion.com/2026/12/a-regal-red-saree-with-gold-checks-for-kavya-kalyanrams-wedding.html",
+      "summary": "For her wedding celebrations, actress Kavya Kalyanram picked a red saree covered in gold checks, with small gold motifs inside each square. She paired it with a contrast yellow blouse, and the red and yellow pairing kept the look traditional and festive. Gold jhumkas, stacked gold bangles and a small bindi completed he",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Bridal & Wedding",
+      "angle": "Bridal Edit: A Regal Red Saree with Gold Checks for Kavya Kalyanram's Wedding — A Complete Style Guide",
+      "score": 4,
+      "published": "2026-12-26T11:01:25+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "48d1ce123e51",
+      "title": "Rashmika Mandanna Shines in a Rust-Red Printed Kurta at the Mysaa Press Meet",
+      "link": "https://southindiafashion.com/2026/12/rashmika-mandanna-shines-in-a-rust-red-printed-kurta-at-the-mysaa-press-meet.html",
+      "summary": "For the Mysaa press meet, Rashmika Mandanna chose a rust-red printed kurta with a matching printed dupatta draped over her shoulders like a cape. The V-neck yoke carries dense embroidery in contrasting threads. Small silver dangling trims line the yoke and the edges of the dupatta, which gives the earthy print a festiv",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: Rashmika Mandanna Shines in a Rust-Red Printed Kurta at the Mysaa Pres...",
+      "score": 3,
+      "published": "2026-12-26T08:01:25+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "018ea366c343",
       "title": "Lavanya Tripathi Picks a Charming Magenta Silk Saree with a Silver Woven Border",
       "link": "https://southindiafashion.com/2026/12/lavanya-tripathi-picks-a-charming-magenta-silk-saree-with-a-silver-woven-border.html",
@@ -2697,34 +2795,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "d3a2a993d65d",
-      "title": "Rakul Preet Singh Picks a Gorgeous Red Saree and Gold Floral Embroidered Blouse",
-      "link": "https://southindiafashion.com/2026/12/rakul-preet-singh-picks-a-gorgeous-red-saree-and-gold-floral-embroidered-blouse.html",
-      "summary": "A bright red saree with a gold embroidered border made a lovely festive pick for Rakul Preet Singh. The gold border runs along the pleats and the pallu, giving the plain red drape a rich finish. Most of the work sits on the blouse. It has short sleeves and a V-neckline and is covered in […]",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Rakul Preet Singh Picks a Gorgeous Red Saree and Gold Floral Embroider...",
-      "score": 2,
-      "published": "2026-12-22T19:01:18+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "17fc15bff49f",
-      "title": "Rukmini Vasanth Stuns in a Maroon Saree with a Teal and Gold Embroidered Border",
-      "link": "https://southindiafashion.com/2026/12/rukmini-vasanth-stuns-in-a-maroon-saree-with-a-teal-and-gold-embroidered-border.html",
-      "summary": "Rukmini Vasanth chose a deep maroon saree with a richly worked teal and gold border, a royal pick for a festive evening or a family function. The saree and blouse The maroon drape is dotted with tiny white embellishments, and the ornate teal and gold embroidery along the border and pallu draws the eye. She […]",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Art & Craft",
-      "angle": "Fashion Intelligence: Rukmini Vasanth Stuns in a Maroon Saree with a Teal and Gold Embroider...",
-      "score": 3,
-      "published": "2026-12-21T12:01:39+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "4aa9d58cec2c",
       "title": "60-Second Glamour: Why Pre-Pleated & Ready-to-Wear Sarees Are Taking Over Wedding Season",
       "link": "https://blog.kalkifashion.com/ready-to-wear-sarees-for-wedding-60-second-festive-glamour/",
@@ -2783,52 +2853,52 @@
   ],
   "trends": [
     {
-      "term": "jamie smith",
+      "term": "tom rogers",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "మాల్దీవులు",
+      "term": "mahli beardman",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "വീട്",
+      "term": "el niño–southern oscillation",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "shaheen afridi",
+      "term": "finn allen",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "கைதி",
+      "term": "cuba",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sa बनाम eng",
+      "term": "sydney sixers vs brisbane heat standings",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "মিমি চক্রবর্তী",
+      "term": "माइकल क्लार्क",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "బిగ్ బాస్",
+      "term": "மணப்பாறை",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "umar khalid",
+      "term": "जुगाड़",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sa vs eng",
+      "term": "property",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
