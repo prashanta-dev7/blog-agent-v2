@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-31T08:55:14.576276+00:00",
+  "generated_at": "2026-12-31T12:53:27.123803+00:00",
   "owned_count": 0,
   "competitor_count": 12,
-  "industry_count": 183,
+  "industry_count": 182,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "5bcfcd5636ed",
+      "title": "Balenciaga Fall 1999 Ready-to-Wear",
+      "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Balenciaga Fall 1999 Ready-to-Wear...",
+      "score": 1,
+      "published": "2026-12-31T12:51:12+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "d50f74cd4c6b",
       "title": "Ralph Lauren Fall 1999 Ready-to-Wear",
@@ -19,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Ralph Lauren Fall 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2026-12-31T08:50:21+00:00",
+      "published": "2026-12-31T12:51:12+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +47,175 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Ralph Lauren Fall 1995 Ready-to-Wear...",
       "score": 1,
-      "published": "2026-12-31T08:50:21+00:00",
+      "published": "2026-12-31T12:51:12+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "e97559e1b3ed",
+      "title": "I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m Obsessed With This Polish Duo",
+      "link": "https://www.whowhatwear.com/beauty/nails/nail-facial-manicure",
+      "summary": "It's all I'm wearing in 2027.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m...",
+      "score": 1,
+      "published": "2026-12-31T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "580856c01339",
+      "title": "CJP launches Operation Annadata to feed drought-hit Maharashtra farmers",
+      "link": "https://www.indiatoday.in/india/story/cjp-launches-operation-annadata-to-support-drought-hit-farmers-in-maharashtra-cockroach-janta-party-abhijeet-dipke-3072603-2026-12-31?utm_source=rss",
+      "summary": "CJP launches Operation Annadata to feed drought-hit Maharashtra farmers",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 1,
+      "published": "2026-12-31T11:13:11+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "06f91e9b0ae7",
+      "title": "In Defense of Dressing Up For New Year’s (Even If You Hate It)",
+      "link": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
+      "summary": "“It feels almost ceremonial, auspicious,” writes Laura Antonia Jordan of getting all dressed up on New Year’s Eve with nowhere to go. “Both the year ahead, and we ourselves, deserve more respect than a ratty old knit and chewed-cuff sweatpants, however comfortable they might be.”",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: In Defense of Dressing Up For New Year’s (Even If You Hate It)...",
+      "score": 1,
+      "published": "2026-12-31T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "aff1155b3c73",
+      "title": "2027 Was Hunter Schafer’s Best Red Carpet Year Yet",
+      "link": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year",
+      "summary": "The star’s 'Blade Runner' press tour delivered one of the best celebrity wardrobes of the year.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-31T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f6b473fa45c8",
+      "title": "What the Vogue Beauty Board Bought and Loved This Year",
+      "link": "https://www.vogue.com/article/vogue-beauty-board-favorite-purchase-2026",
+      "summary": "What were the Vogue Beauty Board’s top beauty purchases of the year? From a red light panel and depuffing roller to a peptide serum, these were our favorite beauty buys of 2026.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: What the Vogue Beauty Board Bought and Loved This Year...",
+      "score": 1,
+      "published": "2026-12-31T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5904edcb199f",
+      "title": "30+ Best Pajama Brands for Slumbering in Style",
+      "link": "https://www.vogue.com/article/best-sleepwear-brands",
+      "summary": "Shop Vogue’s edit of the best pajama brands, including popular styles from Lunya, Eberjey, Cuyana, Lake, J. Crew, Olivia Von Halle, and more.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: 30+ Best Pajama Brands for Slumbering in Style...",
+      "score": 2,
+      "published": "2026-12-31T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "db1e8c1e31cb",
+      "title": "Red Jeans Are Everywhere—These Are the Shoe Trends They Look Chicest With",
+      "link": "https://www.whowhatwear.com/fashion/denim/shoes-to-wear-with-red-jeans-winter-2026",
+      "summary": "Give your black trousers and black loafers a break.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-31T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5e762680c0be",
+      "title": "ABFRL Gets Rs 6.16 Crore GST Notice, Third Demand in Just Two Weeks",
+      "link": "https://in.apparelresources.com/business-news/retail/abfrl-gets-rs-6-16-crore-gst-notice-third-demand-in-just-two-weeks/",
+      "summary": "Aditya Birla Fashion and Retail Limited (ABFRL) has been issued a GST demand order of Rs 8.07 crore (US $0.86 million) by the Office of the Sales Taxes Officer, Delhi, dated December 30, 2026. Of this, Rs 6.16 crore (US $0.66 million) relates to the business that was demerged into Aditya Birla Lifestyle Brands Limited ",
+      "source": "Apparel Resources India",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: ABFRL Gets Rs 6.16 Crore GST Notice, Third Demand in Just Two Weeks...",
+      "score": 3,
+      "published": "2026-12-31T10:38:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "31cfa0e7303a",
+      "title": "Dress Code: Twilight",
+      "link": "https://www.fashionbeans.com/article/twilight/",
+      "summary": "",
+      "source": "FashionBeans",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Dress Code: Twilight...",
+      "score": 1,
+      "published": "2026-12-31T10:18:13+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "1be85414c0ec",
+      "title": "Paris Today, Worldwide Tomorrow: 5 Winter Trends I've Spotted on Elegant French Women",
+      "link": "https://www.whowhatwear.com/fashion/trends/elegant-winter-outfits-paris",
+      "summary": "These will be everywhere.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-31T09:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "87f6b347e695",
+      "title": "Spotted in Paris: The 9 Items That Make Up the 2027 French-Girl Capsule",
+      "link": "https://www.whowhatwear.com/fashion/trends/french-capsule-wardrobe-2027",
+      "summary": "The secret to Parisian style? Less is more.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 1,
+      "published": "2026-12-31T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "778e4c00fb27",
+      "title": "It's Finally 2027, and All I Want to Wear Are These 6 Elegant 'Fits From J.Crew",
+      "link": "https://www.whowhatwear.com/fashion/shopping/jcrew-outfits-2027",
+      "summary": "Compliment worthy looks ahead.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: It's Finally 2027, and All I Want to Wear Are These 6 Elegant 'Fits Fr...",
+      "score": 1,
+      "published": "2026-12-31T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -135,20 +317,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "9ac394eadbb1",
-      "title": "I'm a Beauty Director With High Standards—These 6 Products Earned \"Empty\" Status This Month",
-      "link": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-december-2026",
-      "summary": "So good, I emptied every drop.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I'm a Beauty Director With High Standards—These 6 Products Earned \"Emp...",
-      "score": 1,
-      "published": "2026-12-31T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "a083e1c299ed",
       "title": "Skip the January Slump—9 Stylish and Easy Outfits",
       "link": "https://www.whowhatwear.com/fashion/outfit-ideas/january-2027-outfit-ideas",
@@ -158,6 +326,20 @@
       "is_competitor": false,
       "aza_category": "Celebrity Style",
       "angle": "Fashion Intelligence: Skip the January Slump—9 Stylish and Easy Outfits...",
+      "score": 1,
+      "published": "2026-12-31T06:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9ac394eadbb1",
+      "title": "I'm a Beauty Director With High Standards—These 6 Products Earned \"Empty\" Status This Month",
+      "link": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-december-2026",
+      "summary": "So good, I emptied every drop.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: I'm a Beauty Director With High Standards—These 6 Products Earned \"Emp...",
       "score": 1,
       "published": "2026-12-31T06:00:00+00:00",
       "discovered_via": "feed"
@@ -653,20 +835,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "db5ee4408746",
-      "title": "In 2027, Wearing These 7 Things With Jeans Will Separate Fashion People From Everyone Else",
-      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/what-to-wear-with-jeans-2027",
-      "summary": "The styling updates that will make your favorite denim feel brand-new.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-30T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "940b1834e5de",
       "title": "Sequin Cummerbunds! Dalmation Print! Flower Brooches! 6 Micro Trends Quietly Serving in 2027",
       "link": "https://www.whowhatwear.com/fashion/trends/micro-trends-2027",
@@ -677,6 +845,20 @@
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 1,
+      "published": "2026-12-30T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "db5ee4408746",
+      "title": "In 2027, Wearing These 7 Things With Jeans Will Separate Fashion People From Everyone Else",
+      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/what-to-wear-with-jeans-2027",
+      "summary": "The styling updates that will make your favorite denim feel brand-new.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
       "published": "2026-12-30T09:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -807,20 +989,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "3ca5ed49867e",
-      "title": "I'm Prioritising Wellness in 2027—This Is the Chic London Spot I'll Be Frequenting",
-      "link": "https://www.whowhatwear.com/wellness/the-newman-london-wellness-review",
-      "summary": "A beauty-editor favourite.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: I'm Prioritising Wellness in 2027—This Is the Chic London Spot I'll Be...",
-      "score": 1,
-      "published": "2026-12-30T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "d8535db32daf",
       "title": "Great Style Is Subjective, But These Easy Outfits Will Always Be Considered Cool",
       "link": "https://www.whowhatwear.com/fashion/outfit-ideas/cool-outfits-2027",
@@ -831,6 +999,20 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Great Style Is Subjective, But These Easy Outfits Will Always Be Consi...",
       "score": 2,
+      "published": "2026-12-30T06:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3ca5ed49867e",
+      "title": "I'm Prioritising Wellness in 2027—This Is the Chic London Spot I'll Be Frequenting",
+      "link": "https://www.whowhatwear.com/wellness/the-newman-london-wellness-review",
+      "summary": "A beauty-editor favourite.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: I'm Prioritising Wellness in 2027—This Is the Chic London Spot I'll Be...",
+      "score": 1,
       "published": "2026-12-30T06:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1101,20 +1283,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ac1b9772f86c",
-      "title": "Amara Partners Invests in The Souled Store as Brand Targets ₹700 Crore Revenue in FY26",
-      "link": "https://in.apparelresources.com/business-news/retail/amara-partners-invests-in-the-souled-store-as-brand-targets-%e2%82%b9700-crore-revenue-in-fy26/",
-      "summary": "Private equity firm Amara Partners has invested in homegrown direct-to-consumer (D2C) brand The Souled Store, marking a new addition to the company&#8217;s investor base as it looks to strengthen its presence in India&#8217;s casual wear and lifestyle market. The investment amount and other financial details have not b",
-      "source": "Apparel Resources India",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Amara Partners Invests in The Souled Store as Brand Targets ₹700 Crore...",
-      "score": 3,
-      "published": "2026-12-29T11:26:01+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "29cc0ebc23bc",
       "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
       "link": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
@@ -1125,20 +1293,6 @@
       "aza_category": "Bridal & Wedding",
       "angle": "Bridal Edit: 5 Wedding Dress Trends We Spotted on Vogue Brides in 2026 — A Complete Style Guide",
       "score": 4,
-      "published": "2026-12-29T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "0b9d40f19c8b",
-      "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
-      "link": "https://www.vogue.com/article/best-lingerie-brands",
-      "summary": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Vogue’s Guide to the Lingerie Brands to Know in 2026...",
-      "score": 2,
       "published": "2026-12-29T11:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -1171,6 +1325,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "0b9d40f19c8b",
+      "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
+      "link": "https://www.vogue.com/article/best-lingerie-brands",
+      "summary": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: Vogue’s Guide to the Lingerie Brands to Know in 2026...",
+      "score": 2,
+      "published": "2026-12-29T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "76c87440eebf",
       "title": "And Now: The 2027 Way It Girls Will Be Wearing Uggs",
       "link": "https://www.whowhatwear.com/fashion/shoes/how-to-wear-uggs-in-2027",
@@ -1196,188 +1364,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 2,
       "published": "2026-12-29T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "0555f8f1362b",
-      "title": "Ode to a Soft Belly",
-      "link": "https://www.vogue.com/article/ode-to-a-soft-belly",
-      "summary": "“Virtually every person I speak with expresses a version of this: Soft stomachs are sexy, arousing, aesthetically pleasing, divine, erotic, not just tolerable but deeply lovable, worthy of admiration and worship. I love soft bellies and find them hot, each of my (objectively hot as hell) friends tells me, one by one..e",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Ode to a Soft Belly...",
-      "score": 0,
-      "published": "2026-12-29T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "5fd248f3510a",
-      "title": "9 Fashion, Beauty, and Home Buys That Saved Me Money in the Long Run",
-      "link": "https://www.whowhatwear.com/fashion/shopping/cost-effective-purchases-fashion-beauty-home",
-      "summary": "It's called investing.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 9 Fashion, Beauty, and Home Buys That Saved Me Money in the Long Run...",
-      "score": 2,
-      "published": "2026-12-29T10:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "de2e35c360fa",
-      "title": "Attention, Inde Navarrette: 8 Dress Ideas for Your First Oscars Red Carpet",
-      "link": "https://www.whowhatwear.com/fashion/red-carpet/inde-navarrette-oscars-dress-predictions",
-      "summary": "Schiaparelli or Blumarine?",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 1,
-      "published": "2026-12-29T09:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "74b8e459a872",
-      "title": "3 Lingerie Trends Zara Is Backing for 2027",
-      "link": "https://www.whowhatwear.com/fashion/shopping/zara-lingerie-trends-2027",
-      "summary": "From lace details to matching sets.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "ce74e6ec0ef2",
-      "title": "These 9 Items Will Make You Look Like a Fashion Person in 2027",
-      "link": "https://www.whowhatwear.com/fashion/shopping/fashion-person-wardrobe-items-2027",
-      "summary": "A little fringe, a lot of jacquard, and the jeans I swore I'd never wear again.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: These 9 Items Will Make You Look Like a Fashion Person in 2027...",
-      "score": 2,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "3733137919e4",
-      "title": "Black Trousers Will Always Be Elite—6 Shoe Trends That Make The Classic Pants Feel Way Cooler",
-      "link": "https://www.whowhatwear.com/fashion/trends/shoe-trends-to-wear-with-black-trousers",
-      "summary": "They're celebrity approved.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f57c677f6c9d",
-      "title": "Better Than Jeans and a Crewneck: The Easy Outfit Formula You'll Regret Not Trying in 2027",
-      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/boatneck-tee-pencil-skirt-outfits",
-      "summary": "A very versatile pairing.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Better Than Jeans and a Crewneck: The Easy Outfit Formula You'll Regre...",
-      "score": 1,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7b204fa59b23",
-      "title": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
-      "link": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
-      "summary": "A little fashion clairvoyance, courtesy of a handbag-obsessed editor.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: 10 Bags I'd Genuinely Recommend Taking Into 2027 With You...",
-      "score": 1,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9a08e3739d02",
-      "title": "I've Lived in New York for 15 Years, and the Chicest People Continue to Wear These 6 Winter Outfits",
-      "link": "https://www.whowhatwear.com/fashion/street-style/new-york-winter-fashion",
-      "summary": "The secret to mastering cold-weather style lies in these tried-and-true formulas.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I've Lived in New York for 15 Years, and the Chicest People Continue t...",
-      "score": 3,
-      "published": "2026-12-29T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "bfce72acaa1d",
-      "title": "Fashion’s New Favorite Color Is Coming for Your Interiors, Too",
-      "link": "https://www.vogue.com/article/purple-interior-design-trend",
-      "summary": "From high-gloss lilac ceilings to velvety aubergine walls, top interior designers share how to bring purple—the shade that conquered the fall 2026 runways—into your home.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: Fashion’s New Favorite Color Is Coming for Your Interiors, Too...",
-      "score": 3,
-      "published": "2026-12-29T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "52ee25ca2aa2",
-      "title": "16 New Year’s Superstitions From Around the World",
-      "link": "https://www.vogue.com/article/new-years-eve-traditions",
-      "summary": "From black-eyed peas to red underwear and more, read up on these international traditions for good fortune in the new year.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 16 New Year’s Superstitions From Around the World...",
-      "score": 1,
-      "published": "2026-12-29T07:17:50+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "412f63f8389e",
-      "title": "‘The Testament of Ann Lee’ Is the Ecstatic, Unhinged Amanda Seyfried Showcase You Might Have Missed",
-      "link": "https://www.vogue.com/article/you-really-should-have-watched-the-testament-of-ann-lee",
-      "summary": "If “You Can See Everything” had you bowing at the altar of Amanda Seyfried, wait until you watch her play an 18th-century religious leader in the criminally underwatched “The Testament of Ann Lee.”",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Fashion Intelligence: ‘The Testament of Ann Lee’ Is the Ecstatic, Unhinged Amanda Seyfried S...",
-      "score": 1,
-      "published": "2026-12-29T05:51:51+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "2f3ab7d2778f",
-      "title": "19 Vintage Pictures of a Jolly, Young Jude Law",
-      "link": "https://www.vogue.com/slideshow/vintage-pictures-of-jude-law",
-      "summary": "We at Vogue have sifted through the archives for the most charming old pictures of Jude Law, who celebrates his 54th birthday today.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 19 Vintage Pictures of a Jolly, Young Jude Law...",
-      "score": 0,
-      "published": "2026-12-29T05:05:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2571,6 +2557,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "4bb433c2112b",
+      "title": "Mamitha Baiju's Gorgeous Mustard Striped Saree with an Embroidered Green Blouse",
+      "link": "https://southindiafashion.com/2026/12/mamitha-baijus-gorgeous-mustard-striped-saree-with-an-embroidered-green-blouse.html",
+      "summary": "Mamitha Baiju picked a mustard-yellow saree with fine dark stripes, paired with a full-sleeved deep green blouse. It is a simple, traditional look that suits a day function or a festive get-together. The saree and blouse The narrow stripes run through the whole drape, from the pleats to the pallu. A darker band along t",
+      "source": "South India Fashion",
+      "tier": "competitor",
+      "is_competitor": true,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Mamitha Baiju's Gorgeous Mustard Striped Saree with an Embroidered Gre...",
+      "score": 3,
+      "published": "2026-12-31T09:01:21+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "b32d7477ea4a",
       "title": "Jacqueline Fernandez Marks Christmas in a Beautiful Floral-Bordered White Saree",
       "link": "https://southindiafashion.com/2026/12/jacqueline-fernandez-marks-christmas-in-a-beautiful-floral-bordered-white-saree.html",
@@ -2697,20 +2697,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "a3f6420ec939",
-      "title": "Niharika Konidela Sparkles in a Playing-Card Top at the Pocket Rockkets Trailer Launch",
-      "link": "https://southindiafashion.com/2026/12/niharika-konidela-sparkles-in-a-playing-card-top-at-the-pocket-rockkets-trailer-launch.html",
-      "summary": "For the Pocket Rockkets trailer launch, Niharika Konidela chose a white sleeveless top with black playing-card suit motifs and fine grid lines. She paired it with a long flared black skirt. The black and white pairing kept the look clean and graphic, and the skirt fell in an easy flare from waist to hem. Spades, […]",
-      "source": "South India Fashion",
-      "tier": "competitor",
-      "is_competitor": true,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 1,
-      "published": "2026-12-30T23:01:26+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "4aa9d58cec2c",
       "title": "60-Second Glamour: Why Pre-Pleated & Ready-to-Wear Sarees Are Taking Over Wedding Season",
       "link": "https://blog.kalkifashion.com/ready-to-wear-sarees-for-wedding-60-second-festive-glamour/",
@@ -2741,52 +2727,52 @@
   ],
   "trends": [
     {
-      "term": "ben stokes",
+      "term": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "craig overton",
+      "term": "al-ettifaq vs al-fayha",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "hindi news by dainik bhaskar",
+      "term": "नीतू सिंह",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "avalanche",
+      "term": "rajdhani",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "बॉर्डर-गावस्कर ट्रॉफी",
+      "term": "সর্বভারতীয় তৃণমূল কংগ্রেস",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "robert eggers werwulf",
+      "term": "విజయవాడ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "व्हिस्की",
+      "term": "ఇన్ఫోసిస్",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "పొదరిల్లు",
+      "term": "water supply",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "साप्ताहिक राशिफल",
+      "term": "गुंतवणूक",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "str vs sta",
+      "term": "কর্মকর্তা",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
