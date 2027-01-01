@@ -1,13 +1,27 @@
 {
-  "generated_at": "2027-01-01T09:14:06.481516+00:00",
+  "generated_at": "2027-01-01T13:25:17.794719+00:00",
   "owned_count": 0,
   "competitor_count": 12,
-  "industry_count": 185,
+  "industry_count": 186,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "6e1f2320afbf",
+      "title": "Chanel Spring 1999 Ready-to-Wear",
+      "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Chanel Spring 1999 Ready-to-Wear...",
+      "score": 1,
+      "published": "2027-01-01T13:22:26+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "5bcfcd5636ed",
       "title": "Balenciaga Fall 1999 Ready-to-Wear",
@@ -19,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Balenciaga Fall 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2027-01-01T09:10:27+00:00",
+      "published": "2027-01-01T13:22:26+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +47,133 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Ralph Lauren Fall 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2027-01-01T09:10:27+00:00",
+      "published": "2027-01-01T13:22:26+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "5cc1fedffb80",
+      "title": "Bank of Maharashtra salary accounts show zero balance causing panic amid cyber fraud probe",
+      "link": "https://www.indiatoday.in/india/video/bank-of-maharashtra-salary-accounts-show-zero-balance-due-to-technical-glitch-ytvd-3073252-2027-01-01?utm_source=rss",
+      "summary": "Bank of Maharashtra salary accounts show zero balance causing panic amid cyber fraud probe",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Bank of Maharashtra salary accounts show zero balance causing panic am...",
+      "score": 1,
+      "published": "2027-01-01T12:03:58+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b514258b97a2",
+      "title": "Celebrity Style From 2007 Proves That Some Things Never Change",
+      "link": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back",
+      "summary": "It’s been two decades since the first iPhone launched, the final Harry Potter novel came out, and Rihanna released “Umbrella.” But some things aren’t so different!",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
+      "published": "2027-01-01T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f4a89c5c31fb",
+      "title": "13 Vogue Editors Share Their 2027 Fashion Resolutions",
+      "link": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions",
+      "summary": "In 2027, the Vogue staff hopes to focus on wardrobe building blocks, adopt a uniform, and plan their outfits ahead of time.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: 13 Vogue Editors Share Their 2027 Fashion Resolutions...",
+      "score": 2,
+      "published": "2027-01-01T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "4fac5f35a21a",
+      "title": "According to Experts, The Next Best K-Beauty Products and Treatments Aren't On Your Radar—Let Me Change That",
+      "link": "https://www.whowhatwear.com/beauty/best-new-korean-beauty-products-2027",
+      "summary": "Seoul-level skin.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: According to Experts, The Next Best K-Beauty Products and Treatments A...",
+      "score": 1,
+      "published": "2027-01-01T12:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6a973992446f",
+      "title": "A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s Yunnan Province",
+      "link": "https://www.vogue.com/article/yunnan-china-hotels",
+      "summary": "From Kunming’s lakeside retreats to Shangri-La’s 10,500-foot peaks, here’s where to stay—and what to see—across southern China’s cultural crossroads.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s ...",
+      "score": 0,
+      "published": "2027-01-01T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "52f8a917e3b6",
+      "title": "From Longchamp To Chanel, These Are The 2027 It-Bags To Know",
+      "link": "https://www.vogue.com/article/vogue-editors-it-bags-2027",
+      "summary": "Discover the best bags – both vintage and new – from the likes of Chanel, Longchamp, Gucci, Loewe and more.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: From Longchamp To Chanel, These Are The 2027 It-Bags To Know...",
+      "score": 0,
+      "published": "2027-01-01T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "bbe24f9abb3a",
+      "title": "What Vogue Editors Bought and Loved in 2026",
+      "link": "https://www.vogue.com/article/what-vogue-editors-purchased",
+      "summary": "Curious what Vogue editors actually spend their money on? These are the items that you’ll actually find in our closets this fall.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: What Vogue Editors Bought and Loved in 2026...",
+      "score": 0,
+      "published": "2027-01-01T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "0fb35f5c91bc",
+      "title": "30+ Best Sweatshirts That Channel Off-Duty Ease",
+      "link": "https://www.vogue.com/article/best-hoodies-and-sweatshirts",
+      "summary": "There’s no denying the appeal of effortless style. Here are our picks for the best sweatshirts and hoodies to get the look.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 30+ Best Sweatshirts That Channel Off-Duty Ease...",
+      "score": 1,
+      "published": "2027-01-01T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "639d6f2ad293",
+      "title": "The 10 Things to Buy This January If You Want Cooler Style in 2027",
+      "link": "https://www.whowhatwear.com/fashion/shopping/what-to-buy-in-january-2027",
+      "summary": "Your first shopping list of the new year is here.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The 10 Things to Buy This January If You Want Cooler Style in 2027...",
+      "score": 1,
+      "published": "2027-01-01T11:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -51,20 +191,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "4a005a4cf624",
-      "title": "All the Cool New Yorkers I Know Will Be Wearing These 2027 Sweater Trends—Styled Like This and This",
-      "link": "https://www.whowhatwear.com/fashion/trends/new-york-sweater-trends-2027",
-      "summary": "The six knits poised to take over.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2027-01-01T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "e638ccbce2fd",
       "title": "Not Basic Leggings, But Not Sweats—The In-Between Trend That Makes Sneakers Look So \"Now\"",
       "link": "https://www.whowhatwear.com/fashion/athleisure/flared-leggings-outfit-ideas",
@@ -75,6 +201,20 @@
       "aza_category": "Trend Alert",
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 2,
+      "published": "2027-01-01T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "4a005a4cf624",
+      "title": "All the Cool New Yorkers I Know Will Be Wearing These 2027 Sweater Trends—Styled Like This and This",
+      "link": "https://www.whowhatwear.com/fashion/trends/new-york-sweater-trends-2027",
+      "summary": "The six knits poised to take over.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
       "published": "2027-01-01T09:00:00+00:00",
       "discovered_via": "feed"
     },
@@ -107,6 +247,20 @@
       "discovered_via": "feed"
     },
     {
+      "id": "8bc3a588ae13",
+      "title": "Nile Style: A Star-Studded Journey on Egypt’s Most Luxurious New River Cruise",
+      "link": "https://www.vogue.com/article/abercrombie-and-kent-nile-seray-egypt-river-cruise",
+      "summary": "With ancient-inspired feasts, rooftop cocktails, and after-hours access to the Valley of the Kings, Abercrombie & Kent’s Nile Seray brings golden-age elegance back to Upper Egypt.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Nile Style: A Star-Studded Journey on Egypt’s Most Luxurious New River...",
+      "score": 1,
+      "published": "2027-01-01T07:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "097b440664a5",
       "title": "The Simple, Anti-Trend Outfits I'm Going to Rely On This Year and Beyond",
       "link": "https://www.whowhatwear.com/fashion/outfit-ideas/classic-outfit-formulas-2027",
@@ -118,6 +272,20 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 2,
       "published": "2027-01-01T06:20:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "d9bd9292919a",
+      "title": "Airelles Palladio Is the Dazzling New Crown Jewel of the Venice Hotel Scene",
+      "link": "https://www.vogue.com/article/airelles-palladio-venice-hotel",
+      "summary": "With its very own Palladio church, the largest spa in the city, and a late-night piano bar dreamed up with Elton John, the boutique French hotel group has made a showstopping Venetian debut.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Airelles Palladio Is the Dazzling New Crown Jewel of the Venice Hotel ...",
+      "score": 1,
+      "published": "2027-01-01T06:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -695,20 +863,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "a083e1c299ed",
-      "title": "Skip the January Slump—9 Stylish and Easy Outfits",
-      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/january-2027-outfit-ideas",
-      "summary": "Start as you mean to go on.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: Skip the January Slump—9 Stylish and Easy Outfits...",
-      "score": 1,
-      "published": "2026-12-31T06:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "9ac394eadbb1",
       "title": "I'm a Beauty Director With High Standards—These 6 Products Earned \"Empty\" Status This Month",
       "link": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-december-2026",
@@ -718,6 +872,20 @@
       "is_competitor": false,
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: I'm a Beauty Director With High Standards—These 6 Products Earned \"Emp...",
+      "score": 1,
+      "published": "2026-12-31T06:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "a083e1c299ed",
+      "title": "Skip the January Slump—9 Stylish and Easy Outfits",
+      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/january-2027-outfit-ideas",
+      "summary": "Start as you mean to go on.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: Skip the January Slump—9 Stylish and Easy Outfits...",
       "score": 1,
       "published": "2026-12-31T06:00:00+00:00",
       "discovered_via": "feed"
@@ -1115,62 +1283,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "ab19439dd648",
-      "title": "15 Quintessential Lake Tahoe Airbnbs for a True Alpine Experience",
-      "link": "https://www.vogue.com/article/best-airbnbs-in-lake-tahoe",
-      "summary": "Escape to the Sierra Nevada Mountains with one of the best Airbnbs in Lake Tahoe, from waterfront cabins to stylish A-frames.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: 15 Quintessential Lake Tahoe Airbnbs for a True Alpine Experience...",
-      "score": 0,
-      "published": "2026-12-30T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "f6e0a339ad54",
-      "title": "New Year Outfit Inspiration, Courtesy of 2026’s Best Street Style Looks",
-      "link": "https://www.vogue.com/article/outfit-ideas-best-street-style-2026",
-      "summary": "These were the year’s best street style outfits, with the trends decoded for you to recreate in 2027.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: New Year Outfit Inspiration, Courtesy of 2026’s Best Street Style Look...",
-      "score": 3,
-      "published": "2026-12-30T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "15c55bd0039a",
-      "title": "The Best Pilates Clothes & Gear to Wear for a Mat or Reformer Class",
-      "link": "https://www.vogue.com/article/what-to-wear-to-pilates",
-      "summary": "Kickstart your workout with the best pilates clothes and gear, as recommended by experts themselves, from Alo, Free People, Lululemon, and more.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Fashion Intelligence: The Best Pilates Clothes & Gear to Wear for a Mat or Reformer Class...",
-      "score": 1,
-      "published": "2026-12-30T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "082a71eb7d4f",
-      "title": "What I Lost at Fat Camp",
-      "link": "https://www.vogue.com/article/what-i-lost-at-fat-camp",
-      "summary": "“Whenever fat camp comes up, my dad insists there was no other choice. He’ll tell you he saved me from the bullies and mean girls. His approach was blunt (I mean, Jesus, he could’ve just sent me to a sports camp), but it worked. I finally saw my body the way everyone else did. Or, at least, the way he did.”",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: What I Lost at Fat Camp...",
-      "score": 0,
-      "published": "2026-12-30T11:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "4daaa8233918",
       "title": "PSA to Everyone Who Bought The Row's Agnes Bag Last Year: This Is How to Style It",
       "link": "https://www.whowhatwear.com/fashion/handbags/the-row-agnes-bag-styling",
@@ -1196,48 +1308,6 @@
       "angle": "Your AZA Style Guide to This Season's Biggest Trend",
       "score": 2,
       "published": "2026-12-30T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "940b1834e5de",
-      "title": "Sequin Cummerbunds! Dalmation Print! Flower Brooches! 6 Micro Trends Quietly Serving in 2027",
-      "link": "https://www.whowhatwear.com/fashion/trends/micro-trends-2027",
-      "summary": "The small details make a big difference.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-30T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "4c907fc178f0",
-      "title": "Why Soba Noodles Are a Japanese New Year’s Eve Tradition",
-      "link": "https://www.vogue.com/article/toshikoshi-soba-noodles-new-years-eve",
-      "summary": "Chef Hirohisa Hayashi of New York’s Soba Ulala shares the history and symbolism of toshikoshi soba and his tips for enjoying it at home.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Why Soba Noodles Are a Japanese New Year’s Eve Tradition...",
-      "score": 0,
-      "published": "2026-12-30T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "49a32cf39569",
-      "title": "The New Year’s Kiss Tradition, Explained",
-      "link": "https://www.vogue.com/article/new-years-kiss-tradition",
-      "summary": "Unpack the history of the New Year’s Eve kiss tradition, which has origins in English and German folklore.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The New Year’s Kiss Tradition, Explained...",
-      "score": 0,
-      "published": "2026-12-30T07:59:33+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1381,34 +1451,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "5d4e070db7a6",
-      "title": "Kim Bekker Exits Isabel Marant",
-      "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
-      "summary": "Isabel Marant will return to the creative leadership of the house.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Kim Bekker Exits Isabel Marant...",
-      "score": 0,
-      "published": "2026-12-29T13:48:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cb1662bc889d",
-      "title": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026",
-      "link": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026",
-      "summary": "It’s been an eventful year for the royal family, with plenty of noteworthy beauty moments along the way. From Kate’s teak brunette hair to Meghan’s smoky eyes, here’s our pick of the standout royal beauty looks of 2026.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026...",
-      "score": 1,
-      "published": "2026-12-29T13:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "f087408971a3",
       "title": "Fashionista's December Shopping List: 19 Items Our Editors Love",
       "link": "https://fashionista.com/2026/12/fashionista-editors-best-purchases-december-2026",
@@ -1434,34 +1476,6 @@
       "angle": "Fashion Intelligence: Dua Lipa Shows YSL Libre’s Sweeter Side in Berry Crush Ad...",
       "score": 1,
       "published": "2026-12-29T13:29:40+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "20000a6bbbf0",
-      "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
-      "link": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
-      "summary": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: This Year’s Five Smallest Styling Tricks With the Biggest Impact...",
-      "score": 1,
-      "published": "2026-12-29T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "7fb81ea99c4a",
-      "title": "Baroque! Jacquard Velvet! Lace! There are the 8 Biggest Nail-Art Trends of 2027",
-      "link": "https://www.vogue.com/article/nail-art-trends-2027",
-      "summary": "From Baroque designs to romantic lace decals, celebrity nail artists Betina Goldstein, Emi Kudo, and Elle Gerstein break down the eight biggest nail art designs they think will be huge in the new year.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 2,
-      "published": "2026-12-29T13:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2769,52 +2783,52 @@
   ],
   "trends": [
     {
-      "term": "novak djokovic six kings slam",
+      "term": "కిరణ్ అబ్బవరం",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "xavier bartlett",
+      "term": "sunil bharti mittal",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "australian cricket team",
+      "term": "championship",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ind vs zim",
+      "term": "axis direct 2027 stock picks",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "nathan ellis",
+      "term": "sambad lottery",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "मुद्रा",
+      "term": "मंडी हाउस, दिल्ली",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "anupam kher",
+      "term": "ബീഹാര് പോലീസ്",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "sydney sixers vs melbourne renegades standings",
+      "term": "દીપક તિજોરી",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "gold prices 1 january 2027",
+      "term": "expected da from january 2027",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "dc",
+      "term": "સલમાન ખાન",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
