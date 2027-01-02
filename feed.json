@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:45:53.487634+00:00",
+  "generated_at": "2027-01-02T11:58:13.632229+00:00",
   "owned_count": 0,
   "competitor_count": 12,
   "industry_count": 184,
@@ -8,6 +8,20 @@
     "US": 1791
   },
   "articles": [
+    {
+      "id": "931248328596",
+      "title": "Givenchy Fall 1998 Ready-to-Wear",
+      "link": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/givenchy",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Givenchy Fall 1998 Ready-to-Wear...",
+      "score": 1,
+      "published": "2027-01-02T11:53:28+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "6e1f2320afbf",
       "title": "Chanel Spring 1999 Ready-to-Wear",
@@ -19,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Chanel Spring 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2027-01-02T08:40:10+00:00",
+      "published": "2027-01-02T11:53:28+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +47,105 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Balenciaga Fall 1999 Ready-to-Wear...",
       "score": 1,
-      "published": "2027-01-02T08:40:10+00:00",
+      "published": "2027-01-02T11:53:28+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9fe9a5fa9115",
+      "title": "FYI: This Is the Denim Trend All the It Girls Are Wearing With Fur Coats in Aspen",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/fur-coat-with-bootcut-jeans-trend",
+      "summary": "Spotted on Alix, Hailey, Kylie, and more.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 2,
+      "published": "2027-01-02T11:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "f3fdf5fb1604",
+      "title": "The Most Comfortable Jeans on the Market, According to Vogue Editors",
+      "link": "https://www.vogue.com/article/vogue-editors-favorite-jeans",
+      "summary": "Vogue editors share the most comfortable jeans to wear at work, on weekends, and beyond. Shop our top picks from Agolde, Citizens of Humanity, Levi’s more.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: The Most Comfortable Jeans on the Market, According to Vogue Editors...",
+      "score": 1,
+      "published": "2027-01-02T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6c756ec9c1a8",
+      "title": "Ease Into the New Year in These Back-to-Office Looks",
+      "link": "https://www.vogue.com/article/ease-into-the-new-year-in-these-back-to-office-looks",
+      "summary": "A good ’fit can soften the impact of turning off your OOO message.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Ease Into the New Year in These Back-to-Office Looks...",
+      "score": 0,
+      "published": "2027-01-02T11:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "6f68cd34877f",
+      "title": "3 Elegant Coat Trends Inspired by Jackie Kennedy",
+      "link": "https://www.whowhatwear.com/fashion/celebrity-style/jackie-kennedy-best-coats",
+      "summary": "The blueprint.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2027-01-02T09:45:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "b775c28a9fd0",
+      "title": "Buy Now, Wear Forever: 30 Classic Coats Whose Cost-Per-Wear Might As Well Be Negative",
+      "link": "https://www.whowhatwear.com/fashion/outerwear/best-classic-coats",
+      "summary": "Consider these the antidote to fleeting outerwear trends.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Fashion Intelligence: Buy Now, Wear Forever: 30 Classic Coats Whose Cost-Per-Wear Might As W...",
+      "score": 2,
+      "published": "2027-01-02T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3af5141bfcc7",
+      "title": "6 Outfit Ideas From Shopbop That Have \"Fashion Person\" Written All Over Them",
+      "link": "https://www.whowhatwear.com/fashion/outfit-ideas/shopbop-outfit-ideas-january-2027",
+      "summary": "Your cheat sheet for looking effortlessly stylish this winter.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: 6 Outfit Ideas From Shopbop That Have \"Fashion Person\" Written All Ove...",
+      "score": 2,
+      "published": "2027-01-02T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "95b4f9de218d",
+      "title": "I Spend 99% of My Time in Larchmont Village—Locals Are Already Wearing This Outerwear Trend",
+      "link": "https://www.whowhatwear.com/fashion/trends/larchmont-village-fur-trim-coats-2027",
+      "summary": "One of L.A.'s chicest little pockets.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 2,
+      "published": "2027-01-02T09:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1031,76 +1143,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "778e4c00fb27",
-      "title": "It's Finally 2027, and All I Want to Wear Are These 6 Elegant 'Fits From J.Crew",
-      "link": "https://www.whowhatwear.com/fashion/shopping/jcrew-outfits-2027",
-      "summary": "Compliment worthy looks ahead.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: It's Finally 2027, and All I Want to Wear Are These 6 Elegant 'Fits Fr...",
-      "score": 1,
-      "published": "2026-12-31T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "9d70dd0150cf",
-      "title": "15 Editor- and Celebrity-Loved Beauty Products You Can Snag at Walmart for Under $30",
-      "link": "https://www.whowhatwear.com/beauty/skin/best-affordable-walmart-beauty-products",
-      "summary": "Luxury results for a fraction of the price.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-31T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "e9f386e9697c",
-      "title": "Not Ankle Boots, Not Knee-Highs: This Is the Boots Trend Chic Over 50s Are Tucking Trousers Into",
-      "link": "https://www.whowhatwear.com/fashion/celebrity-style/calf-length-boots-trend-claudia-winkleman-2027",
-      "summary": "The chicest winter look.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-31T08:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "33d21b5ebd21",
-      "title": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
-      "link": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
-      "summary": "Ready your wallets.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Mark My Words: These Are the 11 Luxury Buys That Will Define 2027...",
-      "score": 1,
-      "published": "2026-12-31T07:10:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "192b4e58c106",
-      "title": "Stylish Women in Their 50s Don't Follow Trends; They Start Them: 6 They're Wearing Now",
-      "link": "https://www.whowhatwear.com/fashion/trends/fashion-trends-over-50s",
-      "summary": "Fashion people with experience.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Celebrity Style",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 3,
-      "published": "2026-12-31T06:15:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "c844248d0b91",
       "title": "In New York, Indie Music Lovers Are Ditching the Algorithm and Getting Into Gunk",
       "link": "https://www.vogue.com/article/you-really-should-have-read-gunk-music-zine",
@@ -1112,34 +1154,6 @@
       "angle": "Fashion Intelligence: In New York, Indie Music Lovers Are Ditching the Algorithm and Getting...",
       "score": 0,
       "published": "2026-12-31T01:54:15+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "cb9608ffa49f",
-      "title": "The Biggest Celebrity Engagements of 2026",
-      "link": "https://www.vogue.com/article/celebrity-engagements-2026",
-      "summary": "The latest couple to share their engagement news in 2026? Model Amelia Gray and her boyfriend, Nicolai Marciano.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Bridal & Wedding",
-      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
-      "score": 2,
-      "published": "2026-12-30T21:25:19+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c901c16b3da2",
-      "title": "The Unbeatable Joys of Being a Performative Sports Fan",
-      "link": "https://www.vogue.com/article/this-year-you-really-should-have-become-a-performative-sports-fan",
-      "summary": "The Knicks competing in, and then winning, the NBA finals this summer turned a significant number of people into basketball fans, possibly for the first time in their lives. Most were—and still are—ashamed to admit this. I, for one, am not.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: The Unbeatable Joys of Being a Performative Sports Fan...",
-      "score": 0,
-      "published": "2026-12-30T20:59:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1168,20 +1182,6 @@
       "angle": "Fashion Intelligence: Some Meditations On Getting Dressed In 2027...",
       "score": 2,
       "published": "2026-12-30T20:10:04+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "92a5f56e6bc2",
-      "title": "This Traditional Japanese Way of Eating Might Be a Longevity Hack",
-      "link": "https://www.vogue.com/article/ichiju-sansai-japanese-diet-longevity",
-      "summary": "Ichijū-sansai, the traditional Japanese approach to balanced eating, emphasizes seasonal ingredients, nutritional variety, and habits associated with longevity.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: This Traditional Japanese Way of Eating Might Be a Longevity Hack...",
-      "score": 2,
-      "published": "2026-12-30T20:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2755,52 +2755,52 @@
   ],
   "trends": [
     {
-      "term": "sydney fc vs brisbane roar",
+      "term": "love and war",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "mahli beardman",
+      "term": "oman",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "david warner",
+      "term": "വിജയ് ഹസാരെ ട്രോഫി",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "आशिया चषक",
+      "term": "बुलडोज़र",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "અકસ્માત",
+      "term": "brighton vs man utd",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "yashasvi jaiswal",
+      "term": "പശ്ചിമേഷ്യ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "21वें रोजगार मेले में 16.6 लाख युवाओं को 3,900 करोड़ रुपये की प्रोत्साहन राशि भी मिली",
+      "term": "sydney thunder vs perth scorchers standings",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "nba warriors",
+      "term": "ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "thu vs sco",
+      "term": "cagliari vs genoa",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "अशोक डिंडा",
+      "term": "चोरी",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
